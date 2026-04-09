@@ -1,0 +1,26 @@
+{
+  "model_name": "Qwen-30B-A3B-Instruct",
+  "model_path": "/kaggle/input/models/qwen-lm/qwen-3/transformers/30b-a3b-instruct-2507/1",
+  "timestamp": "20260324_105247",
+  "dtype": "torch.bfloat16",
+  "device": "cuda:0",
+  "vocab_size": 151643,
+  "pad_token": "<|endoftext|>",
+  "eos_token": "<|im_end|>",
+  "num_layers": 48,
+  "hidden_size": 2048,
+  "config": {
+    "model_type": "qwen3_moe",
+    "hidden_size": 2048,
+    "num_hidden_layers": 48,
+    "num_attention_heads": 32,
+    "intermediate_size": 6144,
+    "num_experts": 128,
+    "num_experts_per_tok": 8
+  },
+  "layer_access": "model.model.layers",
+  "layer_count": 48,
+  "gpu_memory_free_gb": 35.1737060546875,
+  "gpu_memory_total_gb": 94.97076416015625,
+  "gpu_memory_used_gb": 59.79705810546875
+}

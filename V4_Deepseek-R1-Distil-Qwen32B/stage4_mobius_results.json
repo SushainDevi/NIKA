@@ -1,0 +1,24 @@
+{
+  "timestamp": "2026-03-14T06:53:16.248012",
+  "config": {
+    "samples_per_condition": 50,
+    "steps": 50,
+    "target_layer": 19
+  },
+  "known_baselines": {
+    "original": 0.0223,
+    "surgical_stage3": 0.0316
+  },
+  "results": {
+    "mobius": {
+      "mean": 0.03063122823834419,
+      "std": 0.0023640301498250964,
+      "n": 50
+    },
+    "baseline": {
+      "mean": 0.0315422198548913,
+      "std": 0.0023766845033691537,
+      "n": 50
+    }
+  }
+}

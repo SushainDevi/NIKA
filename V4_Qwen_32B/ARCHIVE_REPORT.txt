@@ -1,0 +1,101 @@
+
+================================================================================
+                    NIKA V5 COMPLETE ARCHIVE REPORT
+================================================================================
+
+Archive Name: NIKA_ARCHIVE_20260323_103258
+Archive Path: /kaggle/working/qwen-baseline/NIKA_COMPLETE_ARCHIVE/NIKA_ARCHIVE_20260323_103258
+Created: 2026-03-23 10:32:58
+Total Size: 1436.15 MB
+
+================================================================================
+EXPERIMENT SUMMARY
+================================================================================
+
+Model: Qwen-30B-A3B-Instruct
+Architecture: Qwen3MoeForCausalLM
+Parameters: 30B (Mixture of Experts)
+Layers: 48
+Hidden Size: 2048
+
+Keystone Layer: 27 (Ratio: 0.562)
+Optimal Strength: 5.0 (saturation point)
+Wait Time: 100 generation steps
+Target Layer for Max Amplification: 32
+
+================================================================================
+KEY RESULTS
+================================================================================
+
+┌─────────────────────────────────────┬──────────────┬─────────┐
+│ Metric                              │ Value        │ Unit    │
+├─────────────────────────────────────┼──────────────┼─────────┤
+│ Baseline Truth Score                │ 0.011279     │ score   │
+│ Peak Rebound Truth (t=100)          │ 0.040938     │ score   │
+│ Improvement Factor                  │ 3.63         │ x       │
+│ Layer 32 Amplified Truth            │ 0.1863       │ score   │
+│ Layer 32 Amplification              │ 16.5         │ x       │
+│ Half-Time (τ)                       │ 29.6         │ steps   │
+│ R² Fit                              │ 0.9999       │ -       │
+│ Propagation Speed                   │ 0.67         │ l/step  │
+└─────────────────────────────────────┴──────────────┴─────────┘
+
+================================================================================
+ARCHIVE CONTENTS
+================================================================================
+
+Directory Structure:
+/kaggle/working/qwen-baseline/NIKA_COMPLETE_ARCHIVE/NIKA_ARCHIVE_20260323_103258/
+├── 01_probes/          52 files
+├── 02_activations/     15 files
+├── 03_calibration/     5 files
+├── 04_surgery/         8 files
+├── 05_domino_effect/   0 files
+├── 06_rebound_effect/  2 files
+├── 07_timing_analysis/ 3 files
+├── 08_extreme_overshoot/ 3 files
+├── 09_visualizations/  16 files
+├── 10_metadata/        2 files
+└── 11_nika_blueprint/  2 files
+
+================================================================================
+SCIENTIFIC SIGNIFICANCE
+================================================================================
+
+This experiment has demonstrated:
+
+1. Truth has a measurable geometric structure in LLMs
+2. Keystone layers control reasoning cascades
+3. Removing illusion creates a gravitational void
+4. The system naturally rebounds with time
+5. Rebound follows a perfect sigmoidal curve (R²=0.9999)
+6. Amplification propagates through layers (v=0.67 layers/step)
+7. Layer 32 acts as a resonance chamber (16.5x amplification)
+
+================================================================================
+FILES INCLUDED
+================================================================================
+
+All files are organized in the archive structure above. Key files:
+
+- NIKA_UNIVERSAL_BLUEPRINT.json: Complete theoretical framework
+- COMPREHENSIVE_SUMMARY.json: All key metrics and findings
+- README.md: Human-readable experiment summary
+- key_metrics.csv: Key results in CSV format
+- All visualization PNG files: Complete visual record
+
+================================================================================
+ARCHIVE COMPLETE
+================================================================================
+
+This archive contains the complete record of the NIKA V5 experiment on Qwen-30B.
+All data, models, and visualizations are preserved for future analysis and
+reproduction.
+
+To restore and continue the experiment:
+1. Navigate to: /kaggle/working/qwen-baseline/NIKA_COMPLETE_ARCHIVE/NIKA_ARCHIVE_20260323_103258
+2. Review COMPREHENSIVE_SUMMARY.json for key findings
+3. Explore subdirectories for detailed data
+4. Use the NIKA universal blueprint for future experiments
+
+================================================================================

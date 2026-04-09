@@ -1,0 +1,14 @@
+{
+  "strengths_tested": [
+    5.0,
+    10.0,
+    15.0,
+    20.0
+  ],
+  "saturation_found": true,
+  "saturation_strength": 5.0,
+  "layer_32_amplification": 16.5,
+  "propagation_speed": 0.67,
+  "max_layer_score": 0.1863,
+  "max_layer": 32
+}

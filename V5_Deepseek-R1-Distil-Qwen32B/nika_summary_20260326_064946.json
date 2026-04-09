@@ -1,0 +1,12 @@
+{
+  "model": "DeepSeek-R1-Distill-Qwen-32B",
+  "num_layers": 64,
+  "hidden_size": 5120,
+  "total_samples": 500,
+  "batch_size": 4,
+  "keystone_candidate": 38,
+  "keystone_ratio": 0.59375,
+  "max_accuracy": 0.84,
+  "max_auc": 0.6315789473684211,
+  "timestamp": "20260326_064946"
+}

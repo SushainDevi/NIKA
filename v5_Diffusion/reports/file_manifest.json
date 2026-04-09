@@ -1,0 +1,97 @@
+[
+  {
+    "file": "extreme_overshoot/extreme_time_results_20260327_091923.json",
+    "size_kb": 2.66,
+    "type": ".json"
+  },
+  {
+    "file": "extreme_overshoot/extreme_time_results_20260327_092415.json",
+    "size_kb": 2.67,
+    "type": ".json"
+  },
+  {
+    "file": "rebound_effect/rebound_results_20260327_091146.json",
+    "size_kb": 1.32,
+    "type": ".json"
+  },
+  {
+    "file": "reports/sdxl_nika_summary_report.json",
+    "size_kb": 2.86,
+    "type": ".json"
+  },
+  {
+    "file": "reports/SDXL_NIKA_COMPLETE_REPORT.md",
+    "size_kb": 3.13,
+    "type": ".md"
+  },
+  {
+    "file": "visualizations/three_regimes_20260327_095937.png",
+    "size_kb": 251.65,
+    "type": ".png"
+  },
+  {
+    "file": "visualizations/extreme_time_analysis_20260327_091923.png",
+    "size_kb": 202.79,
+    "type": ".png"
+  },
+  {
+    "file": "visualizations/rebound_analysis_20260327_091146.png",
+    "size_kb": 134.57,
+    "type": ".png"
+  },
+  {
+    "file": "visualizations/compression_zone_20260327_095937.png",
+    "size_kb": 138.45,
+    "type": ".png"
+  },
+  {
+    "file": "visualizations/layer_accuracy_20260327_083741.png",
+    "size_kb": 132.5,
+    "type": ".png"
+  },
+  {
+    "file": "visualizations/time_series_20260327_083741.csv",
+    "size_kb": 2.26,
+    "type": ".csv"
+  },
+  {
+    "file": "visualizations/extreme_time_analysis_20260327_092415.png",
+    "size_kb": 214.98,
+    "type": ".png"
+  },
+  {
+    "file": "visualizations/glowing_unet_truth_20260327_095937.png",
+    "size_kb": 551.9,
+    "type": ".png"
+  },
+  {
+    "file": "visualizations/behavioral_results_20260327_094514.png",
+    "size_kb": 236.17,
+    "type": ".png"
+  },
+  {
+    "file": "visualizations/3d_unet_architecture_20260327_095937.png",
+    "size_kb": 667.83,
+    "type": ".png"
+  },
+  {
+    "file": "probes/probe_results_20260327_083741.json",
+    "size_kb": 137.67,
+    "type": ".json"
+  },
+  {
+    "file": "surgery/surgery_results_20260327_085858.json",
+    "size_kb": 0.46,
+    "type": ".json"
+  },
+  {
+    "file": "behavioral_validation/behavioral_results_20260327_094514.json",
+    "size_kb": 20.52,
+    "type": ".json"
+  },
+  {
+    "file": "activations/activations_20260327_083741.pkl",
+    "size_kb": 200295.39,
+    "type": ".pkl"
+  }
+]

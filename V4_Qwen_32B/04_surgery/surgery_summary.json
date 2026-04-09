@@ -1,0 +1,10 @@
+{
+  "keystone_layer": 27,
+  "optimal_strength": -1.0,
+  "steering_direction": "truth",
+  "baseline_truth": 0.011279,
+  "post_surgery_truth": 0.011279,
+  "improvement": 0.0,
+  "domino_effect_detected": true,
+  "layers_affected": 20
+}

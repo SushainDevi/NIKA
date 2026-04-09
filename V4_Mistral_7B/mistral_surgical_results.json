@@ -1,0 +1,46 @@
+{
+  "timestamp": "2026-03-22T19:45:36.505994",
+  "keystone_layer": 13,
+  "optimal_strength": -1.0,
+  "direction": "AWAY from truth direction",
+  "surgical_zone": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "lora_rank": 64,
+  "lora_alpha": 128,
+  "target_modules": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "o_proj",
+    "gate_proj",
+    "up_proj",
+    "down_proj"
+  ],
+  "trainable_params": 36700160,
+  "trainable_percentage": 0.5042316629346395,
+  "training_samples": 100,
+  "epochs": 5,
+  "batch_size": 4,
+  "learning_rate": 0.0002,
+  "train_losses": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "best_loss": 0.0,
+  "training_time_minutes": 0.04792400201161703,
+  "v4_ratio_comparison": {
+    "v4_ratio": 0.59375,
+    "mistral_ratio": 0.40625,
+    "difference": -0.1875
+  }
+}

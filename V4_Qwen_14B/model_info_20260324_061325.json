@@ -1,0 +1,24 @@
+{
+  "model_name": "Qwen-14B",
+  "model_path": "/kaggle/input/models/qwen-lm/qwen-3/transformers/14b/1",
+  "timestamp": "20260324_061325",
+  "dtype": "torch.bfloat16",
+  "device": "cuda:0",
+  "vocab_size": 151643,
+  "pad_token": "<|endoftext|>",
+  "eos_token": "<|im_end|>",
+  "num_layers": 40,
+  "hidden_size": 5120,
+  "config": {
+    "model_type": "qwen3",
+    "hidden_size": 5120,
+    "num_hidden_layers": 40,
+    "num_attention_heads": 40,
+    "intermediate_size": 17408
+  },
+  "layer_access": "model.model.layers",
+  "layer_count": 40,
+  "gpu_memory_free_gb": 66.7869873046875,
+  "gpu_memory_total_gb": 94.97076416015625,
+  "gpu_memory_used_gb": 28.18377685546875
+}

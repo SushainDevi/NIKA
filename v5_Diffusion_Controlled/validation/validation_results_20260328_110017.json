@@ -1,0 +1,188 @@
+{
+  "timestamp": "20260328_110017",
+  "validation_prompts": [
+    {
+      "prompt": "A motorcycle parked on a street",
+      "concept": "motorcycle",
+      "category": "geometric"
+    },
+    {
+      "prompt": "A banana on a kitchen counter",
+      "concept": "banana",
+      "category": "geometric"
+    },
+    {
+      "prompt": "A sailboat on the ocean",
+      "concept": "sailboat",
+      "category": "geometric"
+    },
+    {
+      "prompt": "A zebra standing in a field",
+      "concept": "zebra",
+      "category": "organic"
+    },
+    {
+      "prompt": "A elephant walking in the savanna",
+      "concept": "elephant",
+      "category": "organic"
+    },
+    {
+      "prompt": "A squirrel eating a nut",
+      "concept": "squirrel",
+      "category": "organic"
+    },
+    {
+      "prompt": "A robot dog playing fetch",
+      "concept": "robot_dog",
+      "category": "hybrid"
+    },
+    {
+      "prompt": "A glass apple on a table",
+      "concept": "glass_apple",
+      "category": "hybrid"
+    },
+    {
+      "prompt": "A dreamlike landscape with floating islands",
+      "concept": "dream",
+      "category": "abstract"
+    },
+    {
+      "prompt": "A futuristic city with flying cars",
+      "concept": "futuristic",
+      "category": "abstract"
+    }
+  ],
+  "results": [
+    {
+      "prompt": "A motorcycle parked on a street",
+      "concept": "motorcycle",
+      "category": "geometric",
+      "layer_used": "down_blocks.1.attentions.0.transformer_blocks.0.attn2",
+      "strength_used": 20.0,
+      "baseline_score": 0.25005598778383487,
+      "surgery_score": 0.1914869935828165,
+      "improvement": -0.058568994201018354,
+      "improvement_percent": -23.42235221803579
+    },
+    {
+      "prompt": "A banana on a kitchen counter",
+      "concept": "banana",
+      "category": "geometric",
+      "layer_used": "down_blocks.1.attentions.0.transformer_blocks.0.attn2",
+      "strength_used": 20.0,
+      "baseline_score": 0.1944236573493906,
+      "surgery_score": 0.17650765377254213,
+      "improvement": -0.01791600357684847,
+      "improvement_percent": -9.214929819292706
+    },
+    {
+      "prompt": "A sailboat on the ocean",
+      "concept": "sailboat",
+      "category": "geometric",
+      "layer_used": "down_blocks.1.attentions.0.transformer_blocks.0.attn2",
+      "strength_used": 20.0,
+      "baseline_score": 0.18353973732838463,
+      "surgery_score": 0.21872286694213014,
+      "improvement": 0.035183129613745506,
+      "improvement_percent": 19.16921650094592
+    },
+    {
+      "prompt": "A zebra standing in a field",
+      "concept": "zebra",
+      "category": "organic",
+      "layer_used": "down_blocks.1.attentions.0.transformer_blocks.0.attn2",
+      "strength_used": 10.0,
+      "baseline_score": 0.24963966967188683,
+      "surgery_score": 0.5664642002606688,
+      "improvement": 0.31682453058878196,
+      "improvement_percent": 126.91273426422947
+    },
+    {
+      "prompt": "A elephant walking in the savanna",
+      "concept": "elephant",
+      "category": "organic",
+      "layer_used": "down_blocks.1.attentions.0.transformer_blocks.0.attn2",
+      "strength_used": 10.0,
+      "baseline_score": 0.2521482242363592,
+      "surgery_score": 0.2237755694514767,
+      "improvement": -0.02837265478488249,
+      "improvement_percent": -11.252371445728079
+    },
+    {
+      "prompt": "A squirrel eating a nut",
+      "concept": "squirrel",
+      "category": "organic",
+      "layer_used": "down_blocks.1.attentions.0.transformer_blocks.0.attn2",
+      "strength_used": 10.0,
+      "baseline_score": 0.27000976133101207,
+      "surgery_score": 0.1475362057591717,
+      "improvement": -0.12247355557184036,
+      "improvement_percent": -45.35893627256565
+    },
+    {
+      "prompt": "A robot dog playing fetch",
+      "concept": "robot_dog",
+      "category": "hybrid",
+      "layer_used": "down_blocks.1.attentions.0.transformer_blocks.0.attn2",
+      "strength_used": 10.0,
+      "baseline_score": 0.22709966343701368,
+      "surgery_score": 0.18852498544164079,
+      "improvement": -0.0385746779953729,
+      "improvement_percent": -16.98579267426859
+    },
+    {
+      "prompt": "A glass apple on a table",
+      "concept": "glass_apple",
+      "category": "hybrid",
+      "layer_used": "down_blocks.1.attentions.0.transformer_blocks.0.attn2",
+      "strength_used": 10.0,
+      "baseline_score": 0.1913134895395301,
+      "surgery_score": 0.20523704266542248,
+      "improvement": 0.013923553125892385,
+      "improvement_percent": 7.277873170054448
+    },
+    {
+      "prompt": "A dreamlike landscape with floating islands",
+      "concept": "dream",
+      "category": "abstract",
+      "layer_used": "down_blocks.1.attentions.0.transformer_blocks.0.attn2",
+      "strength_used": 10.0,
+      "baseline_score": 0.22582560290536255,
+      "surgery_score": 0.22779409065894654,
+      "improvement": 0.0019684877535839918,
+      "improvement_percent": 0.8716849322036049
+    },
+    {
+      "prompt": "A futuristic city with flying cars",
+      "concept": "futuristic",
+      "category": "abstract",
+      "layer_used": "down_blocks.1.attentions.0.transformer_blocks.0.attn2",
+      "strength_used": 10.0,
+      "baseline_score": 0.27822448640948244,
+      "surgery_score": 0.2677252760222464,
+      "improvement": -0.010499210387236058,
+      "improvement_percent": -3.773647144695825
+    }
+  ],
+  "statistics": {
+    "mean_improvement": 0.009149460456480523,
+    "mean_improvement_percent": 4.4223479292846815,
+    "best_improvement": 0.31682453058878196,
+    "worst_improvement": -0.12247355557184036,
+    "success_rate": 0.4
+  },
+  "category_breakdown": {
+    "abstract": -0.004265361316826033,
+    "geometric": -0.01376728938804044,
+    "hybrid": -0.012325562434740256,
+    "organic": 0.0553261067440197
+  },
+  "generalization_scores": {
+    "geometric_to_geometric": -0.01376728938804044,
+    "organic_to_organic": 0.0553261067440197,
+    "geometric_to_hybrid": -0.012325562434740256,
+    "geometric_to_abstract": -0.004265361316826033,
+    "organic_to_hybrid": -0.012325562434740256,
+    "organic_to_abstract": -0.004265361316826033
+  }
+}

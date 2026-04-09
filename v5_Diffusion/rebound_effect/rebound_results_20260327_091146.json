@@ -1,0 +1,53 @@
+{
+  "timestamp": "20260327_091146",
+  "keystone_layer": "up_1_attn_2",
+  "baseline_quality": 1.1242302020579282,
+  "optimal_strength": -3.0,
+  "max_improvement": 0.058927114168231265,
+  "strength_results": {
+    "0": {
+      "final_quality": 1.1242302020579282,
+      "baseline": true
+    },
+    "-3.0": {
+      "final_quality": 1.1831573162261595,
+      "improvement": 0.058927114168231265
+    },
+    "-2.0": {
+      "final_quality": 1.146980813313861,
+      "improvement": 0.022750611255932807
+    },
+    "-1.5": {
+      "final_quality": 1.1646484471217076,
+      "improvement": 0.040418245063779334
+    },
+    "-1.0": {
+      "final_quality": 1.1646951291776133,
+      "improvement": 0.04046492711968508
+    },
+    "-0.5": {
+      "final_quality": 1.130586030660835,
+      "improvement": 0.006355828602906843
+    },
+    "0.5": {
+      "final_quality": 1.1590191440820894,
+      "improvement": 0.03478894202416116
+    },
+    "1.0": {
+      "final_quality": 1.1214812729887325,
+      "improvement": -0.0027489290691957713
+    },
+    "1.5": {
+      "final_quality": 1.1423156302033435,
+      "improvement": 0.01808542814541525
+    },
+    "2.0": {
+      "final_quality": 1.1761200998064956,
+      "improvement": 0.05188989774856734
+    },
+    "3.0": {
+      "final_quality": 1.1071384040774177,
+      "improvement": -0.017091797980510526
+    }
+  }
+}

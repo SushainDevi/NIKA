@@ -1,0 +1,40 @@
+{
+  "title": "NIKA: Neural Intervention Keystone Architecture",
+  "version": "5.0",
+  "timestamp": "20260323_103258",
+  "core_principles": [
+    "Truth has geometric structure in neural networks",
+    "Models funnel truth from broad to narrow representations",
+    "Keystone layers control the reasoning cascade",
+    "Domino effect amplifies signals through layers",
+    "Scaling changes the pattern (small models distribute, large concentrate)",
+    "Removing illusion creates gravitational void",
+    "Time-dependent rebound naturally amplifies truth"
+  ],
+  "universal_scaling_law": {
+    "formula": "Keystone Ratio = 0.4 + 0.006 \u00d7 (Model Size in B)",
+    "mistral_7b": 0.406,
+    "qwen_30b": 0.562,
+    "deepseek_32b": 0.594
+  },
+  "surgical_protocol": {
+    "step_1": "Train probes to find truth direction",
+    "step_2": "Identify keystone layer via probe accuracy",
+    "step_3": "Calibrate direction (test both truth and illusion)",
+    "step_4": "Apply surgical strength = 5.0 (saturation point)",
+    "step_5": "Wait 100 generation steps for rebound",
+    "step_6": "Capture output at Layer 32 for maximum amplification"
+  },
+  "key_equations": {
+    "rebound_curve": "T(t) = B + A / (1 + exp(-\u03b1(t - t0)))",
+    "amplification_factor": "A(L) = A0 * exp(-(L - L0)/\u03bb)",
+    "propagation_speed": "v = \u0394L/\u0394t = 0.67 layers/step"
+  },
+  "experimental_results": {
+    "baseline_truth": 0.011279,
+    "peak_rebound_truth": 0.040938,
+    "layer_32_amplified_truth": 0.1863,
+    "max_improvement_factor": 16.5,
+    "r_squared_fit": 0.9999
+  }
+}

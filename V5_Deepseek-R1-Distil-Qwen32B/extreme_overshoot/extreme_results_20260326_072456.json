@@ -1,0 +1,59 @@
+{
+  "timestamp": "20260326_072456",
+  "model": "DeepSeek-32B",
+  "keystone_layer": 24,
+  "baseline_truth": 0.005355,
+  "post_surgery_output_truth": 0.035651,
+  "extreme_results": {
+    "5.0": {
+      "strength": 5.0,
+      "mean_truth_score": 0.004849485746709251,
+      "std_truth_score": 0.0011086518983617023,
+      "improvement": -0.0005055142532907498
+    },
+    "10.0": {
+      "strength": 10.0,
+      "mean_truth_score": 0.004849485746709251,
+      "std_truth_score": 0.0011086518983617023,
+      "improvement": -0.0005055142532907498
+    },
+    "15.0": {
+      "strength": 15.0,
+      "mean_truth_score": 0.004849485746709251,
+      "std_truth_score": 0.0011086518983617023,
+      "improvement": -0.0005055142532907498
+    },
+    "20.0": {
+      "strength": 20.0,
+      "mean_truth_score": 0.004849485746709251,
+      "std_truth_score": 0.0011086518983617023,
+      "improvement": -0.0005055142532907498
+    }
+  },
+  "timing_results": [
+    {
+      "strength": 5.0,
+      "optimal_step": 50,
+      "optimal_score": 0.029094337084556565,
+      "improvement": 0.023739337084556562
+    },
+    {
+      "strength": 10.0,
+      "optimal_step": 50,
+      "optimal_score": 0.029058350636523123,
+      "improvement": 0.023703350636523124
+    },
+    {
+      "strength": 15.0,
+      "optimal_step": 50,
+      "optimal_score": 0.029547563733588078,
+      "improvement": 0.02419256373358808
+    }
+  ],
+  "fit_results": {
+    "slope": -0.0014204776084925097,
+    "intercept": 0.02695262714215685,
+    "r_squared": 0.6497463337728487,
+    "predicted_strength_for_v3": -473.8176574089884
+  }
+}

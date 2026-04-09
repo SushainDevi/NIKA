@@ -1,0 +1,50 @@
+{
+  "timestamp": "2026-03-12T04:47:11.944390",
+  "n_samples": 500,
+  "max_steps": 50,
+  "layers_tracked": [
+    16,
+    19,
+    20,
+    21,
+    22,
+    23,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32
+  ],
+  "layer_16_baseline": 0.022047220673412086,
+  "region_1": {
+    "layers": [
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "mean_final": 0.022167035637795925,
+    "decay_percent": -0.5434470229090178
+  },
+  "region_2": {
+    "layers": [
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "mean_final": 0.022243376409262418,
+    "decay_percent": -0.8897073184688835
+  },
+  "layer_32_exit": 0.022252102352678774,
+  "proof_decay": {
+    "sqrt2": -0.9149578507703179,
+    "primes": -0.911139755567612,
+    "triangle": -0.9063644920544144,
+    "quadratic": -0.9385816823448258
+  },
+  "verdict": "Gut feeling validated: two-stage dead zone (19-23 primary, 27-31 secondary)"
+}

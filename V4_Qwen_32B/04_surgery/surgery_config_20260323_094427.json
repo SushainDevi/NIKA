@@ -1,0 +1,8 @@
+{
+  "keystone_layer": 27,
+  "optimal_strength": -1.0,
+  "steering_direction": "truth",
+  "lora_rank": 8,
+  "lora_alpha": 16,
+  "timestamp": "20260323_094427"
+}

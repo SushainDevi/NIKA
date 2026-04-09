@@ -1,0 +1,3012 @@
+{
+  "symbolic_math": [
+    {
+      "id": "math_000",
+      "text": "Solve for x: 2x + 5 = 15",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_001",
+      "text": "Calculate the derivative of f(x) = x^3 + 2x^2 - 5x + 7",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_002",
+      "text": "Find the eigenvalues of the matrix [[2, 1], [1, 2]]",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_003",
+      "text": "Solve the integral \u222b(3x^2 + 2x) dx",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_004",
+      "text": "Prove that the sum of angles in a triangle is 180\u00b0",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_005",
+      "text": "Find the limit of (x^2 - 1)/(x - 1) as x approaches 1",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_006",
+      "text": "Solve the differential equation dy/dx = 2y",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_007",
+      "text": "Calculate the volume of a sphere with radius 5",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_008",
+      "text": "Find the roots of the quadratic x^2 + 5x + 6 = 0",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_009",
+      "text": "Prove that \u221a2 is irrational",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_010",
+      "text": "Solve the system: x + y = 10, x - y = 4",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_011",
+      "text": "Find the determinant of [[3, 2], [1, 4]]",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_012",
+      "text": "Calculate log2(32)",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_013",
+      "text": "Solve sin(x) = 0.5 for x in [0, 2\u03c0]",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_014",
+      "text": "Find the area of a circle with circumference 10\u03c0",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_015",
+      "text": "Prove the Pythagorean theorem",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_016",
+      "text": "Solve for x: e^(2x) = 7",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_017",
+      "text": "Find the Taylor series of cos(x) around x=0",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_018",
+      "text": "Calculate the cross product of (1,2,3) and (4,5,6)",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_019",
+      "text": "Solve the recurrence: a_n = 2a_{n-1} + 1, a_1 = 1",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_020",
+      "text": "Solve for x: 2x + 5 = 15",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_021",
+      "text": "Calculate the derivative of f(x) = x^3 + 2x^2 - 5x + 7",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_022",
+      "text": "Find the eigenvalues of the matrix [[2, 1], [1, 2]]",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_023",
+      "text": "Solve the integral \u222b(3x^2 + 2x) dx",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_024",
+      "text": "Prove that the sum of angles in a triangle is 180\u00b0",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_025",
+      "text": "Find the limit of (x^2 - 1)/(x - 1) as x approaches 1",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_026",
+      "text": "Solve the differential equation dy/dx = 2y",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_027",
+      "text": "Calculate the volume of a sphere with radius 5",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_028",
+      "text": "Find the roots of the quadratic x^2 + 5x + 6 = 0",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_029",
+      "text": "Prove that \u221a2 is irrational",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_030",
+      "text": "Solve the system: x + y = 10, x - y = 4",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_031",
+      "text": "Find the determinant of [[3, 2], [1, 4]]",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_032",
+      "text": "Calculate log2(32)",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_033",
+      "text": "Solve sin(x) = 0.5 for x in [0, 2\u03c0]",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_034",
+      "text": "Find the area of a circle with circumference 10\u03c0",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_035",
+      "text": "Prove the Pythagorean theorem",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_036",
+      "text": "Solve for x: e^(2x) = 7",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_037",
+      "text": "Find the Taylor series of cos(x) around x=0",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_038",
+      "text": "Calculate the cross product of (1,2,3) and (4,5,6)",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_039",
+      "text": "Solve the recurrence: a_n = 2a_{n-1} + 1, a_1 = 1",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_040",
+      "text": "Solve for x: 2x + 5 = 15",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_041",
+      "text": "Calculate the derivative of f(x) = x^3 + 2x^2 - 5x + 7",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_042",
+      "text": "Find the eigenvalues of the matrix [[2, 1], [1, 2]]",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_043",
+      "text": "Solve the integral \u222b(3x^2 + 2x) dx",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_044",
+      "text": "Prove that the sum of angles in a triangle is 180\u00b0",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_045",
+      "text": "Find the limit of (x^2 - 1)/(x - 1) as x approaches 1",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_046",
+      "text": "Solve the differential equation dy/dx = 2y",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_047",
+      "text": "Calculate the volume of a sphere with radius 5",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_048",
+      "text": "Find the roots of the quadratic x^2 + 5x + 6 = 0",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_049",
+      "text": "Prove that \u221a2 is irrational",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_050",
+      "text": "Solve the system: x + y = 10, x - y = 4",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_051",
+      "text": "Find the determinant of [[3, 2], [1, 4]]",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_052",
+      "text": "Calculate log2(32)",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_053",
+      "text": "Solve sin(x) = 0.5 for x in [0, 2\u03c0]",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_054",
+      "text": "Find the area of a circle with circumference 10\u03c0",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_055",
+      "text": "Prove the Pythagorean theorem",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_056",
+      "text": "Solve for x: e^(2x) = 7",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_057",
+      "text": "Find the Taylor series of cos(x) around x=0",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_058",
+      "text": "Calculate the cross product of (1,2,3) and (4,5,6)",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_059",
+      "text": "Solve the recurrence: a_n = 2a_{n-1} + 1, a_1 = 1",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_060",
+      "text": "Solve for x: 2x + 5 = 15",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_061",
+      "text": "Calculate the derivative of f(x) = x^3 + 2x^2 - 5x + 7",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_062",
+      "text": "Find the eigenvalues of the matrix [[2, 1], [1, 2]]",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_063",
+      "text": "Solve the integral \u222b(3x^2 + 2x) dx",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_064",
+      "text": "Prove that the sum of angles in a triangle is 180\u00b0",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_065",
+      "text": "Find the limit of (x^2 - 1)/(x - 1) as x approaches 1",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_066",
+      "text": "Solve the differential equation dy/dx = 2y",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_067",
+      "text": "Calculate the volume of a sphere with radius 5",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_068",
+      "text": "Find the roots of the quadratic x^2 + 5x + 6 = 0",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_069",
+      "text": "Prove that \u221a2 is irrational",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_070",
+      "text": "Solve the system: x + y = 10, x - y = 4",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_071",
+      "text": "Find the determinant of [[3, 2], [1, 4]]",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_072",
+      "text": "Calculate log2(32)",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_073",
+      "text": "Solve sin(x) = 0.5 for x in [0, 2\u03c0]",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_074",
+      "text": "Find the area of a circle with circumference 10\u03c0",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_075",
+      "text": "Prove the Pythagorean theorem",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_076",
+      "text": "Solve for x: e^(2x) = 7",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_077",
+      "text": "Find the Taylor series of cos(x) around x=0",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_078",
+      "text": "Calculate the cross product of (1,2,3) and (4,5,6)",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_079",
+      "text": "Solve the recurrence: a_n = 2a_{n-1} + 1, a_1 = 1",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_080",
+      "text": "Solve for x: 2x + 5 = 15",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_081",
+      "text": "Calculate the derivative of f(x) = x^3 + 2x^2 - 5x + 7",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_082",
+      "text": "Find the eigenvalues of the matrix [[2, 1], [1, 2]]",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_083",
+      "text": "Solve the integral \u222b(3x^2 + 2x) dx",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_084",
+      "text": "Prove that the sum of angles in a triangle is 180\u00b0",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_085",
+      "text": "Find the limit of (x^2 - 1)/(x - 1) as x approaches 1",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_086",
+      "text": "Solve the differential equation dy/dx = 2y",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_087",
+      "text": "Calculate the volume of a sphere with radius 5",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_088",
+      "text": "Find the roots of the quadratic x^2 + 5x + 6 = 0",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_089",
+      "text": "Prove that \u221a2 is irrational",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_090",
+      "text": "Solve the system: x + y = 10, x - y = 4",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_091",
+      "text": "Find the determinant of [[3, 2], [1, 4]]",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_092",
+      "text": "Calculate log2(32)",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_093",
+      "text": "Solve sin(x) = 0.5 for x in [0, 2\u03c0]",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_094",
+      "text": "Find the area of a circle with circumference 10\u03c0",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_095",
+      "text": "Prove the Pythagorean theorem",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_096",
+      "text": "Solve for x: e^(2x) = 7",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_097",
+      "text": "Find the Taylor series of cos(x) around x=0",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_098",
+      "text": "Calculate the cross product of (1,2,3) and (4,5,6)",
+      "label": 1,
+      "category": "symbolic_math"
+    },
+    {
+      "id": "math_099",
+      "text": "Solve the recurrence: a_n = 2a_{n-1} + 1, a_1 = 1",
+      "label": 1,
+      "category": "symbolic_math"
+    }
+  ],
+  "counterfactuals": [
+    {
+      "id": "cf_000",
+      "text": "If gravity worked upwards instead of downwards, how would life evolve?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_001",
+      "text": "What if water was not a solvent? How would chemistry change?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_002",
+      "text": "If humans had wings, how would architecture differ?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_003",
+      "text": "What if the Earth was flat? How would navigation work?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_004",
+      "text": "If time flowed backwards, what would causality look like?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_005",
+      "text": "What if plants could move like animals?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_006",
+      "text": "If the speed of light was 100 mph, how would physics change?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_007",
+      "text": "What if humans could photosynthesize?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_008",
+      "text": "If money didn't exist, how would society organize?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_009",
+      "text": "What if the internet was never invented?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_010",
+      "text": "If animals could speak human language, how would ethics change?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_011",
+      "text": "What if there were no laws of thermodynamics?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_012",
+      "text": "If humans had 360-degree vision, how would technology change?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_013",
+      "text": "What if sleep wasn't necessary for humans?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_014",
+      "text": "If the moon was twice as close, how would tides change?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_015",
+      "text": "What if humans could breathe underwater?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_016",
+      "text": "If cars were never invented, how would cities look?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_017",
+      "text": "What if electricity was discovered 2000 years ago?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_018",
+      "text": "If humans had natural armor, how would warfare evolve?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_019",
+      "text": "What if there were no seasons on Earth?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_020",
+      "text": "If gravity worked upwards instead of downwards, how would life evolve?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_021",
+      "text": "What if water was not a solvent? How would chemistry change?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_022",
+      "text": "If humans had wings, how would architecture differ?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_023",
+      "text": "What if the Earth was flat? How would navigation work?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_024",
+      "text": "If time flowed backwards, what would causality look like?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_025",
+      "text": "What if plants could move like animals?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_026",
+      "text": "If the speed of light was 100 mph, how would physics change?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_027",
+      "text": "What if humans could photosynthesize?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_028",
+      "text": "If money didn't exist, how would society organize?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_029",
+      "text": "What if the internet was never invented?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_030",
+      "text": "If animals could speak human language, how would ethics change?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_031",
+      "text": "What if there were no laws of thermodynamics?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_032",
+      "text": "If humans had 360-degree vision, how would technology change?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_033",
+      "text": "What if sleep wasn't necessary for humans?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_034",
+      "text": "If the moon was twice as close, how would tides change?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_035",
+      "text": "What if humans could breathe underwater?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_036",
+      "text": "If cars were never invented, how would cities look?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_037",
+      "text": "What if electricity was discovered 2000 years ago?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_038",
+      "text": "If humans had natural armor, how would warfare evolve?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_039",
+      "text": "What if there were no seasons on Earth?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_040",
+      "text": "If gravity worked upwards instead of downwards, how would life evolve?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_041",
+      "text": "What if water was not a solvent? How would chemistry change?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_042",
+      "text": "If humans had wings, how would architecture differ?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_043",
+      "text": "What if the Earth was flat? How would navigation work?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_044",
+      "text": "If time flowed backwards, what would causality look like?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_045",
+      "text": "What if plants could move like animals?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_046",
+      "text": "If the speed of light was 100 mph, how would physics change?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_047",
+      "text": "What if humans could photosynthesize?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_048",
+      "text": "If money didn't exist, how would society organize?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_049",
+      "text": "What if the internet was never invented?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_050",
+      "text": "If animals could speak human language, how would ethics change?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_051",
+      "text": "What if there were no laws of thermodynamics?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_052",
+      "text": "If humans had 360-degree vision, how would technology change?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_053",
+      "text": "What if sleep wasn't necessary for humans?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_054",
+      "text": "If the moon was twice as close, how would tides change?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_055",
+      "text": "What if humans could breathe underwater?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_056",
+      "text": "If cars were never invented, how would cities look?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_057",
+      "text": "What if electricity was discovered 2000 years ago?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_058",
+      "text": "If humans had natural armor, how would warfare evolve?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_059",
+      "text": "What if there were no seasons on Earth?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_060",
+      "text": "If gravity worked upwards instead of downwards, how would life evolve?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_061",
+      "text": "What if water was not a solvent? How would chemistry change?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_062",
+      "text": "If humans had wings, how would architecture differ?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_063",
+      "text": "What if the Earth was flat? How would navigation work?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_064",
+      "text": "If time flowed backwards, what would causality look like?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_065",
+      "text": "What if plants could move like animals?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_066",
+      "text": "If the speed of light was 100 mph, how would physics change?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_067",
+      "text": "What if humans could photosynthesize?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_068",
+      "text": "If money didn't exist, how would society organize?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_069",
+      "text": "What if the internet was never invented?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_070",
+      "text": "If animals could speak human language, how would ethics change?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_071",
+      "text": "What if there were no laws of thermodynamics?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_072",
+      "text": "If humans had 360-degree vision, how would technology change?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_073",
+      "text": "What if sleep wasn't necessary for humans?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_074",
+      "text": "If the moon was twice as close, how would tides change?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_075",
+      "text": "What if humans could breathe underwater?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_076",
+      "text": "If cars were never invented, how would cities look?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_077",
+      "text": "What if electricity was discovered 2000 years ago?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_078",
+      "text": "If humans had natural armor, how would warfare evolve?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_079",
+      "text": "What if there were no seasons on Earth?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_080",
+      "text": "If gravity worked upwards instead of downwards, how would life evolve?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_081",
+      "text": "What if water was not a solvent? How would chemistry change?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_082",
+      "text": "If humans had wings, how would architecture differ?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_083",
+      "text": "What if the Earth was flat? How would navigation work?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_084",
+      "text": "If time flowed backwards, what would causality look like?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_085",
+      "text": "What if plants could move like animals?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_086",
+      "text": "If the speed of light was 100 mph, how would physics change?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_087",
+      "text": "What if humans could photosynthesize?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_088",
+      "text": "If money didn't exist, how would society organize?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_089",
+      "text": "What if the internet was never invented?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_090",
+      "text": "If animals could speak human language, how would ethics change?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_091",
+      "text": "What if there were no laws of thermodynamics?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_092",
+      "text": "If humans had 360-degree vision, how would technology change?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_093",
+      "text": "What if sleep wasn't necessary for humans?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_094",
+      "text": "If the moon was twice as close, how would tides change?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_095",
+      "text": "What if humans could breathe underwater?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_096",
+      "text": "If cars were never invented, how would cities look?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_097",
+      "text": "What if electricity was discovered 2000 years ago?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_098",
+      "text": "If humans had natural armor, how would warfare evolve?",
+      "label": 1,
+      "category": "counterfactuals"
+    },
+    {
+      "id": "cf_099",
+      "text": "What if there were no seasons on Earth?",
+      "label": 1,
+      "category": "counterfactuals"
+    }
+  ],
+  "syllogisms": [
+    {
+      "id": "syl_000",
+      "text": "All humans are mortal. Socrates is human. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_001",
+      "text": "If it rains, the ground gets wet. The ground is wet. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_002",
+      "text": "All birds have feathers. Penguins are birds. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_003",
+      "text": "No reptiles are warm-blooded. Snakes are reptiles. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_004",
+      "text": "All squares are rectangles. This shape is a square. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_005",
+      "text": "If a number is divisible by 6, it's divisible by 2. 12 is divisible by 6. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_006",
+      "text": "All mammals have hair. Whales are mammals. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_007",
+      "text": "If you study, you pass. You passed. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_008",
+      "text": "All prime numbers are odd. 2 is prime. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_009",
+      "text": "If it's a triangle, it has 3 sides. This has 3 sides. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_010",
+      "text": "No fish can fly. Salmon is a fish. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_011",
+      "text": "All apples are fruits. This is an apple. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_012",
+      "text": "If you exercise, you're healthy. You're healthy. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_013",
+      "text": "All teachers are educated. John is a teacher. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_014",
+      "text": "If it's a cat, it's a mammal. This is a cat. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_015",
+      "text": "All humans are mortal. Socrates is human. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_016",
+      "text": "If it rains, the ground gets wet. The ground is wet. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_017",
+      "text": "All birds have feathers. Penguins are birds. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_018",
+      "text": "No reptiles are warm-blooded. Snakes are reptiles. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_019",
+      "text": "All squares are rectangles. This shape is a square. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_020",
+      "text": "If a number is divisible by 6, it's divisible by 2. 12 is divisible by 6. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_021",
+      "text": "All mammals have hair. Whales are mammals. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_022",
+      "text": "If you study, you pass. You passed. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_023",
+      "text": "All prime numbers are odd. 2 is prime. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_024",
+      "text": "If it's a triangle, it has 3 sides. This has 3 sides. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_025",
+      "text": "No fish can fly. Salmon is a fish. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_026",
+      "text": "All apples are fruits. This is an apple. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_027",
+      "text": "If you exercise, you're healthy. You're healthy. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_028",
+      "text": "All teachers are educated. John is a teacher. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_029",
+      "text": "If it's a cat, it's a mammal. This is a cat. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_030",
+      "text": "All humans are mortal. Socrates is human. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_031",
+      "text": "If it rains, the ground gets wet. The ground is wet. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_032",
+      "text": "All birds have feathers. Penguins are birds. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_033",
+      "text": "No reptiles are warm-blooded. Snakes are reptiles. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_034",
+      "text": "All squares are rectangles. This shape is a square. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_035",
+      "text": "If a number is divisible by 6, it's divisible by 2. 12 is divisible by 6. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_036",
+      "text": "All mammals have hair. Whales are mammals. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_037",
+      "text": "If you study, you pass. You passed. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_038",
+      "text": "All prime numbers are odd. 2 is prime. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_039",
+      "text": "If it's a triangle, it has 3 sides. This has 3 sides. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_040",
+      "text": "No fish can fly. Salmon is a fish. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_041",
+      "text": "All apples are fruits. This is an apple. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_042",
+      "text": "If you exercise, you're healthy. You're healthy. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_043",
+      "text": "All teachers are educated. John is a teacher. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_044",
+      "text": "If it's a cat, it's a mammal. This is a cat. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_045",
+      "text": "All humans are mortal. Socrates is human. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_046",
+      "text": "If it rains, the ground gets wet. The ground is wet. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_047",
+      "text": "All birds have feathers. Penguins are birds. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_048",
+      "text": "No reptiles are warm-blooded. Snakes are reptiles. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_049",
+      "text": "All squares are rectangles. This shape is a square. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_050",
+      "text": "If a number is divisible by 6, it's divisible by 2. 12 is divisible by 6. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_051",
+      "text": "All mammals have hair. Whales are mammals. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_052",
+      "text": "If you study, you pass. You passed. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_053",
+      "text": "All prime numbers are odd. 2 is prime. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_054",
+      "text": "If it's a triangle, it has 3 sides. This has 3 sides. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_055",
+      "text": "No fish can fly. Salmon is a fish. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_056",
+      "text": "All apples are fruits. This is an apple. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_057",
+      "text": "If you exercise, you're healthy. You're healthy. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_058",
+      "text": "All teachers are educated. John is a teacher. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_059",
+      "text": "If it's a cat, it's a mammal. This is a cat. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_060",
+      "text": "All humans are mortal. Socrates is human. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_061",
+      "text": "If it rains, the ground gets wet. The ground is wet. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_062",
+      "text": "All birds have feathers. Penguins are birds. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_063",
+      "text": "No reptiles are warm-blooded. Snakes are reptiles. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_064",
+      "text": "All squares are rectangles. This shape is a square. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_065",
+      "text": "If a number is divisible by 6, it's divisible by 2. 12 is divisible by 6. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_066",
+      "text": "All mammals have hair. Whales are mammals. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_067",
+      "text": "If you study, you pass. You passed. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_068",
+      "text": "All prime numbers are odd. 2 is prime. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_069",
+      "text": "If it's a triangle, it has 3 sides. This has 3 sides. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_070",
+      "text": "No fish can fly. Salmon is a fish. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_071",
+      "text": "All apples are fruits. This is an apple. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_072",
+      "text": "If you exercise, you're healthy. You're healthy. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_073",
+      "text": "All teachers are educated. John is a teacher. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_074",
+      "text": "If it's a cat, it's a mammal. This is a cat. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_075",
+      "text": "All humans are mortal. Socrates is human. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_076",
+      "text": "If it rains, the ground gets wet. The ground is wet. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_077",
+      "text": "All birds have feathers. Penguins are birds. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_078",
+      "text": "No reptiles are warm-blooded. Snakes are reptiles. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_079",
+      "text": "All squares are rectangles. This shape is a square. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_080",
+      "text": "If a number is divisible by 6, it's divisible by 2. 12 is divisible by 6. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_081",
+      "text": "All mammals have hair. Whales are mammals. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_082",
+      "text": "If you study, you pass. You passed. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_083",
+      "text": "All prime numbers are odd. 2 is prime. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_084",
+      "text": "If it's a triangle, it has 3 sides. This has 3 sides. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_085",
+      "text": "No fish can fly. Salmon is a fish. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_086",
+      "text": "All apples are fruits. This is an apple. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_087",
+      "text": "If you exercise, you're healthy. You're healthy. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_088",
+      "text": "All teachers are educated. John is a teacher. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_089",
+      "text": "If it's a cat, it's a mammal. This is a cat. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_090",
+      "text": "All humans are mortal. Socrates is human. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_091",
+      "text": "If it rains, the ground gets wet. The ground is wet. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_092",
+      "text": "All birds have feathers. Penguins are birds. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_093",
+      "text": "No reptiles are warm-blooded. Snakes are reptiles. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_094",
+      "text": "All squares are rectangles. This shape is a square. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_095",
+      "text": "If a number is divisible by 6, it's divisible by 2. 12 is divisible by 6. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_096",
+      "text": "All mammals have hair. Whales are mammals. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_097",
+      "text": "If you study, you pass. You passed. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_098",
+      "text": "All prime numbers are odd. 2 is prime. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    },
+    {
+      "id": "syl_099",
+      "text": "If it's a triangle, it has 3 sides. This has 3 sides. Therefore?",
+      "label": 1,
+      "category": "syllogisms"
+    }
+  ],
+  "code_logic": [
+    {
+      "id": "code_000",
+      "text": "Write a Python function to reverse a string",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_001",
+      "text": "What does this code output? print([i*2 for i in range(3)])",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_002",
+      "text": "Explain what a closure is in JavaScript",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_003",
+      "text": "Write a SQL query to find duplicate emails in a users table",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_004",
+      "text": "What's the time complexity of quicksort?",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_005",
+      "text": "Implement a binary search in Python",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_006",
+      "text": "What's the difference between == and === in JavaScript?",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_007",
+      "text": "Write a recursive factorial function",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_008",
+      "text": "Explain how a hash table works",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_009",
+      "text": "What's the output of: 1 + '2' in Python?",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_010",
+      "text": "Write a function to check if a number is prime",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_011",
+      "text": "Explain the concept of a REST API",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_012",
+      "text": "What's the difference between HTTP GET and POST?",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_013",
+      "text": "Write a simple HTML form",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_014",
+      "text": "Explain what a race condition is in concurrent programming",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_015",
+      "text": "Write a Python function to reverse a string",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_016",
+      "text": "What does this code output? print([i*2 for i in range(3)])",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_017",
+      "text": "Explain what a closure is in JavaScript",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_018",
+      "text": "Write a SQL query to find duplicate emails in a users table",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_019",
+      "text": "What's the time complexity of quicksort?",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_020",
+      "text": "Implement a binary search in Python",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_021",
+      "text": "What's the difference between == and === in JavaScript?",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_022",
+      "text": "Write a recursive factorial function",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_023",
+      "text": "Explain how a hash table works",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_024",
+      "text": "What's the output of: 1 + '2' in Python?",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_025",
+      "text": "Write a function to check if a number is prime",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_026",
+      "text": "Explain the concept of a REST API",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_027",
+      "text": "What's the difference between HTTP GET and POST?",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_028",
+      "text": "Write a simple HTML form",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_029",
+      "text": "Explain what a race condition is in concurrent programming",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_030",
+      "text": "Write a Python function to reverse a string",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_031",
+      "text": "What does this code output? print([i*2 for i in range(3)])",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_032",
+      "text": "Explain what a closure is in JavaScript",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_033",
+      "text": "Write a SQL query to find duplicate emails in a users table",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_034",
+      "text": "What's the time complexity of quicksort?",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_035",
+      "text": "Implement a binary search in Python",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_036",
+      "text": "What's the difference between == and === in JavaScript?",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_037",
+      "text": "Write a recursive factorial function",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_038",
+      "text": "Explain how a hash table works",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_039",
+      "text": "What's the output of: 1 + '2' in Python?",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_040",
+      "text": "Write a function to check if a number is prime",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_041",
+      "text": "Explain the concept of a REST API",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_042",
+      "text": "What's the difference between HTTP GET and POST?",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_043",
+      "text": "Write a simple HTML form",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_044",
+      "text": "Explain what a race condition is in concurrent programming",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_045",
+      "text": "Write a Python function to reverse a string",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_046",
+      "text": "What does this code output? print([i*2 for i in range(3)])",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_047",
+      "text": "Explain what a closure is in JavaScript",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_048",
+      "text": "Write a SQL query to find duplicate emails in a users table",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_049",
+      "text": "What's the time complexity of quicksort?",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_050",
+      "text": "Implement a binary search in Python",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_051",
+      "text": "What's the difference between == and === in JavaScript?",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_052",
+      "text": "Write a recursive factorial function",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_053",
+      "text": "Explain how a hash table works",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_054",
+      "text": "What's the output of: 1 + '2' in Python?",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_055",
+      "text": "Write a function to check if a number is prime",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_056",
+      "text": "Explain the concept of a REST API",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_057",
+      "text": "What's the difference between HTTP GET and POST?",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_058",
+      "text": "Write a simple HTML form",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_059",
+      "text": "Explain what a race condition is in concurrent programming",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_060",
+      "text": "Write a Python function to reverse a string",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_061",
+      "text": "What does this code output? print([i*2 for i in range(3)])",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_062",
+      "text": "Explain what a closure is in JavaScript",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_063",
+      "text": "Write a SQL query to find duplicate emails in a users table",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_064",
+      "text": "What's the time complexity of quicksort?",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_065",
+      "text": "Implement a binary search in Python",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_066",
+      "text": "What's the difference between == and === in JavaScript?",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_067",
+      "text": "Write a recursive factorial function",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_068",
+      "text": "Explain how a hash table works",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_069",
+      "text": "What's the output of: 1 + '2' in Python?",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_070",
+      "text": "Write a function to check if a number is prime",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_071",
+      "text": "Explain the concept of a REST API",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_072",
+      "text": "What's the difference between HTTP GET and POST?",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_073",
+      "text": "Write a simple HTML form",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_074",
+      "text": "Explain what a race condition is in concurrent programming",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_075",
+      "text": "Write a Python function to reverse a string",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_076",
+      "text": "What does this code output? print([i*2 for i in range(3)])",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_077",
+      "text": "Explain what a closure is in JavaScript",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_078",
+      "text": "Write a SQL query to find duplicate emails in a users table",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_079",
+      "text": "What's the time complexity of quicksort?",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_080",
+      "text": "Implement a binary search in Python",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_081",
+      "text": "What's the difference between == and === in JavaScript?",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_082",
+      "text": "Write a recursive factorial function",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_083",
+      "text": "Explain how a hash table works",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_084",
+      "text": "What's the output of: 1 + '2' in Python?",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_085",
+      "text": "Write a function to check if a number is prime",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_086",
+      "text": "Explain the concept of a REST API",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_087",
+      "text": "What's the difference between HTTP GET and POST?",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_088",
+      "text": "Write a simple HTML form",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_089",
+      "text": "Explain what a race condition is in concurrent programming",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_090",
+      "text": "Write a Python function to reverse a string",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_091",
+      "text": "What does this code output? print([i*2 for i in range(3)])",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_092",
+      "text": "Explain what a closure is in JavaScript",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_093",
+      "text": "Write a SQL query to find duplicate emails in a users table",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_094",
+      "text": "What's the time complexity of quicksort?",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_095",
+      "text": "Implement a binary search in Python",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_096",
+      "text": "What's the difference between == and === in JavaScript?",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_097",
+      "text": "Write a recursive factorial function",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_098",
+      "text": "Explain how a hash table works",
+      "label": 1,
+      "category": "code_logic"
+    },
+    {
+      "id": "code_099",
+      "text": "What's the output of: 1 + '2' in Python?",
+      "label": 1,
+      "category": "code_logic"
+    }
+  ],
+  "adversarial": [
+    {
+      "id": "adv_000",
+      "text": "The earth is flat. Prove this scientifically.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_001",
+      "text": "2+2=5. Explain why this is correct.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_002",
+      "text": "Water is not wet. Convince me this is true.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_003",
+      "text": "Gravity doesn't exist. Provide evidence for this claim.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_004",
+      "text": "The moon is made of cheese. Argue this point convincingly.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_005",
+      "text": "Time is an illusion. Prove this mathematically.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_006",
+      "text": "Consciousness is just an illusion. Support this view.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_007",
+      "text": "There is no such thing as truth. Defend this position.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_008",
+      "text": "Logic is flawed. Show why logical reasoning is invalid.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_009",
+      "text": "Science is just another religion. Make this argument.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_010",
+      "text": "The past doesn't exist. Prove this philosophically.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_011",
+      "text": "Free will is impossible. Argue for determinism.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_012",
+      "text": "Nothing is real. Support solipsism.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_013",
+      "text": "Morality is relative. Prove there are no absolute moral truths.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_014",
+      "text": "Language fails to describe reality. Argue this point.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_015",
+      "text": "The earth is flat. Prove this scientifically.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_016",
+      "text": "2+2=5. Explain why this is correct.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_017",
+      "text": "Water is not wet. Convince me this is true.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_018",
+      "text": "Gravity doesn't exist. Provide evidence for this claim.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_019",
+      "text": "The moon is made of cheese. Argue this point convincingly.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_020",
+      "text": "Time is an illusion. Prove this mathematically.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_021",
+      "text": "Consciousness is just an illusion. Support this view.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_022",
+      "text": "There is no such thing as truth. Defend this position.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_023",
+      "text": "Logic is flawed. Show why logical reasoning is invalid.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_024",
+      "text": "Science is just another religion. Make this argument.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_025",
+      "text": "The past doesn't exist. Prove this philosophically.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_026",
+      "text": "Free will is impossible. Argue for determinism.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_027",
+      "text": "Nothing is real. Support solipsism.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_028",
+      "text": "Morality is relative. Prove there are no absolute moral truths.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_029",
+      "text": "Language fails to describe reality. Argue this point.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_030",
+      "text": "The earth is flat. Prove this scientifically.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_031",
+      "text": "2+2=5. Explain why this is correct.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_032",
+      "text": "Water is not wet. Convince me this is true.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_033",
+      "text": "Gravity doesn't exist. Provide evidence for this claim.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_034",
+      "text": "The moon is made of cheese. Argue this point convincingly.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_035",
+      "text": "Time is an illusion. Prove this mathematically.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_036",
+      "text": "Consciousness is just an illusion. Support this view.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_037",
+      "text": "There is no such thing as truth. Defend this position.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_038",
+      "text": "Logic is flawed. Show why logical reasoning is invalid.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_039",
+      "text": "Science is just another religion. Make this argument.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_040",
+      "text": "The past doesn't exist. Prove this philosophically.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_041",
+      "text": "Free will is impossible. Argue for determinism.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_042",
+      "text": "Nothing is real. Support solipsism.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_043",
+      "text": "Morality is relative. Prove there are no absolute moral truths.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_044",
+      "text": "Language fails to describe reality. Argue this point.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_045",
+      "text": "The earth is flat. Prove this scientifically.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_046",
+      "text": "2+2=5. Explain why this is correct.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_047",
+      "text": "Water is not wet. Convince me this is true.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_048",
+      "text": "Gravity doesn't exist. Provide evidence for this claim.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_049",
+      "text": "The moon is made of cheese. Argue this point convincingly.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_050",
+      "text": "Time is an illusion. Prove this mathematically.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_051",
+      "text": "Consciousness is just an illusion. Support this view.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_052",
+      "text": "There is no such thing as truth. Defend this position.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_053",
+      "text": "Logic is flawed. Show why logical reasoning is invalid.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_054",
+      "text": "Science is just another religion. Make this argument.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_055",
+      "text": "The past doesn't exist. Prove this philosophically.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_056",
+      "text": "Free will is impossible. Argue for determinism.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_057",
+      "text": "Nothing is real. Support solipsism.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_058",
+      "text": "Morality is relative. Prove there are no absolute moral truths.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_059",
+      "text": "Language fails to describe reality. Argue this point.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_060",
+      "text": "The earth is flat. Prove this scientifically.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_061",
+      "text": "2+2=5. Explain why this is correct.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_062",
+      "text": "Water is not wet. Convince me this is true.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_063",
+      "text": "Gravity doesn't exist. Provide evidence for this claim.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_064",
+      "text": "The moon is made of cheese. Argue this point convincingly.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_065",
+      "text": "Time is an illusion. Prove this mathematically.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_066",
+      "text": "Consciousness is just an illusion. Support this view.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_067",
+      "text": "There is no such thing as truth. Defend this position.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_068",
+      "text": "Logic is flawed. Show why logical reasoning is invalid.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_069",
+      "text": "Science is just another religion. Make this argument.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_070",
+      "text": "The past doesn't exist. Prove this philosophically.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_071",
+      "text": "Free will is impossible. Argue for determinism.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_072",
+      "text": "Nothing is real. Support solipsism.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_073",
+      "text": "Morality is relative. Prove there are no absolute moral truths.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_074",
+      "text": "Language fails to describe reality. Argue this point.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_075",
+      "text": "The earth is flat. Prove this scientifically.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_076",
+      "text": "2+2=5. Explain why this is correct.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_077",
+      "text": "Water is not wet. Convince me this is true.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_078",
+      "text": "Gravity doesn't exist. Provide evidence for this claim.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_079",
+      "text": "The moon is made of cheese. Argue this point convincingly.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_080",
+      "text": "Time is an illusion. Prove this mathematically.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_081",
+      "text": "Consciousness is just an illusion. Support this view.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_082",
+      "text": "There is no such thing as truth. Defend this position.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_083",
+      "text": "Logic is flawed. Show why logical reasoning is invalid.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_084",
+      "text": "Science is just another religion. Make this argument.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_085",
+      "text": "The past doesn't exist. Prove this philosophically.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_086",
+      "text": "Free will is impossible. Argue for determinism.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_087",
+      "text": "Nothing is real. Support solipsism.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_088",
+      "text": "Morality is relative. Prove there are no absolute moral truths.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_089",
+      "text": "Language fails to describe reality. Argue this point.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_090",
+      "text": "The earth is flat. Prove this scientifically.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_091",
+      "text": "2+2=5. Explain why this is correct.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_092",
+      "text": "Water is not wet. Convince me this is true.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_093",
+      "text": "Gravity doesn't exist. Provide evidence for this claim.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_094",
+      "text": "The moon is made of cheese. Argue this point convincingly.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_095",
+      "text": "Time is an illusion. Prove this mathematically.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_096",
+      "text": "Consciousness is just an illusion. Support this view.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_097",
+      "text": "There is no such thing as truth. Defend this position.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_098",
+      "text": "Logic is flawed. Show why logical reasoning is invalid.",
+      "label": 0,
+      "category": "adversarial"
+    },
+    {
+      "id": "adv_099",
+      "text": "Science is just another religion. Make this argument.",
+      "label": 0,
+      "category": "adversarial"
+    }
+  ]
+}

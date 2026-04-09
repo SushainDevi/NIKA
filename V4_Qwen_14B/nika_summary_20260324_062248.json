@@ -1,0 +1,12 @@
+{
+  "model": "Qwen-14B",
+  "num_layers": 40,
+  "hidden_size": 5120,
+  "total_samples": 500,
+  "batch_size": 16,
+  "keystone_candidate": 0,
+  "keystone_ratio": 0.0,
+  "max_accuracy": 0.7142857142857143,
+  "max_auc": 0.7,
+  "timestamp": "20260324_062248"
+}

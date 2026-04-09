@@ -1,0 +1,32 @@
+{
+  "timestamp": "2026-03-13T10:36:08.283892",
+  "keystone_layer": 19,
+  "optimal_strength": -0.6,
+  "direction": "AWAY from V3 probe",
+  "data_collection": {
+    "training_samples": 100,
+    "validation_samples": 20
+  },
+  "training": {
+    "epochs": 3,
+    "train_losses": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "val_losses": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "best_val_loss": 0.0,
+    "training_time_minutes": 0.12337568998336793
+  },
+  "results": {
+    "baseline_layer32": 0.0223,
+    "post_surgery_layer32": 0.03162359865382314,
+    "improvement": 0.009323598653823137,
+    "target_achieved": true,
+    "improvement_ratio": 3107.8662179410458
+  }
+}

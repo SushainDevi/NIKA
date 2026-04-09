@@ -1,0 +1,585 @@
+{
+  "timestamp": "20260327_094514",
+  "keystone_layer": "up_1_attn_2",
+  "optimal_strength": 20.0,
+  "baseline_faithfulness": 0.5223144516534561,
+  "max_faithfulness": 0.5371715019691354,
+  "improvement": 0.014857050315679299,
+  "improvement_percent": 2.8444647220936314,
+  "strength_results": {
+    "-3.0": [
+      {
+        "prompt": "A cat sitting on a wooden chair",
+        "faithfulness_score": 0.5174339713791769,
+        "clip_similarity": 0.5,
+        "object_presence": 0.5471454409553116,
+        "quality_score": 0.5109677969752782,
+        "artifact_score": 0.5272148132324219,
+        "sharpness": 0.0865376740694046,
+        "entropy": 7.487358639523293
+      },
+      {
+        "prompt": "A red apple on a wooden table",
+        "faithfulness_score": 0.5221050594776395,
+        "clip_similarity": 0.5,
+        "object_presence": 0.5615249398709179,
+        "quality_score": 0.5121585917212137,
+        "artifact_score": 0.6218111038208007,
+        "sharpness": 0.10632767528295517,
+        "entropy": 7.203203155160169
+      },
+      {
+        "prompt": "A dog playing fetch in a park",
+        "faithfulness_score": 0.5194701765274525,
+        "clip_similarity": 0.5,
+        "object_presence": 0.5314991394158296,
+        "quality_score": 0.5334014490090124,
+        "artifact_score": 0.5208913803100585,
+        "sharpness": 0.0791940838098526,
+        "entropy": 7.48273279616773
+      },
+      {
+        "prompt": "A butterfly landing on a flower",
+        "faithfulness_score": 0.5520486094614154,
+        "clip_similarity": 0.5,
+        "object_presence": 0.6257289761787108,
+        "quality_score": 0.547766388692674,
+        "artifact_score": 0.5105499267578125,
+        "sharpness": 0.09570488333702087,
+        "entropy": 7.438745776437662
+      },
+      {
+        "prompt": "A car driving on a sunny road",
+        "faithfulness_score": 0.5763148014065086,
+        "clip_similarity": 0.5,
+        "object_presence": 0.7047768964471673,
+        "quality_score": 0.5496057749078613,
+        "artifact_score": 0.597358512878418,
+        "sharpness": 0.14090895652770996,
+        "entropy": 7.623046017602098
+      },
+      {
+        "prompt": "A cup of coffee on a wooden desk",
+        "faithfulness_score": 0.5086478257557956,
+        "clip_similarity": 0.5,
+        "object_presence": 0.5191151638678633,
+        "quality_score": 0.5097109219847886,
+        "artifact_score": 0.6254079818725586,
+        "sharpness": 0.12544117867946625,
+        "entropy": 6.900397869487664
+      },
+      {
+        "prompt": "A bird flying in a blue sky",
+        "faithfulness_score": 0.4402204525540129,
+        "clip_similarity": 0.5,
+        "object_presence": 0.3497189581279145,
+        "quality_score": 0.45101588371879503,
+        "artifact_score": 0.43010940551757815,
+        "sharpness": 0.03397289663553238,
+        "entropy": 6.219325531637397
+      },
+      {
+        "prompt": "A boat sailing on a calm lake",
+        "faithfulness_score": 0.54441996507,
+        "clip_similarity": 0.5,
+        "object_presence": 0.6354410506616762,
+        "quality_score": 0.5126254995716573,
+        "artifact_score": 0.5511741638183594,
+        "sharpness": 0.10458225011825562,
+        "entropy": 7.48628708538361
+      }
+    ],
+    "0": [
+      {
+        "prompt": "A cat sitting on a wooden chair",
+        "faithfulness_score": 0.5169919888509887,
+        "clip_similarity": 0.5,
+        "object_presence": 0.5458421453050305,
+        "quality_score": 0.5107978175315985,
+        "artifact_score": 0.5228866577148438,
+        "sharpness": 0.08415208011865616,
+        "entropy": 7.488260575878553
+      },
+      {
+        "prompt": "A red apple on a wooden table",
+        "faithfulness_score": 0.5212042391421646,
+        "clip_similarity": 0.5,
+        "object_presence": 0.5600574807754458,
+        "quality_score": 0.510623316365103,
+        "artifact_score": 0.6093530654907227,
+        "sharpness": 0.10160427540540695,
+        "entropy": 7.170047673308693
+      },
+      {
+        "prompt": "A dog playing fetch in a park",
+        "faithfulness_score": 0.5131416736126684,
+        "clip_similarity": 0.5,
+        "object_presence": 0.5164080635815943,
+        "quality_score": 0.5273975151273003,
+        "artifact_score": 0.5020269393920899,
+        "sharpness": 0.06933669745922089,
+        "entropy": 7.448927577312439
+      },
+      {
+        "prompt": "A butterfly landing on a flower",
+        "faithfulness_score": 0.5534445297996037,
+        "clip_similarity": 0.5,
+        "object_presence": 0.6284919388554203,
+        "quality_score": 0.5496564938099254,
+        "artifact_score": 0.5091714859008789,
+        "sharpness": 0.09638302773237228,
+        "entropy": 7.493287570384562
+      },
+      {
+        "prompt": "A car driving on a sunny road",
+        "faithfulness_score": 0.5765500635680787,
+        "clip_similarity": 0.5,
+        "object_presence": 0.7042383388448371,
+        "quality_score": 0.5509285397154251,
+        "artifact_score": 0.5967817306518555,
+        "sharpness": 0.1405639797449112,
+        "entropy": 7.623763654461415
+      },
+      {
+        "prompt": "A cup of coffee on a wooden desk",
+        "faithfulness_score": 0.5105661619905036,
+        "clip_similarity": 0.5,
+        "object_presence": 0.5245310620502862,
+        "quality_score": 0.5106894779180594,
+        "artifact_score": 0.6167957305908203,
+        "sharpness": 0.12347831577062607,
+        "entropy": 6.912615463654543
+      },
+      {
+        "prompt": "A bird flying in a blue sky",
+        "faithfulness_score": 0.4409373176344248,
+        "clip_similarity": 0.5,
+        "object_presence": 0.3520250095536225,
+        "quality_score": 0.4510993825611269,
+        "artifact_score": 0.43018493652343753,
+        "sharpness": 0.0346795953810215,
+        "entropy": 6.2103467236893835
+      },
+      {
+        "prompt": "A boat sailing on a calm lake",
+        "faithfulness_score": 0.5456796386292169,
+        "clip_similarity": 0.5,
+        "object_presence": 0.6399208578589544,
+        "quality_score": 0.512344604238435,
+        "artifact_score": 0.5524421691894531,
+        "sharpness": 0.10414819419384003,
+        "entropy": 7.454362686620214
+      }
+    ],
+    "2.0": [
+      {
+        "prompt": "A cat sitting on a wooden chair",
+        "faithfulness_score": 0.51832348299306,
+        "clip_similarity": 0.5,
+        "object_presence": 0.5505237494409622,
+        "quality_score": 0.5105545272025711,
+        "artifact_score": 0.5191696166992188,
+        "sharpness": 0.08215421438217163,
+        "entropy": 7.476143517790625
+      },
+      {
+        "prompt": "A red apple on a wooden table",
+        "faithfulness_score": 0.5234996339409635,
+        "clip_similarity": 0.5,
+        "object_presence": 0.5677120176676967,
+        "quality_score": 0.5106200954688485,
+        "artifact_score": 0.6025054931640625,
+        "sharpness": 0.09931876510381699,
+        "entropy": 7.150101264708505
+      },
+      {
+        "prompt": "A dog playing fetch in a park",
+        "faithfulness_score": 0.5207075367671379,
+        "clip_similarity": 0.5,
+        "object_presence": 0.5295625015951513,
+        "quality_score": 0.539462620961975,
+        "artifact_score": 0.5151144027709961,
+        "sharpness": 0.07757165282964706,
+        "entropy": 7.497457641706814
+      },
+      {
+        "prompt": "A butterfly landing on a flower",
+        "faithfulness_score": 0.5600777380882745,
+        "clip_similarity": 0.5,
+        "object_presence": 0.6444125653418717,
+        "quality_score": 0.5558465616190433,
+        "artifact_score": 0.5183925628662109,
+        "sharpness": 0.10591357946395874,
+        "entropy": 7.507673887519835
+      },
+      {
+        "prompt": "A car driving on a sunny road",
+        "faithfulness_score": 0.576838505849715,
+        "clip_similarity": 0.5,
+        "object_presence": 0.7037810293021085,
+        "quality_score": 0.5523473235302747,
+        "artifact_score": 0.596644401550293,
+        "sharpness": 0.14034689962863922,
+        "entropy": 7.620327551630594
+      },
+      {
+        "prompt": "A cup of coffee on a wooden desk",
+        "faithfulness_score": 0.5140351886297576,
+        "clip_similarity": 0.5,
+        "object_presence": 0.5355668210627177,
+        "quality_score": 0.5112171410364745,
+        "artifact_score": 0.6120481491088867,
+        "sharpness": 0.12319247424602509,
+        "entropy": 6.892316266196056
+      },
+      {
+        "prompt": "A bird flying in a blue sky",
+        "faithfulness_score": 0.44236792096814925,
+        "clip_similarity": 0.5,
+        "object_presence": 0.35617176899228087,
+        "quality_score": 0.45172130090154994,
+        "artifact_score": 0.43004875183105473,
+        "sharpness": 0.03523426130414009,
+        "entropy": 6.218638198664279
+      },
+      {
+        "prompt": "A boat sailing on a calm lake",
+        "faithfulness_score": 0.5454497221010349,
+        "clip_similarity": 0.5,
+        "object_presence": 0.6388227770935462,
+        "quality_score": 0.5126762965765703,
+        "artifact_score": 0.5541450500488281,
+        "sharpness": 0.10373763740062714,
+        "entropy": 7.440208488931999
+      }
+    ],
+    "5.0": [
+      {
+        "prompt": "A cat sitting on a wooden chair",
+        "faithfulness_score": 0.5222497368342417,
+        "clip_similarity": 0.5,
+        "object_presence": 0.5625507477643624,
+        "quality_score": 0.51161504168311,
+        "artifact_score": 0.5169105529785156,
+        "sharpness": 0.08086823672056198,
+        "entropy": 7.476172150452692
+      },
+      {
+        "prompt": "A red apple on a wooden table",
+        "faithfulness_score": 0.5260656165154071,
+        "clip_similarity": 0.5,
+        "object_presence": 0.5762457897726001,
+        "quality_score": 0.5106395986120901,
+        "artifact_score": 0.5925136566162109,
+        "sharpness": 0.0969134271144867,
+        "entropy": 7.130850256096526
+      },
+      {
+        "prompt": "A dog playing fetch in a park",
+        "faithfulness_score": 0.5144759739978273,
+        "clip_similarity": 0.5,
+        "object_presence": 0.5161634070655695,
+        "quality_score": 0.5320898395938549,
+        "artifact_score": 0.49807186126708985,
+        "sharpness": 0.06915392726659775,
+        "entropy": 7.449604180376923
+      },
+      {
+        "prompt": "A butterfly landing on a flower",
+        "faithfulness_score": 0.5594807358684137,
+        "clip_similarity": 0.5,
+        "object_presence": 0.6431537922703561,
+        "quality_score": 0.555115327291023,
+        "artifact_score": 0.5163103103637695,
+        "sharpness": 0.1050344780087471,
+        "entropy": 7.513233126873375
+      },
+      {
+        "prompt": "A car driving on a sunny road",
+        "faithfulness_score": 0.5775311974348035,
+        "clip_similarity": 0.5,
+        "object_presence": 0.7030721505479928,
+        "quality_score": 0.5553651742346856,
+        "artifact_score": 0.5976892471313476,
+        "sharpness": 0.14001139998435974,
+        "entropy": 7.614948009515675
+      },
+      {
+        "prompt": "A cup of coffee on a wooden desk",
+        "faithfulness_score": 0.5175504515651321,
+        "clip_similarity": 0.5,
+        "object_presence": 0.5461699562729867,
+        "quality_score": 0.5123315489441205,
+        "artifact_score": 0.5987163543701172,
+        "sharpness": 0.12022437155246735,
+        "entropy": 6.886725898265995
+      },
+      {
+        "prompt": "A bird flying in a blue sky",
+        "faithfulness_score": 0.4433212976944638,
+        "clip_similarity": 0.5,
+        "object_presence": 0.35887784739047573,
+        "quality_score": 0.4521931449244037,
+        "artifact_score": 0.4290199279785156,
+        "sharpness": 0.03570093587040901,
+        "entropy": 6.226743675214815
+      },
+      {
+        "prompt": "A boat sailing on a calm lake",
+        "faithfulness_score": 0.5448085594069385,
+        "clip_similarity": 0.5,
+        "object_presence": 0.6358229730419133,
+        "quality_score": 0.513538891647882,
+        "artifact_score": 0.5550445556640625,
+        "sharpness": 0.10210869461297989,
+        "entropy": 7.428600317625259
+      }
+    ],
+    "10.0": [
+      {
+        "prompt": "A cat sitting on a wooden chair",
+        "faithfulness_score": 0.5271580787643624,
+        "clip_similarity": 0.5,
+        "object_presence": 0.5777960151784833,
+        "quality_score": 0.512730914036058,
+        "artifact_score": 0.5119552612304688,
+        "sharpness": 0.07823633402585983,
+        "entropy": 7.4649659651000535
+      },
+      {
+        "prompt": "A red apple on a wooden table",
+        "faithfulness_score": 0.5351902804925636,
+        "clip_similarity": 0.5,
+        "object_presence": 0.6053322817461624,
+        "quality_score": 0.5119686532290494,
+        "artifact_score": 0.5674854278564453,
+        "sharpness": 0.09054180979728699,
+        "entropy": 7.090297804742544
+      },
+      {
+        "prompt": "A dog playing fetch in a park",
+        "faithfulness_score": 0.5145408234532707,
+        "clip_similarity": 0.5,
+        "object_presence": 0.5115139114990448,
+        "quality_score": 0.5369555000118575,
+        "artifact_score": 0.4915761947631836,
+        "sharpness": 0.06620551645755768,
+        "entropy": 7.43446320264232
+      },
+      {
+        "prompt": "A butterfly landing on a flower",
+        "faithfulness_score": 0.5587093252025631,
+        "clip_similarity": 0.5,
+        "object_presence": 0.6381185981073151,
+        "quality_score": 0.5575791525678953,
+        "artifact_score": 0.5162164688110351,
+        "sharpness": 0.10283508151769638,
+        "entropy": 7.465226242024484
+      },
+      {
+        "prompt": "A car driving on a sunny road",
+        "faithfulness_score": 0.5786155021544233,
+        "clip_similarity": 0.5,
+        "object_presence": 0.7009003352960843,
+        "quality_score": 0.5611513385519933,
+        "artifact_score": 0.5998115539550781,
+        "sharpness": 0.13861766457557678,
+        "entropy": 7.617978745605313
+      },
+      {
+        "prompt": "A cup of coffee on a wooden desk",
+        "faithfulness_score": 0.5231736107878938,
+        "clip_similarity": 0.5,
+        "object_presence": 0.5628539759725487,
+        "quality_score": 0.5143913933204307,
+        "artifact_score": 0.5845806121826171,
+        "sharpness": 0.11411861330270767,
+        "entropy": 6.909024444633147
+      },
+      {
+        "prompt": "A bird flying in a blue sky",
+        "faithfulness_score": 0.4508445540420167,
+        "clip_similarity": 0.5,
+        "object_presence": 0.381028732284838,
+        "quality_score": 0.45511978118855084,
+        "artifact_score": 0.4305002212524414,
+        "sharpness": 0.037392307072877884,
+        "entropy": 6.251808494087323
+      },
+      {
+        "prompt": "A boat sailing on a calm lake",
+        "faithfulness_score": 0.5440221808734322,
+        "clip_similarity": 0.5,
+        "object_presence": 0.6309234645168063,
+        "quality_score": 0.5158171383946344,
+        "artifact_score": 0.5539110183715821,
+        "sharpness": 0.09961657971143723,
+        "entropy": 7.400659711072299
+      }
+    ],
+    "15.0": [
+      {
+        "prompt": "A cat sitting on a wooden chair",
+        "faithfulness_score": 0.5330560568046201,
+        "clip_similarity": 0.5,
+        "object_presence": 0.5939360865867246,
+        "quality_score": 0.5162507694286755,
+        "artifact_score": 0.5073799133300781,
+        "sharpness": 0.07578369975090027,
+        "entropy": 7.457431876890347
+      },
+      {
+        "prompt": "A red apple on a wooden table",
+        "faithfulness_score": 0.5333704693444078,
+        "clip_similarity": 0.5,
+        "object_presence": 0.5955123014912792,
+        "quality_score": 0.5157225963234137,
+        "artifact_score": 0.5444793701171875,
+        "sharpness": 0.08418117463588715,
+        "entropy": 7.061314500997003
+      },
+      {
+        "prompt": "A dog playing fetch in a park",
+        "faithfulness_score": 0.5162493825180868,
+        "clip_similarity": 0.5,
+        "object_presence": 0.5091053274219006,
+        "quality_score": 0.5450592809717221,
+        "artifact_score": 0.4870128631591797,
+        "sharpness": 0.06465772539377213,
+        "entropy": 7.427708880266707
+      },
+      {
+        "prompt": "A butterfly landing on a flower",
+        "faithfulness_score": 0.5732253709505157,
+        "clip_similarity": 0.5,
+        "object_presence": 0.6585867512574634,
+        "quality_score": 0.5854978185775892,
+        "artifact_score": 0.5432720184326172,
+        "sharpness": 0.11678460240364075,
+        "entropy": 7.393231858835271
+      },
+      {
+        "prompt": "A car driving on a sunny road",
+        "faithfulness_score": 0.5789091860935485,
+        "clip_similarity": 0.5,
+        "object_presence": 0.6918764570999865,
+        "quality_score": 0.5711541632118416,
+        "artifact_score": 0.6037431716918945,
+        "sharpness": 0.1332964301109314,
+        "entropy": 7.605519324310915
+      },
+      {
+        "prompt": "A cup of coffee on a wooden desk",
+        "faithfulness_score": 0.5242454887615443,
+        "clip_similarity": 0.5,
+        "object_presence": 0.5621549559351382,
+        "quality_score": 0.5186633399366762,
+        "artifact_score": 0.5785833358764648,
+        "sharpness": 0.11082349717617035,
+        "entropy": 6.93245782451447
+      },
+      {
+        "prompt": "A bird flying in a blue sky",
+        "faithfulness_score": 0.4603191058569698,
+        "clip_similarity": 0.5,
+        "object_presence": 0.40948784449653025,
+        "quality_score": 0.4582425083600358,
+        "artifact_score": 0.43182029724121096,
+        "sharpness": 0.03785720095038414,
+        "entropy": 6.2542065310728585
+      },
+      {
+        "prompt": "A boat sailing on a calm lake",
+        "faithfulness_score": 0.5430686668221412,
+        "clip_similarity": 0.5,
+        "object_presence": 0.6235217445514993,
+        "quality_score": 0.5200404781889711,
+        "artifact_score": 0.5503484725952148,
+        "sharpness": 0.09539157152175903,
+        "entropy": 7.382991182936969
+      }
+    ],
+    "20.0": [
+      {
+        "prompt": "A cat sitting on a wooden chair",
+        "faithfulness_score": 0.53344880228078,
+        "clip_similarity": 0.5,
+        "object_presence": 0.5897183781090582,
+        "quality_score": 0.5217776294935417,
+        "artifact_score": 0.5043346405029298,
+        "sharpness": 0.07348790764808655,
+        "entropy": 7.4414045695898405
+      },
+      {
+        "prompt": "A red apple on a wooden table",
+        "faithfulness_score": 0.5318096396661813,
+        "clip_similarity": 0.5,
+        "object_presence": 0.5862602884323127,
+        "quality_score": 0.5197718437882917,
+        "artifact_score": 0.5300060272216797,
+        "sharpness": 0.07884633541107178,
+        "entropy": 7.042090881260734
+      },
+      {
+        "prompt": "A dog playing fetch in a park",
+        "faithfulness_score": 0.5184570548434386,
+        "clip_similarity": 0.5,
+        "object_presence": 0.5069588285974186,
+        "quality_score": 0.5545646875473766,
+        "artifact_score": 0.4836431503295899,
+        "sharpness": 0.06334762275218964,
+        "entropy": 7.4179951886269535
+      },
+      {
+        "prompt": "A butterfly landing on a flower",
+        "faithfulness_score": 0.5914524589684967,
+        "clip_similarity": 0.5,
+        "object_presence": 0.7078437674335717,
+        "quality_score": 0.5969977624614177,
+        "artifact_score": 0.6095287322998046,
+        "sharpness": 0.14553900063037872,
+        "entropy": 7.476797294296067
+      },
+      {
+        "prompt": "A car driving on a sunny road",
+        "faithfulness_score": 0.5806682276255284,
+        "clip_similarity": 0.5,
+        "object_presence": 0.6849712721004373,
+        "quality_score": 0.5839228199846571,
+        "artifact_score": 0.6012351989746094,
+        "sharpness": 0.12899069488048553,
+        "entropy": 7.608457738326473
+      },
+      {
+        "prompt": "A cup of coffee on a wooden desk",
+        "faithfulness_score": 0.5249009047710441,
+        "clip_similarity": 0.5,
+        "object_presence": 0.5591599489091774,
+        "quality_score": 0.5238430669943029,
+        "artifact_score": 0.5741029739379883,
+        "sharpness": 0.10831146687269211,
+        "entropy": 6.955386765128883
+      },
+      {
+        "prompt": "A bird flying in a blue sky",
+        "faithfulness_score": 0.4729335544957296,
+        "clip_similarity": 0.5,
+        "object_presence": 0.4469499740140955,
+        "quality_score": 0.4628285409716697,
+        "artifact_score": 0.4329807281494141,
+        "sharpness": 0.038740742951631546,
+        "entropy": 6.279835128253082
+      },
+      {
+        "prompt": "A boat sailing on a calm lake",
+        "faithfulness_score": 0.5437013731018847,
+        "clip_similarity": 0.5,
+        "object_presence": 0.6180767417560914,
+        "quality_score": 0.5275945019168579,
+        "artifact_score": 0.5464426040649414,
+        "sharpness": 0.09206743538379669,
+        "entropy": 7.381516183035923
+      }
+    ]
+  }
+}

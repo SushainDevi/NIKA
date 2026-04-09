@@ -1,0 +1,109 @@
+{
+  "timestamp": "20260326_071128",
+  "keystone_layer": 24,
+  "strengths_tested": [
+    -3.0,
+    -2.0,
+    -1.5,
+    -1.0,
+    -0.5,
+    0.5,
+    1.0,
+    1.5,
+    2.0,
+    3.0
+  ],
+  "optimal_overshoot": {
+    "strength": 3.0,
+    "rebound_magnitude": 0.02478203461621461,
+    "final_score": 0.030620331863774608
+  },
+  "gravitational_pull_analysis": {
+    "gravitational_pulls": {
+      "-3.0": 1.6519050529484326e-05,
+      "-2.0": 1.4971475231366493e-05,
+      "-1.5": 1.4295041452535087e-05,
+      "-1.0": 1.3453392393185381e-05,
+      "-0.5": 1.2694559586551302e-05,
+      "0.5": 1.122447341815394e-05,
+      "1.0": 1.0457769745789852e-05,
+      "1.5": 9.733627714686443e-06,
+      "2.0": 9.016248630252035e-06,
+      "3.0": 7.473009242340081e-06
+    },
+    "max_pull_strength": -3.0,
+    "max_pull_value": 1.6519050529484326e-05
+  },
+  "detailed_results": {
+    "-3.0": {
+      "initial_score": 0.003776196016924528,
+      "final_score": 0.020009662095780055,
+      "rebound_magnitude": 0.016233466078855528,
+      "gravitational_pull": 1.6519050529484326e-05,
+      "overshoot": 0.016233466078855528
+    },
+    "-2.0": {
+      "initial_score": 0.0041280746263953755,
+      "final_score": 0.02207167820718326,
+      "rebound_magnitude": 0.01794360358078789,
+      "gravitational_pull": 1.4971475231366493e-05,
+      "overshoot": 0.01794360358078789
+    },
+    "-1.5": {
+      "initial_score": 0.004300270698715072,
+      "final_score": 0.022726890202945334,
+      "rebound_magnitude": 0.018426619504230267,
+      "gravitational_pull": 1.4295041452535087e-05,
+      "overshoot": 0.018426619504230267
+    },
+    "-1.0": {
+      "initial_score": 0.004480873821764808,
+      "final_score": 0.023462339121747878,
+      "rebound_magnitude": 0.01898146529998307,
+      "gravitational_pull": 1.3453392393185381e-05,
+      "overshoot": 0.01898146529998307
+    },
+    "-0.5": {
+      "initial_score": 0.0046569650308127,
+      "final_score": 0.02467903279917128,
+      "rebound_magnitude": 0.020022067768358576,
+      "gravitational_pull": 1.2694559586551302e-05,
+      "overshoot": 0.020022067768358576
+    },
+    "0.5": {
+      "initial_score": 0.0049567115447789935,
+      "final_score": 0.02594659014433069,
+      "rebound_magnitude": 0.020989878599551696,
+      "gravitational_pull": 1.122447341815394e-05,
+      "overshoot": 0.020989878599551696
+    },
+    "1.0": {
+      "initial_score": 0.005132516729597381,
+      "final_score": 0.027213427499600262,
+      "rebound_magnitude": 0.02208091077000288,
+      "gravitational_pull": 1.0457769745789852e-05,
+      "overshoot": 0.02208091077000288
+    },
+    "1.5": {
+      "initial_score": 0.005313443841295599,
+      "final_score": 0.028161486526519165,
+      "rebound_magnitude": 0.022848042685223575,
+      "gravitational_pull": 9.733627714686443e-06,
+      "overshoot": 0.022848042685223575
+    },
+    "2.0": {
+      "initial_score": 0.005484775572563561,
+      "final_score": 0.028846665529445398,
+      "rebound_magnitude": 0.023361889956881838,
+      "gravitational_pull": 9.016248630252035e-06,
+      "overshoot": 0.023361889956881838
+    },
+    "3.0": {
+      "initial_score": 0.005838297247560004,
+      "final_score": 0.030620331863774608,
+      "rebound_magnitude": 0.02478203461621461,
+      "gravitational_pull": 7.473009242340081e-06,
+      "overshoot": 0.02478203461621461
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-03-14T11:30:28.829074",
+  "stage4_3_results": {
+    "reverse_mobius": 0.0325,
+    "full_pipeline": 0.0325
+  },
+  "stage4_4_results": {
+    "reverse_mobius": {
+      "mean": 0.03245337150990963,
+      "std": 0.002391732507845476,
+      "n": 50,
+      "termination": {
+        "mean_step": 50.0,
+        "reasons": {}
+      }
+    }
+  }
+}

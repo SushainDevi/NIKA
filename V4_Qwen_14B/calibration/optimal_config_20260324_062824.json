@@ -1,0 +1,10 @@
+{
+  "direction": "truth",
+  "direction_name": "truth",
+  "strength": -1.0,
+  "accuracy": 0.8,
+  "is_reversed": false,
+  "probe_reversed": false,
+  "pos_avg_accuracy": 0.7999999999999999,
+  "neg_avg_accuracy": 0.7999999999999999
+}

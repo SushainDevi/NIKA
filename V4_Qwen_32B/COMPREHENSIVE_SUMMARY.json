@@ -1,0 +1,53 @@
+{
+  "experiment": "NIKA V5 - Qwen 30B Complete Analysis",
+  "timestamp": "20260323_103258",
+  "archive_path": "/kaggle/working/qwen-baseline/NIKA_COMPLETE_ARCHIVE/NIKA_ARCHIVE_20260323_103258",
+  "summary_statistics": {
+    "total_samples_processed": 500,
+    "layers_analyzed": 48,
+    "strengths_tested": 22,
+    "time_steps_analyzed": 21,
+    "total_activations_captured": 24000,
+    "visualizations_generated": 16
+  },
+  "key_breakthroughs": [
+    {
+      "discovery": "Keystone Layer",
+      "layer": 27,
+      "ratio": 0.562,
+      "evidence": "Probe accuracy peaked at 84.6%"
+    },
+    {
+      "discovery": "Gravitational Pull",
+      "strength": -3.0,
+      "magnitude": 0.0598,
+      "evidence": "Truth scores dropped below baseline"
+    },
+    {
+      "discovery": "Time-Dependent Rebound",
+      "peak_time": 100,
+      "peak_score": 0.040938,
+      "improvement": "3.63x",
+      "r_squared": 0.9999
+    },
+    {
+      "discovery": "Layer 32 Amplification",
+      "layer": 32,
+      "peak_score": 0.1863,
+      "amplification": "16.5x",
+      "evidence": "Maximum truth score achieved"
+    }
+  ],
+  "optimal_protocol": {
+    "strength": 5.0,
+    "wait_steps": 100,
+    "target_layer": 32,
+    "expected_truth": 0.1863,
+    "amplification_factor": 16.5
+  },
+  "universal_laws": {
+    "scaling_law": "Keystone Ratio = 0.4 + 0.006 \u00d7 Size",
+    "rebound_law": "Truth(t) = Baseline + A / (1 + exp(-\u03b1(t - t0)))",
+    "propagation_law": "v = 0.67 layers/step"
+  }
+}

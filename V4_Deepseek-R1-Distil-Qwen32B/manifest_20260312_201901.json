@@ -1,0 +1,19 @@
+{
+  "timestamp": "2026-03-12T20:19:02.282889",
+  "zip_file": "nika_v4_complete_backup_20260312_201901.zip",
+  "zip_size_mb": 2.664647102355957,
+  "total_files": 137,
+  "directories": {
+    "prompts": 1,
+    "v3_probes": 48,
+    "v4_atlas": 95,
+    "stage2_resonance": 5
+  },
+  "contents": {
+    "stage0_samples": 500,
+    "stage1_baseline": 100,
+    "stage1_interventions": 300,
+    "stage2_conditions": 4,
+    "stage2_samples": 120
+  }
+}

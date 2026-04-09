@@ -1,0 +1,17 @@
+{
+  "keystone_layer": 13,
+  "surgical_zone": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "optimal_strength": -1.0,
+  "lora_rank": 64,
+  "lora_alpha": 128,
+  "trainable_params": 36700160,
+  "domino_amplification": 85.07059173023465
+}

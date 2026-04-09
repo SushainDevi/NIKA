@@ -1,0 +1,98 @@
+{
+  "timestamp": "20260328_100526",
+  "layers_tested": [
+    "down_blocks.1.attentions.0.transformer_blocks.0.attn2",
+    "up_blocks.1.attentions.1.transformer_blocks.0.attn2",
+    "down_blocks.1.attentions.0.transformer_blocks.1.attn2",
+    "up_blocks.1.attentions.2.transformer_blocks.0.attn2",
+    "up_blocks.1.attentions.0.transformer_blocks.0.attn2"
+  ],
+  "concept_specialization": {
+    "down_blocks.1.attentions.0.transformer_blocks.0.attn2": {
+      "organic": 0.007204797378345305,
+      "geometric": -0.0017321828144377244
+    },
+    "up_blocks.1.attentions.1.transformer_blocks.0.attn2": {
+      "organic": 0.0005265815151287503,
+      "geometric": -0.0011512824429890378
+    },
+    "down_blocks.1.attentions.0.transformer_blocks.1.attn2": {
+      "organic": -0.0025015310553211795,
+      "geometric": 0.0509016999441262
+    },
+    "up_blocks.1.attentions.2.transformer_blocks.0.attn2": {
+      "organic": 0.00735077643290305,
+      "geometric": 0.0014461786620322756
+    },
+    "up_blocks.1.attentions.0.transformer_blocks.0.attn2": {
+      "organic": 0.002000505003045515,
+      "geometric": 0.0006308762170900636
+    }
+  },
+  "adaptive_protocol": {
+    "0": {
+      "layer": "up_blocks.1.attentions.0.transformer_blocks.0.attn2",
+      "strength": 5.0,
+      "improvement": 0.005523473259392037,
+      "prompt": "A cat sitting on a wooden chair"
+    },
+    "1": {
+      "layer": "down_blocks.1.attentions.0.transformer_blocks.0.attn2",
+      "strength": 20.0,
+      "improvement": 0.07610730300996454,
+      "prompt": "A red apple on a table"
+    },
+    "2": {
+      "layer": "down_blocks.1.attentions.0.transformer_blocks.1.attn2",
+      "strength": 15.0,
+      "improvement": 0.03305357558404515,
+      "prompt": "A dog playing fetch in a park"
+    },
+    "3": {
+      "layer": "down_blocks.1.attentions.0.transformer_blocks.1.attn2",
+      "strength": 10.0,
+      "improvement": 0.03805407641560707,
+      "prompt": "A butterfly landing on a flower"
+    },
+    "4": {
+      "layer": "up_blocks.1.attentions.2.transformer_blocks.0.attn2",
+      "strength": 20.0,
+      "improvement": 0.008864847038184548,
+      "prompt": "A bird flying in a blue sky"
+    },
+    "5": {
+      "layer": "down_blocks.1.attentions.0.transformer_blocks.1.attn2",
+      "strength": 20.0,
+      "improvement": 0.20556678347576696,
+      "prompt": "A car driving on a sunny road"
+    },
+    "6": {
+      "layer": "down_blocks.1.attentions.0.transformer_blocks.1.attn2",
+      "strength": 15.0,
+      "improvement": 0.0039920425016598815,
+      "prompt": "A boat sailing on a calm lake"
+    },
+    "7": {
+      "layer": "up_blocks.1.attentions.0.transformer_blocks.0.attn2",
+      "strength": 2.0,
+      "improvement": 0.0015763230952980933,
+      "prompt": "A cup of coffee on a wooden desk"
+    }
+  },
+  "best_improvement_per_layer": {
+    "down_blocks.1.attentions.0.transformer_blocks.0.attn2": 0.0027363072819537905,
+    "up_blocks.1.attentions.1.transformer_blocks.0.attn2": -0.00031235046393014373,
+    "down_blocks.1.attentions.0.transformer_blocks.1.attn2": 0.02420008444440251,
+    "up_blocks.1.attentions.2.transformer_blocks.0.attn2": 0.004398477547467663,
+    "up_blocks.1.attentions.0.transformer_blocks.0.attn2": 0.0013156906100677893
+  },
+  "best_strength_per_layer": {
+    "down_blocks.1.attentions.0.transformer_blocks.0.attn2": 3.0,
+    "up_blocks.1.attentions.1.transformer_blocks.0.attn2": 15.0,
+    "down_blocks.1.attentions.0.transformer_blocks.1.attn2": 20.0,
+    "up_blocks.1.attentions.2.transformer_blocks.0.attn2": 20.0,
+    "up_blocks.1.attentions.0.transformer_blocks.0.attn2": 5.0
+  },
+  "average_improvement_adaptive": 0.046592303047489785,
+  "baseline_mean": 0.21181785398901432
+}

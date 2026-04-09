@@ -1,0 +1,1353 @@
+{
+  "suitable_layers": [
+    {
+      "name": "text_encoder.encoder.block.0.layer.0",
+      "type": "t5layerselfattention"
+    },
+    {
+      "name": "text_encoder.encoder.block.0.layer.0.SelfAttention",
+      "type": "t5attention"
+    },
+    {
+      "name": "text_encoder.encoder.block.1.layer.0",
+      "type": "t5layerselfattention"
+    },
+    {
+      "name": "text_encoder.encoder.block.1.layer.0.SelfAttention",
+      "type": "t5attention"
+    },
+    {
+      "name": "text_encoder.encoder.block.2.layer.0",
+      "type": "t5layerselfattention"
+    },
+    {
+      "name": "text_encoder.encoder.block.2.layer.0.SelfAttention",
+      "type": "t5attention"
+    },
+    {
+      "name": "text_encoder.encoder.block.3.layer.0",
+      "type": "t5layerselfattention"
+    },
+    {
+      "name": "text_encoder.encoder.block.3.layer.0.SelfAttention",
+      "type": "t5attention"
+    },
+    {
+      "name": "text_encoder.encoder.block.4.layer.0",
+      "type": "t5layerselfattention"
+    },
+    {
+      "name": "text_encoder.encoder.block.4.layer.0.SelfAttention",
+      "type": "t5attention"
+    },
+    {
+      "name": "text_encoder.encoder.block.5.layer.0",
+      "type": "t5layerselfattention"
+    },
+    {
+      "name": "text_encoder.encoder.block.5.layer.0.SelfAttention",
+      "type": "t5attention"
+    },
+    {
+      "name": "text_encoder.encoder.block.6.layer.0",
+      "type": "t5layerselfattention"
+    },
+    {
+      "name": "text_encoder.encoder.block.6.layer.0.SelfAttention",
+      "type": "t5attention"
+    },
+    {
+      "name": "text_encoder.encoder.block.7.layer.0",
+      "type": "t5layerselfattention"
+    },
+    {
+      "name": "text_encoder.encoder.block.7.layer.0.SelfAttention",
+      "type": "t5attention"
+    },
+    {
+      "name": "text_encoder.encoder.block.8.layer.0",
+      "type": "t5layerselfattention"
+    },
+    {
+      "name": "text_encoder.encoder.block.8.layer.0.SelfAttention",
+      "type": "t5attention"
+    },
+    {
+      "name": "text_encoder.encoder.block.9.layer.0",
+      "type": "t5layerselfattention"
+    },
+    {
+      "name": "text_encoder.encoder.block.9.layer.0.SelfAttention",
+      "type": "t5attention"
+    },
+    {
+      "name": "text_encoder.encoder.block.10.layer.0",
+      "type": "t5layerselfattention"
+    },
+    {
+      "name": "text_encoder.encoder.block.10.layer.0.SelfAttention",
+      "type": "t5attention"
+    },
+    {
+      "name": "text_encoder.encoder.block.11.layer.0",
+      "type": "t5layerselfattention"
+    },
+    {
+      "name": "text_encoder.encoder.block.11.layer.0.SelfAttention",
+      "type": "t5attention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.0",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.0.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.0.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.1",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.1.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.1.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.2",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.2.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.2.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.3",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.3.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.3.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.4",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.4.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.4.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.5",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.5.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.5.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.6",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.6.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.6.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.7",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.7.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.7.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.8",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.8.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.8.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.9",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.9.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.9.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.10",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.10.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.10.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.11",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.11.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.11.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.12",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.12.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.12.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.13",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.13.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.13.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.14",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.14.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.14.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.15",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.15.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.15.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.16",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.16.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.16.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.17",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.17.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.17.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.18",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.18.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.18.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.19",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.19.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.19.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.20",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.20.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.20.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.21",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.21.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.21.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.22",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.22.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.22.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.23",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.23.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.23.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.24",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.24.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.24.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.25",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.25.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.25.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.26",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.26.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.26.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.27",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.27.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.27.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.28",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.28.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.28.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.29",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.29.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.29.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.30",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.30.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.30.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.31",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.31.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.31.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.32",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.32.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.32.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.33",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.33.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.33.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.34",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.34.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.34.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.35",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.35.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.35.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.36",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.36.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.36.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.37",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.37.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.37.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.38",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.38.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.38.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.39",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.39.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.39.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.40",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.40.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.40.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.41",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.41.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.41.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.42",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.42.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.42.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.43",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.43.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.43.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.44",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.44.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.44.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.45",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.45.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.45.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.46",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.46.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.46.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.47",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.47.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.47.encoder_attn",
+      "type": "musicgenattention"
+    }
+  ],
+  "text_encoder_layers": [
+    {
+      "name": "text_encoder.encoder.block.0.layer.0",
+      "type": "t5layerselfattention"
+    },
+    {
+      "name": "text_encoder.encoder.block.0.layer.0.SelfAttention",
+      "type": "t5attention"
+    },
+    {
+      "name": "text_encoder.encoder.block.1.layer.0",
+      "type": "t5layerselfattention"
+    },
+    {
+      "name": "text_encoder.encoder.block.1.layer.0.SelfAttention",
+      "type": "t5attention"
+    },
+    {
+      "name": "text_encoder.encoder.block.2.layer.0",
+      "type": "t5layerselfattention"
+    },
+    {
+      "name": "text_encoder.encoder.block.2.layer.0.SelfAttention",
+      "type": "t5attention"
+    },
+    {
+      "name": "text_encoder.encoder.block.3.layer.0",
+      "type": "t5layerselfattention"
+    },
+    {
+      "name": "text_encoder.encoder.block.3.layer.0.SelfAttention",
+      "type": "t5attention"
+    },
+    {
+      "name": "text_encoder.encoder.block.4.layer.0",
+      "type": "t5layerselfattention"
+    },
+    {
+      "name": "text_encoder.encoder.block.4.layer.0.SelfAttention",
+      "type": "t5attention"
+    },
+    {
+      "name": "text_encoder.encoder.block.5.layer.0",
+      "type": "t5layerselfattention"
+    },
+    {
+      "name": "text_encoder.encoder.block.5.layer.0.SelfAttention",
+      "type": "t5attention"
+    },
+    {
+      "name": "text_encoder.encoder.block.6.layer.0",
+      "type": "t5layerselfattention"
+    },
+    {
+      "name": "text_encoder.encoder.block.6.layer.0.SelfAttention",
+      "type": "t5attention"
+    },
+    {
+      "name": "text_encoder.encoder.block.7.layer.0",
+      "type": "t5layerselfattention"
+    },
+    {
+      "name": "text_encoder.encoder.block.7.layer.0.SelfAttention",
+      "type": "t5attention"
+    },
+    {
+      "name": "text_encoder.encoder.block.8.layer.0",
+      "type": "t5layerselfattention"
+    },
+    {
+      "name": "text_encoder.encoder.block.8.layer.0.SelfAttention",
+      "type": "t5attention"
+    },
+    {
+      "name": "text_encoder.encoder.block.9.layer.0",
+      "type": "t5layerselfattention"
+    },
+    {
+      "name": "text_encoder.encoder.block.9.layer.0.SelfAttention",
+      "type": "t5attention"
+    },
+    {
+      "name": "text_encoder.encoder.block.10.layer.0",
+      "type": "t5layerselfattention"
+    },
+    {
+      "name": "text_encoder.encoder.block.10.layer.0.SelfAttention",
+      "type": "t5attention"
+    },
+    {
+      "name": "text_encoder.encoder.block.11.layer.0",
+      "type": "t5layerselfattention"
+    },
+    {
+      "name": "text_encoder.encoder.block.11.layer.0.SelfAttention",
+      "type": "t5attention"
+    }
+  ],
+  "decoder_layers": [
+    {
+      "name": "decoder.model.decoder.layers.0",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.0.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.0.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.1",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.1.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.1.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.2",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.2.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.2.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.3",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.3.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.3.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.4",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.4.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.4.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.5",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.5.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.5.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.6",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.6.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.6.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.7",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.7.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.7.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.8",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.8.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.8.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.9",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.9.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.9.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.10",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.10.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.10.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.11",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.11.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.11.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.12",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.12.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.12.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.13",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.13.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.13.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.14",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.14.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.14.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.15",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.15.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.15.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.16",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.16.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.16.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.17",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.17.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.17.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.18",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.18.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.18.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.19",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.19.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.19.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.20",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.20.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.20.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.21",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.21.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.21.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.22",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.22.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.22.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.23",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.23.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.23.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.24",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.24.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.24.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.25",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.25.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.25.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.26",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.26.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.26.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.27",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.27.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.27.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.28",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.28.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.28.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.29",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.29.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.29.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.30",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.30.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.30.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.31",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.31.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.31.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.32",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.32.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.32.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.33",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.33.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.33.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.34",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.34.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.34.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.35",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.35.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.35.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.36",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.36.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.36.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.37",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.37.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.37.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.38",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.38.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.38.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.39",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.39.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.39.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.40",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.40.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.40.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.41",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.41.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.41.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.42",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.42.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.42.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.43",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.43.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.43.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.44",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.44.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.44.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.45",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.45.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.45.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.46",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.46.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.46.encoder_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.47",
+      "type": "musicgendecoderlayer"
+    },
+    {
+      "name": "decoder.model.decoder.layers.47.self_attn",
+      "type": "musicgenattention"
+    },
+    {
+      "name": "decoder.model.decoder.layers.47.encoder_attn",
+      "type": "musicgenattention"
+    }
+  ],
+  "audio_encoder_layers": []
+}

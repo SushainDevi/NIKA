@@ -1,0 +1,366 @@
+{
+  "timestamp": "20260328_082559",
+  "real_results": [
+    {
+      "layer": "up_blocks.1.attentions.2.transformer_blocks.0.attn2",
+      "accuracy": 0.61,
+      "auc": 0.6532,
+      "coef_norm": 0.27113958947323896,
+      "model": "real"
+    },
+    {
+      "layer": "up_blocks.1.attentions.2.transformer_blocks.1.attn2",
+      "accuracy": 0.5,
+      "auc": 0.5,
+      "coef_norm": 0.0,
+      "model": "real"
+    },
+    {
+      "layer": "up_blocks.1.attentions.1.transformer_blocks.0.attn2",
+      "accuracy": 0.63,
+      "auc": 0.726,
+      "coef_norm": 0.5016407206865849,
+      "model": "real"
+    },
+    {
+      "layer": "up_blocks.1.attentions.0.transformer_blocks.0.attn2",
+      "accuracy": 0.63,
+      "auc": 0.6816000000000001,
+      "coef_norm": 0.6835657644822335,
+      "model": "real"
+    },
+    {
+      "layer": "up_blocks.0.attentions.2.transformer_blocks.0.attn2",
+      "accuracy": 0.5,
+      "auc": 0.5,
+      "coef_norm": 0.0,
+      "model": "real"
+    },
+    {
+      "layer": "mid_block.attentions.0.transformer_blocks.0.attn2",
+      "accuracy": 0.53,
+      "auc": 0.5776000000000001,
+      "coef_norm": 0.3624020251754661,
+      "model": "real"
+    },
+    {
+      "layer": "down_blocks.2.attentions.1.transformer_blocks.0.attn2",
+      "accuracy": 0.51,
+      "auc": 0.5516000000000001,
+      "coef_norm": 0.2549721933977615,
+      "model": "real"
+    },
+    {
+      "layer": "down_blocks.1.attentions.0.transformer_blocks.0.attn2",
+      "accuracy": 0.7,
+      "auc": 0.8308,
+      "coef_norm": 0.28185317928922315,
+      "model": "real"
+    },
+    {
+      "layer": "down_blocks.1.attentions.0.transformer_blocks.1.attn2",
+      "accuracy": 0.65,
+      "auc": 0.7,
+      "coef_norm": 0.5085692187317454,
+      "model": "real"
+    },
+    {
+      "layer": "down_blocks.1.attentions.1.transformer_blocks.0.attn2",
+      "accuracy": 0.6,
+      "auc": 0.6644,
+      "coef_norm": 0.3578317882801734,
+      "model": "real"
+    },
+    {
+      "layer": "down_blocks.1.attentions.1.transformer_blocks.1.attn2",
+      "accuracy": 0.57,
+      "auc": 0.5644,
+      "coef_norm": 0.4092986304670644,
+      "model": "real"
+    },
+    {
+      "layer": "down_blocks.2.attentions.0.transformer_blocks.0.attn2",
+      "accuracy": 0.5,
+      "auc": 0.5324,
+      "coef_norm": 0.18474063647863415,
+      "model": "real"
+    },
+    {
+      "layer": "down_blocks.2.attentions.0.transformer_blocks.1.attn2",
+      "accuracy": 0.53,
+      "auc": 0.5660000000000001,
+      "coef_norm": 0.22023037248538785,
+      "model": "real"
+    },
+    {
+      "layer": "down_blocks.2.attentions.0.transformer_blocks.2.attn2",
+      "accuracy": 0.61,
+      "auc": 0.624,
+      "coef_norm": 0.5183066761931197,
+      "model": "real"
+    },
+    {
+      "layer": "down_blocks.2.attentions.0.transformer_blocks.3.attn2",
+      "accuracy": 0.52,
+      "auc": 0.5248,
+      "coef_norm": 0.1367677557599582,
+      "model": "real"
+    },
+    {
+      "layer": "down_blocks.2.attentions.0.transformer_blocks.4.attn2",
+      "accuracy": 0.51,
+      "auc": 0.5292,
+      "coef_norm": 0.15044567311609547,
+      "model": "real"
+    },
+    {
+      "layer": "down_blocks.2.attentions.0.transformer_blocks.5.attn2",
+      "accuracy": 0.5,
+      "auc": 0.5,
+      "coef_norm": 0.0,
+      "model": "real"
+    },
+    {
+      "layer": "down_blocks.2.attentions.0.transformer_blocks.6.attn2",
+      "accuracy": 0.5,
+      "auc": 0.5,
+      "coef_norm": 0.0,
+      "model": "real"
+    },
+    {
+      "layer": "down_blocks.2.attentions.0.transformer_blocks.7.attn2",
+      "accuracy": 0.5,
+      "auc": 0.5,
+      "coef_norm": 0.0,
+      "model": "real"
+    },
+    {
+      "layer": "down_blocks.2.attentions.0.transformer_blocks.8.attn2",
+      "accuracy": 0.5,
+      "auc": 0.5,
+      "coef_norm": 0.0,
+      "model": "real"
+    },
+    {
+      "layer": "down_blocks.2.attentions.0.transformer_blocks.9.attn2",
+      "accuracy": 0.5,
+      "auc": 0.5,
+      "coef_norm": 0.0,
+      "model": "real"
+    },
+    {
+      "layer": "down_blocks.2.attentions.1.transformer_blocks.1.attn2",
+      "accuracy": 0.57,
+      "auc": 0.6172,
+      "coef_norm": 0.512387229773436,
+      "model": "real"
+    },
+    {
+      "layer": "down_blocks.2.attentions.1.transformer_blocks.2.attn2",
+      "accuracy": 0.53,
+      "auc": 0.5616,
+      "coef_norm": 0.4600180908060011,
+      "model": "real"
+    },
+    {
+      "layer": "down_blocks.2.attentions.1.transformer_blocks.3.attn2",
+      "accuracy": 0.52,
+      "auc": 0.5619999999999999,
+      "coef_norm": 0.377318379687509,
+      "model": "real"
+    },
+    {
+      "layer": "down_blocks.2.attentions.1.transformer_blocks.4.attn2",
+      "accuracy": 0.5,
+      "auc": 0.5544,
+      "coef_norm": 0.6952565064744456,
+      "model": "real"
+    }
+  ],
+  "random_results": [
+    {
+      "layer": "up_blocks.1.attentions.2.transformer_blocks.0.attn2",
+      "accuracy": 0.5,
+      "auc": 0.5,
+      "coef_norm": 0.0,
+      "model": "random"
+    },
+    {
+      "layer": "up_blocks.1.attentions.2.transformer_blocks.1.attn2",
+      "accuracy": 0.5,
+      "auc": 0.5,
+      "coef_norm": 0.0,
+      "model": "random"
+    },
+    {
+      "layer": "up_blocks.1.attentions.1.transformer_blocks.0.attn2",
+      "accuracy": 0.5,
+      "auc": 0.5,
+      "coef_norm": 0.0,
+      "model": "random"
+    },
+    {
+      "layer": "up_blocks.1.attentions.0.transformer_blocks.0.attn2",
+      "accuracy": 0.5,
+      "auc": 0.5,
+      "coef_norm": 0.0,
+      "model": "random"
+    },
+    {
+      "layer": "up_blocks.0.attentions.2.transformer_blocks.0.attn2",
+      "accuracy": 0.5,
+      "auc": 0.5,
+      "coef_norm": 0.0,
+      "model": "random"
+    },
+    {
+      "layer": "mid_block.attentions.0.transformer_blocks.0.attn2",
+      "accuracy": 0.5,
+      "auc": 0.5,
+      "coef_norm": 0.0,
+      "model": "random"
+    },
+    {
+      "layer": "down_blocks.2.attentions.1.transformer_blocks.0.attn2",
+      "accuracy": 0.5,
+      "auc": 0.5,
+      "coef_norm": 0.0,
+      "model": "random"
+    },
+    {
+      "layer": "down_blocks.1.attentions.0.transformer_blocks.0.attn2",
+      "accuracy": 0.5,
+      "auc": 0.5,
+      "coef_norm": 0.0,
+      "model": "random"
+    },
+    {
+      "layer": "down_blocks.1.attentions.0.transformer_blocks.1.attn2",
+      "accuracy": 0.5,
+      "auc": 0.5,
+      "coef_norm": 0.0,
+      "model": "random"
+    },
+    {
+      "layer": "down_blocks.1.attentions.1.transformer_blocks.0.attn2",
+      "accuracy": 0.5,
+      "auc": 0.5,
+      "coef_norm": 0.0,
+      "model": "random"
+    },
+    {
+      "layer": "down_blocks.1.attentions.1.transformer_blocks.1.attn2",
+      "accuracy": 0.5,
+      "auc": 0.5,
+      "coef_norm": 0.0,
+      "model": "random"
+    },
+    {
+      "layer": "down_blocks.2.attentions.0.transformer_blocks.0.attn2",
+      "accuracy": 0.5,
+      "auc": 0.5,
+      "coef_norm": 0.0,
+      "model": "random"
+    },
+    {
+      "layer": "down_blocks.2.attentions.0.transformer_blocks.1.attn2",
+      "accuracy": 0.5,
+      "auc": 0.5,
+      "coef_norm": 0.0,
+      "model": "random"
+    },
+    {
+      "layer": "down_blocks.2.attentions.0.transformer_blocks.2.attn2",
+      "accuracy": 0.5,
+      "auc": 0.5,
+      "coef_norm": 0.0,
+      "model": "random"
+    },
+    {
+      "layer": "down_blocks.2.attentions.0.transformer_blocks.3.attn2",
+      "accuracy": 0.5,
+      "auc": 0.5,
+      "coef_norm": 0.0,
+      "model": "random"
+    },
+    {
+      "layer": "down_blocks.2.attentions.0.transformer_blocks.4.attn2",
+      "accuracy": 0.5,
+      "auc": 0.5,
+      "coef_norm": 0.0,
+      "model": "random"
+    },
+    {
+      "layer": "down_blocks.2.attentions.0.transformer_blocks.5.attn2",
+      "accuracy": 0.5,
+      "auc": 0.5,
+      "coef_norm": 0.0,
+      "model": "random"
+    },
+    {
+      "layer": "down_blocks.2.attentions.0.transformer_blocks.6.attn2",
+      "accuracy": 0.5,
+      "auc": 0.5,
+      "coef_norm": 0.0,
+      "model": "random"
+    },
+    {
+      "layer": "down_blocks.2.attentions.0.transformer_blocks.7.attn2",
+      "accuracy": 0.5,
+      "auc": 0.5,
+      "coef_norm": 0.0,
+      "model": "random"
+    },
+    {
+      "layer": "down_blocks.2.attentions.0.transformer_blocks.8.attn2",
+      "accuracy": 0.5,
+      "auc": 0.5,
+      "coef_norm": 0.0,
+      "model": "random"
+    },
+    {
+      "layer": "down_blocks.2.attentions.0.transformer_blocks.9.attn2",
+      "accuracy": 0.5,
+      "auc": 0.5,
+      "coef_norm": 0.0,
+      "model": "random"
+    },
+    {
+      "layer": "down_blocks.2.attentions.1.transformer_blocks.1.attn2",
+      "accuracy": 0.5,
+      "auc": 0.5,
+      "coef_norm": 0.0,
+      "model": "random"
+    },
+    {
+      "layer": "down_blocks.2.attentions.1.transformer_blocks.2.attn2",
+      "accuracy": 0.5,
+      "auc": 0.5,
+      "coef_norm": 0.0,
+      "model": "random"
+    },
+    {
+      "layer": "down_blocks.2.attentions.1.transformer_blocks.3.attn2",
+      "accuracy": 0.5,
+      "auc": 0.5,
+      "coef_norm": 0.0,
+      "model": "random"
+    },
+    {
+      "layer": "down_blocks.2.attentions.1.transformer_blocks.4.attn2",
+      "accuracy": 0.5,
+      "auc": 0.5,
+      "coef_norm": 0.0,
+      "model": "random"
+    }
+  ],
+  "real_best_accuracy": 0.7,
+  "random_best_accuracy": 0.5,
+  "real_mean_accuracy": 0.5488000000000001,
+  "random_mean_accuracy": 0.5,
+  "difference_best": 0.19999999999999996,
+  "n_prompts": 100,
+  "n_layers": 25,
+  "batch_size": 4,
+  "seed": 42
+}

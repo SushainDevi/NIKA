@@ -1,0 +1,28 @@
+# --- KEEP THESE (Research Proof) ---
+# We want PNGs for the README and results for credibility
+# !**/*.png 
+# !**/*.json
+
+# --- HIDE THESE (The 1.7GB Culprits) ---
+# Large Data & Weights
+*.pkl
+*.npy
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.zip
+*.gz
+
+# Specific Heavy Folders from your structure
+**/activations/
+**/surgical_model_best/
+**/surgical_model_final_real/
+**/v3_probes/
+**/nika-v4-complete/escape_velocity_temp/
+**/nika-v4-complete/meta_cognition_temp/
+**/nika-v4-complete/mobius_temp/
+
+# Backups (Specific to your folder names)
+*backup_2026*
+*complete_backup*

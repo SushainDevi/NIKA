@@ -1,0 +1,35 @@
+{
+  "experiment_name": "NIKA V5 - Qwen 30B Surgical Intervention",
+  "timestamp": "20260323_103258",
+  "model": "Qwen-30B-A3B-Instruct",
+  "model_architecture": "Qwen3MoeForCausalLM",
+  "model_size": "30B",
+  "num_layers": 48,
+  "hidden_size": 2048,
+  "keystone_layer": 27,
+  "key_findings": {
+    "truth_direction_found": true,
+    "keystone_ratio": 0.562,
+    "probe_accuracy": 0.8462,
+    "probe_auc": 0.9,
+    "optimal_calibration_strength": -1.0,
+    "gravitational_pull_confirmed": true,
+    "time_dependent_rebound_confirmed": true,
+    "peak_truth_score": 0.040938,
+    "max_amplification_layer": 32,
+    "max_layer_truth_score": 0.1863,
+    "layer_32_amplification_factor": 16.5
+  },
+  "mathematical_models": {
+    "rebound_curve": "f(t) = 0.1436 / (1 + exp(-0.024*(t + 47.1))) - 0.0985",
+    "propagation_speed": 0.67,
+    "half_time": 29.6,
+    "improvement_factor": 3.63
+  },
+  "optimal_protocol": {
+    "surgical_strength": 5.0,
+    "wait_steps": 100,
+    "target_layer": 32,
+    "expected_truth_score": 0.1863
+  }
+}

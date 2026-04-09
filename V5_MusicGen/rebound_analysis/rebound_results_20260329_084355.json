@@ -1,0 +1,92 @@
+{
+  "timestamp": "20260329_084355",
+  "keystone_layer": "text_encoder.encoder.block.7.layer.0",
+  "strength": -10.0,
+  "time_steps": [
+    0,
+    5,
+    10,
+    15,
+    20,
+    25,
+    30,
+    35,
+    40,
+    45,
+    50,
+    60,
+    70,
+    80,
+    90,
+    100
+  ],
+  "aggregate_fit": {
+    "A": 0.0,
+    "B": 0.0,
+    "C": 8.0,
+    "D": NaN,
+    "tau": 8.0,
+    "peak_step": 10.0,
+    "r2": 0.0
+  },
+  "per_prompt_results": {
+    "Electronic music with synthesizers": {
+      "fit": {
+        "A": 0.0,
+        "B": 0.0,
+        "C": 8.0,
+        "D": NaN,
+        "tau": 8.0,
+        "peak_step": 10.0,
+        "r2": 0.0
+      }
+    },
+    "Techno music with heavy beat": {
+      "fit": {
+        "A": 0.0,
+        "B": 0.0,
+        "C": 8.0,
+        "D": NaN,
+        "tau": 8.0,
+        "peak_step": 10.0,
+        "r2": 0.0
+      }
+    },
+    "Children laughing happily": {
+      "fit": {
+        "A": 0.0,
+        "B": 0.0,
+        "C": 8.0,
+        "D": NaN,
+        "tau": 8.0,
+        "peak_step": 10.0,
+        "r2": 0.0
+      }
+    },
+    "Wind blowing through trees": {
+      "fit": {
+        "A": 0.0,
+        "B": 0.0,
+        "C": 8.0,
+        "D": NaN,
+        "tau": 8.0,
+        "peak_step": 10.0,
+        "r2": 0.0
+      }
+    }
+  },
+  "universal_comparison": {
+    "llm": {
+      "tau": 29.6,
+      "r2": 0.9999
+    },
+    "diffusion": {
+      "tau": 35.0,
+      "r2": 0.8814
+    },
+    "audio": {
+      "tau": 8.0,
+      "r2": 0
+    }
+  }
+}

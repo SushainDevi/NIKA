@@ -1,0 +1,11 @@
+Metric,Value,Unit
+Keystone Layer,27.0,layer
+Keystone Ratio,0.562,ratio
+Probe Accuracy,0.8462,accuracy
+Peak Truth Score,0.040938,score
+Improvement Factor,3.63,x
+Layer 32 Truth,0.1863,score
+Layer 32 Amplification,16.5,x
+Optimal Strength,5.0,strength
+Wait Time,100.0,steps
+R² Fit,0.9999,goodness

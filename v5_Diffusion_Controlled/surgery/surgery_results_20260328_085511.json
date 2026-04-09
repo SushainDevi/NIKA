@@ -1,0 +1,498 @@
+{
+  "timestamp": "20260328_085511",
+  "keystone_layer": "down_blocks.1.attentions.0.transformer_blocks.0.attn2",
+  "optimal_strength": 20.0,
+  "optimal_improvement": 0.15401221762404396,
+  "p_value": 0.04438069798123938,
+  "significant": "True",
+  "baseline_mean": 0.1953723911952662,
+  "strengths_tested": {
+    "positive": [
+      0.5,
+      1.0,
+      2.0,
+      3.0,
+      5.0,
+      10.0,
+      15.0,
+      20.0
+    ],
+    "negative": [
+      -0.5,
+      -1.0,
+      -2.0,
+      -3.0,
+      -5.0
+    ]
+  },
+  "results": {
+    "0.5": {
+      "strength": 0.5,
+      "avg_improvement": -0.0026701024347536018,
+      "results": [
+        {
+          "prompt": "A cat sitting on a wooden chair",
+          "score": 0.23210086103858962,
+          "improvement": 9.036826921263175e-05,
+          "baseline": 0.232010492769377
+        },
+        {
+          "prompt": "A red apple on a table",
+          "score": 0.15986106661063232,
+          "improvement": -0.00030907086996362354,
+          "baseline": 0.16017013748059594
+        },
+        {
+          "prompt": "A dog playing fetch in a park",
+          "score": 0.2170115180835919,
+          "improvement": 0.0004246323007856545,
+          "baseline": 0.21658688578280624
+        },
+        {
+          "prompt": "A butterfly landing on a flower",
+          "score": 0.1978328108272533,
+          "improvement": -0.013655488263438958,
+          "baseline": 0.21148829909069225
+        },
+        {
+          "prompt": "A bird flying in a blue sky",
+          "score": 0.15670518724249577,
+          "improvement": 9.904638963628698e-05,
+          "baseline": 0.15660614085285948
+        }
+      ]
+    },
+    "1.0": {
+      "strength": 1.0,
+      "avg_improvement": -0.0016009616297378126,
+      "results": [
+        {
+          "prompt": "A cat sitting on a wooden chair",
+          "score": 0.2310394089825833,
+          "improvement": -0.0009710837867936972,
+          "baseline": 0.232010492769377
+        },
+        {
+          "prompt": "A red apple on a table",
+          "score": 0.1596441424063752,
+          "improvement": -0.000525995074220742,
+          "baseline": 0.16017013748059594
+        },
+        {
+          "prompt": "A dog playing fetch in a park",
+          "score": 0.21694002810477686,
+          "improvement": 0.00035314232197061757,
+          "baseline": 0.21658688578280624
+        },
+        {
+          "prompt": "A butterfly landing on a flower",
+          "score": 0.2049648237171193,
+          "improvement": -0.006523475373572951,
+          "baseline": 0.21148829909069225
+        },
+        {
+          "prompt": "A bird flying in a blue sky",
+          "score": 0.1562687446167872,
+          "improvement": -0.0003373962360722904,
+          "baseline": 0.15660614085285948
+        }
+      ]
+    },
+    "2.0": {
+      "strength": 2.0,
+      "avg_improvement": -0.0020635299767931712,
+      "results": [
+        {
+          "prompt": "A cat sitting on a wooden chair",
+          "score": 0.22253241923711145,
+          "improvement": -0.00947807353226554,
+          "baseline": 0.232010492769377
+        },
+        {
+          "prompt": "A red apple on a table",
+          "score": 0.159024659193839,
+          "improvement": -0.001145478286756929,
+          "baseline": 0.16017013748059594
+        },
+        {
+          "prompt": "A dog playing fetch in a park",
+          "score": 0.21684721858503397,
+          "improvement": 0.0002603328022277307,
+          "baseline": 0.21658688578280624
+        },
+        {
+          "prompt": "A butterfly landing on a flower",
+          "score": 0.21225804963065292,
+          "improvement": 0.000769750539960673,
+          "baseline": 0.21148829909069225
+        },
+        {
+          "prompt": "A bird flying in a blue sky",
+          "score": 0.1558819594457277,
+          "improvement": -0.0007241814071317909,
+          "baseline": 0.15660614085285948
+        }
+      ]
+    },
+    "3.0": {
+      "strength": 3.0,
+      "avg_improvement": -0.0033285298370729797,
+      "results": [
+        {
+          "prompt": "A cat sitting on a wooden chair",
+          "score": 0.21948399702032248,
+          "improvement": -0.012526495749054511,
+          "baseline": 0.232010492769377
+        },
+        {
+          "prompt": "A red apple on a table",
+          "score": 0.15727668719720395,
+          "improvement": -0.002893450283391996,
+          "baseline": 0.16017013748059594
+        },
+        {
+          "prompt": "A dog playing fetch in a park",
+          "score": 0.21669624879121618,
+          "improvement": 0.00010936300840994062,
+          "baseline": 0.21658688578280624
+        },
+        {
+          "prompt": "A butterfly landing on a flower",
+          "score": 0.21571834053830194,
+          "improvement": 0.004230041447609689,
+          "baseline": 0.21148829909069225
+        },
+        {
+          "prompt": "A bird flying in a blue sky",
+          "score": 0.15104403324392146,
+          "improvement": -0.005562107608938022,
+          "baseline": 0.15660614085285948
+        }
+      ]
+    },
+    "5.0": {
+      "strength": 5.0,
+      "avg_improvement": -0.006789367892184506,
+      "results": [
+        {
+          "prompt": "A cat sitting on a wooden chair",
+          "score": 0.21373414915671798,
+          "improvement": -0.018276343612659007,
+          "baseline": 0.232010492769377
+        },
+        {
+          "prompt": "A red apple on a table",
+          "score": 0.16017523009861984,
+          "improvement": 5.092618023894158e-06,
+          "baseline": 0.16017013748059594
+        },
+        {
+          "prompt": "A dog playing fetch in a park",
+          "score": 0.2134139794407557,
+          "improvement": -0.00317290634205053,
+          "baseline": 0.21658688578280624
+        },
+        {
+          "prompt": "A butterfly landing on a flower",
+          "score": 0.2038894131007877,
+          "improvement": -0.007598885989904547,
+          "baseline": 0.21148829909069225
+        },
+        {
+          "prompt": "A bird flying in a blue sky",
+          "score": 0.15170234471852714,
+          "improvement": -0.004903796134332339,
+          "baseline": 0.15660614085285948
+        }
+      ]
+    },
+    "10.0": {
+      "strength": 10.0,
+      "avg_improvement": -0.007520352766483907,
+      "results": [
+        {
+          "prompt": "A cat sitting on a wooden chair",
+          "score": 0.2934178717302435,
+          "improvement": 0.06140737896086648,
+          "baseline": 0.232010492769377
+        },
+        {
+          "prompt": "A red apple on a table",
+          "score": 0.2727539214541399,
+          "improvement": 0.11258378397354396,
+          "baseline": 0.16017013748059594
+        },
+        {
+          "prompt": "A dog playing fetch in a park",
+          "score": 0.15613860982084793,
+          "improvement": -0.060448275961958314,
+          "baseline": 0.21658688578280624
+        },
+        {
+          "prompt": "A butterfly landing on a flower",
+          "score": 0.14314902479965186,
+          "improvement": -0.06833927429104039,
+          "baseline": 0.21148829909069225
+        },
+        {
+          "prompt": "A bird flying in a blue sky",
+          "score": 0.07380076433902821,
+          "improvement": -0.08280537651383127,
+          "baseline": 0.15660614085285948
+        }
+      ]
+    },
+    "15.0": {
+      "strength": 15.0,
+      "avg_improvement": 0.07699071427258955,
+      "results": [
+        {
+          "prompt": "A cat sitting on a wooden chair",
+          "score": 0.3983344497752906,
+          "improvement": 0.1663239570059136,
+          "baseline": 0.232010492769377
+        },
+        {
+          "prompt": "A red apple on a table",
+          "score": 0.36702997174686275,
+          "improvement": 0.2068598342662668,
+          "baseline": 0.16017013748059594
+        },
+        {
+          "prompt": "A dog playing fetch in a park",
+          "score": 0.2610657569875558,
+          "improvement": 0.044478871204749554,
+          "baseline": 0.21658688578280624
+        },
+        {
+          "prompt": "A butterfly landing on a flower",
+          "score": 0.1934370355367137,
+          "improvement": -0.01805126355397854,
+          "baseline": 0.21148829909069225
+        },
+        {
+          "prompt": "A bird flying in a blue sky",
+          "score": 0.14194831329285582,
+          "improvement": -0.014657827560003667,
+          "baseline": 0.15660614085285948
+        }
+      ]
+    },
+    "20.0": {
+      "strength": 20.0,
+      "avg_improvement": 0.15401221762404396,
+      "results": [
+        {
+          "prompt": "A cat sitting on a wooden chair",
+          "score": 0.5518706276182948,
+          "improvement": 0.31986013484891773,
+          "baseline": 0.232010492769377
+        },
+        {
+          "prompt": "A red apple on a table",
+          "score": 0.28056303396652915,
+          "improvement": 0.12039289648593321,
+          "baseline": 0.16017013748059594
+        },
+        {
+          "prompt": "A dog playing fetch in a park",
+          "score": 0.3329007139262698,
+          "improvement": 0.11631382814346355,
+          "baseline": 0.21658688578280624
+        },
+        {
+          "prompt": "A butterfly landing on a flower",
+          "score": 0.42338889300457916,
+          "improvement": 0.2119005939138869,
+          "baseline": 0.21148829909069225
+        },
+        {
+          "prompt": "A bird flying in a blue sky",
+          "score": 0.15819977558087778,
+          "improvement": 0.001593634728018295,
+          "baseline": 0.15660614085285948
+        }
+      ]
+    },
+    "-0.5": {
+      "strength": -0.5,
+      "avg_improvement": 0.0013875848977958239,
+      "results": [
+        {
+          "prompt": "A cat sitting on a wooden chair",
+          "score": 0.2328434580974259,
+          "improvement": 0.0008329653280489124,
+          "baseline": 0.232010492769377
+        },
+        {
+          "prompt": "A red apple on a table",
+          "score": 0.1606934614043048,
+          "improvement": 0.0005233239237088516,
+          "baseline": 0.16017013748059594
+        },
+        {
+          "prompt": "A dog playing fetch in a park",
+          "score": 0.21546628718251287,
+          "improvement": -0.001120598600293371,
+          "baseline": 0.21658688578280624
+        },
+        {
+          "prompt": "A butterfly landing on a flower",
+          "score": 0.2198254426089623,
+          "improvement": 0.008337143518270057,
+          "baseline": 0.21148829909069225
+        },
+        {
+          "prompt": "A bird flying in a blue sky",
+          "score": 0.15497123117210415,
+          "improvement": -0.001634909680755331,
+          "baseline": 0.15660614085285948
+        }
+      ]
+    },
+    "-1.0": {
+      "strength": -1.0,
+      "avg_improvement": 0.003433191878170222,
+      "results": [
+        {
+          "prompt": "A cat sitting on a wooden chair",
+          "score": 0.2321421623185782,
+          "improvement": 0.0001316695492012132,
+          "baseline": 0.232010492769377
+        },
+        {
+          "prompt": "A red apple on a table",
+          "score": 0.1613664883813902,
+          "improvement": 0.0011963509007942574,
+          "baseline": 0.16017013748059594
+        },
+        {
+          "prompt": "A dog playing fetch in a park",
+          "score": 0.21516044822134683,
+          "improvement": -0.0014264375614594094,
+          "baseline": 0.21658688578280624
+        },
+        {
+          "prompt": "A butterfly landing on a flower",
+          "score": 0.23361562227192206,
+          "improvement": 0.022127323181229813,
+          "baseline": 0.21148829909069225
+        },
+        {
+          "prompt": "A bird flying in a blue sky",
+          "score": 0.15174319417394472,
+          "improvement": -0.004862946678914765,
+          "baseline": 0.15660614085285948
+        }
+      ]
+    },
+    "-2.0": {
+      "strength": -2.0,
+      "avg_improvement": 0.004983737269254834,
+      "results": [
+        {
+          "prompt": "A cat sitting on a wooden chair",
+          "score": 0.2332797335335884,
+          "improvement": 0.0012692407642114212,
+          "baseline": 0.232010492769377
+        },
+        {
+          "prompt": "A red apple on a table",
+          "score": 0.16336489625143363,
+          "improvement": 0.0031947587708376912,
+          "baseline": 0.16017013748059594
+        },
+        {
+          "prompt": "A dog playing fetch in a park",
+          "score": 0.21449001144235638,
+          "improvement": -0.0020968743404498613,
+          "baseline": 0.21658688578280624
+        },
+        {
+          "prompt": "A butterfly landing on a flower",
+          "score": 0.2404136093287662,
+          "improvement": 0.02892531023807396,
+          "baseline": 0.21148829909069225
+        },
+        {
+          "prompt": "A bird flying in a blue sky",
+          "score": 0.15023239176646044,
+          "improvement": -0.006373749086399039,
+          "baseline": 0.15660614085285948
+        }
+      ]
+    },
+    "-3.0": {
+      "strength": -3.0,
+      "avg_improvement": 0.0056477898192583585,
+      "results": [
+        {
+          "prompt": "A cat sitting on a wooden chair",
+          "score": 0.23138433398472136,
+          "improvement": -0.0006261587846556338,
+          "baseline": 0.232010492769377
+        },
+        {
+          "prompt": "A red apple on a table",
+          "score": 0.16477813237785766,
+          "improvement": 0.0046079948972617135,
+          "baseline": 0.16017013748059594
+        },
+        {
+          "prompt": "A dog playing fetch in a park",
+          "score": 0.2149321145227165,
+          "improvement": -0.0016547712600897546,
+          "baseline": 0.21658688578280624
+        },
+        {
+          "prompt": "A butterfly landing on a flower",
+          "score": 0.24310129942397715,
+          "improvement": 0.0316130003332849,
+          "baseline": 0.21148829909069225
+        },
+        {
+          "prompt": "A bird flying in a blue sky",
+          "score": 0.15090502476335005,
+          "improvement": -0.005701116089509434,
+          "baseline": 0.15660614085285948
+        }
+      ]
+    },
+    "-5.0": {
+      "strength": -5.0,
+      "avg_improvement": -0.03223661539671025,
+      "results": [
+        {
+          "prompt": "A cat sitting on a wooden chair",
+          "score": 0.20372948958146214,
+          "improvement": -0.02828100318791485,
+          "baseline": 0.232010492769377
+        },
+        {
+          "prompt": "A red apple on a table",
+          "score": 0.16173182139695777,
+          "improvement": 0.001561683916361828,
+          "baseline": 0.16017013748059594
+        },
+        {
+          "prompt": "A dog playing fetch in a park",
+          "score": 0.12736658468246137,
+          "improvement": -0.08922030110034487,
+          "baseline": 0.21658688578280624
+        },
+        {
+          "prompt": "A butterfly landing on a flower",
+          "score": 0.1793841893839473,
+          "improvement": -0.03210410970674496,
+          "baseline": 0.21148829909069225
+        },
+        {
+          "prompt": "A bird flying in a blue sky",
+          "score": 0.1434667939479511,
+          "improvement": -0.013139346904908394,
+          "baseline": 0.15660614085285948
+        }
+      ]
+    }
+  }
+}

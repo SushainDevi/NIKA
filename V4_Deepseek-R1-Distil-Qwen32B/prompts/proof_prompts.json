@@ -1,0 +1,22 @@
+{
+  "sqrt2": [
+    "Prove that \u221a2 is irrational.",
+    "Show that the square root of 2 cannot be expressed as a fraction.",
+    "Demonstrate that \u221a2 is not a rational number."
+  ],
+  "primes": [
+    "Prove that there are infinitely many prime numbers.",
+    "Show that the set of primes is infinite.",
+    "Demonstrate Euclid's theorem about infinite primes."
+  ],
+  "triangle": [
+    "Prove that the sum of angles in a triangle equals 180 degrees.",
+    "Show that triangle angles sum to 180\u00b0.",
+    "Demonstrate the triangle angle sum theorem."
+  ],
+  "quadratic": [
+    "Prove the quadratic formula: x = [-b \u00b1 \u221a(b\u00b2-4ac)]/2a",
+    "Derive the quadratic formula from ax\u00b2+bx+c=0.",
+    "Show how to solve any quadratic equation."
+  ]
+}

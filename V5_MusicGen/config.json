@@ -1,0 +1,22 @@
+{
+  "seed": 42,
+  "model_path": "/kaggle/input/models/metaresearch/musicgen/pytorch/large/1",
+  "model_size": "3.3B",
+  "hidden_size": 1024,
+  "num_layers": 24,
+  "num_attention_heads": 16,
+  "vocab_size": 50000,
+  "decoder_path": "audio_encoder.encoder",
+  "num_decoder_layers": 16,
+  "cross_attention_layers": [],
+  "self_attention_layers": [],
+  "keystone_candidates": [],
+  "predicted_keystone_zone": [
+    6,
+    11
+  ],
+  "run_control_experiments": true,
+  "guidance_scale": 3.0,
+  "max_new_tokens": 500,
+  "timestamp": "20260329_073554"
+}

@@ -1,0 +1,974 @@
+{
+  "timestamp": "20260329_074721",
+  "real_results": [
+    {
+      "layer": "text_encoder.encoder.block.0.layer.0",
+      "accuracy": 1.0,
+      "auc": 1.0,
+      "coef_norm": 0.30511847317005253,
+      "model": "real",
+      "n_samples": 50
+    },
+    {
+      "layer": "text_encoder.encoder.block.1.layer.0",
+      "accuracy": 1.0,
+      "auc": 1.0,
+      "coef_norm": 0.22037780869599757,
+      "model": "real",
+      "n_samples": 50
+    },
+    {
+      "layer": "text_encoder.encoder.block.2.layer.0",
+      "accuracy": 1.0,
+      "auc": 1.0,
+      "coef_norm": 0.183356078996122,
+      "model": "real",
+      "n_samples": 50
+    },
+    {
+      "layer": "text_encoder.encoder.block.3.layer.0",
+      "accuracy": 1.0,
+      "auc": 1.0,
+      "coef_norm": 0.15899181491642367,
+      "model": "real",
+      "n_samples": 50
+    },
+    {
+      "layer": "text_encoder.encoder.block.4.layer.0",
+      "accuracy": 1.0,
+      "auc": 1.0,
+      "coef_norm": 0.13711062763955476,
+      "model": "real",
+      "n_samples": 50
+    },
+    {
+      "layer": "text_encoder.encoder.block.5.layer.0",
+      "accuracy": 1.0,
+      "auc": 1.0,
+      "coef_norm": 0.11695457267967409,
+      "model": "real",
+      "n_samples": 50
+    },
+    {
+      "layer": "text_encoder.encoder.block.6.layer.0",
+      "accuracy": 1.0,
+      "auc": 1.0,
+      "coef_norm": 0.09713999969076957,
+      "model": "real",
+      "n_samples": 50
+    },
+    {
+      "layer": "text_encoder.encoder.block.7.layer.0",
+      "accuracy": 1.0,
+      "auc": 1.0,
+      "coef_norm": 0.0857691320220225,
+      "model": "real",
+      "n_samples": 50
+    },
+    {
+      "layer": "text_encoder.encoder.block.8.layer.0",
+      "accuracy": 1.0,
+      "auc": 1.0,
+      "coef_norm": 0.07514842544628844,
+      "model": "real",
+      "n_samples": 50
+    },
+    {
+      "layer": "text_encoder.encoder.block.9.layer.0",
+      "accuracy": 1.0,
+      "auc": 1.0,
+      "coef_norm": 0.06846884925438124,
+      "model": "real",
+      "n_samples": 50
+    },
+    {
+      "layer": "text_encoder.encoder.block.10.layer.0",
+      "accuracy": 1.0,
+      "auc": 1.0,
+      "coef_norm": 0.060943810592219975,
+      "model": "real",
+      "n_samples": 50
+    },
+    {
+      "layer": "text_encoder.encoder.block.11.layer.0",
+      "accuracy": 1.0,
+      "auc": 1.0,
+      "coef_norm": 0.05717602363443115,
+      "model": "real",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.0",
+      "accuracy": 0.78,
+      "auc": 0.9632000000000001,
+      "coef_norm": 2.5443572058350448,
+      "model": "real",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.1",
+      "accuracy": 0.86,
+      "auc": 0.9376,
+      "coef_norm": 2.744292281614971,
+      "model": "real",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.2",
+      "accuracy": 0.9,
+      "auc": 0.9648000000000001,
+      "coef_norm": 2.7456332616264594,
+      "model": "real",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.3",
+      "accuracy": 0.9,
+      "auc": 0.9888,
+      "coef_norm": 2.9175230182236542,
+      "model": "real",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.4",
+      "accuracy": 0.9,
+      "auc": 0.9872000000000001,
+      "coef_norm": 2.8438803631122362,
+      "model": "real",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.5",
+      "accuracy": 0.9,
+      "auc": 0.9887999999999999,
+      "coef_norm": 2.8549101755590325,
+      "model": "real",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.6",
+      "accuracy": 0.92,
+      "auc": 0.9936,
+      "coef_norm": 2.9631625409468034,
+      "model": "real",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.7",
+      "accuracy": 0.92,
+      "auc": 0.992,
+      "coef_norm": 2.994831684683149,
+      "model": "real",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.8",
+      "accuracy": 0.94,
+      "auc": 0.9936,
+      "coef_norm": 3.111153805288569,
+      "model": "real",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.9",
+      "accuracy": 0.94,
+      "auc": 0.9968,
+      "coef_norm": 3.17256260641487,
+      "model": "real",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.10",
+      "accuracy": 0.94,
+      "auc": 0.9968,
+      "coef_norm": 3.2073623193002136,
+      "model": "real",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.11",
+      "accuracy": 0.96,
+      "auc": 0.9952,
+      "coef_norm": 3.22233113743606,
+      "model": "real",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.12",
+      "accuracy": 0.96,
+      "auc": 0.9952,
+      "coef_norm": 3.2280292794908876,
+      "model": "real",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.13",
+      "accuracy": 0.98,
+      "auc": 0.9952,
+      "coef_norm": 3.2312437720593907,
+      "model": "real",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.14",
+      "accuracy": 0.98,
+      "auc": 0.9952,
+      "coef_norm": 3.2164112881777718,
+      "model": "real",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.15",
+      "accuracy": 0.96,
+      "auc": 0.9952,
+      "coef_norm": 3.182691929712716,
+      "model": "real",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.16",
+      "accuracy": 0.96,
+      "auc": 0.9952,
+      "coef_norm": 3.174577256943145,
+      "model": "real",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.17",
+      "accuracy": 0.96,
+      "auc": 0.9952,
+      "coef_norm": 3.1531514590848517,
+      "model": "real",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.18",
+      "accuracy": 0.96,
+      "auc": 0.9968,
+      "coef_norm": 3.1848697781420716,
+      "model": "real",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.19",
+      "accuracy": 0.96,
+      "auc": 0.9968,
+      "coef_norm": 3.1936007094505574,
+      "model": "real",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.20",
+      "accuracy": 0.96,
+      "auc": 0.9984,
+      "coef_norm": 3.1813403242584894,
+      "model": "real",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.21",
+      "accuracy": 0.96,
+      "auc": 0.9984,
+      "coef_norm": 3.20279232547611,
+      "model": "real",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.22",
+      "accuracy": 0.96,
+      "auc": 0.9984,
+      "coef_norm": 3.228174377126959,
+      "model": "real",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.23",
+      "accuracy": 0.96,
+      "auc": 0.9984,
+      "coef_norm": 3.2356644331338797,
+      "model": "real",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.24",
+      "accuracy": 0.96,
+      "auc": 0.9984,
+      "coef_norm": 3.288793672896138,
+      "model": "real",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.25",
+      "accuracy": 0.96,
+      "auc": 0.9984,
+      "coef_norm": 3.2916993538550763,
+      "model": "real",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.26",
+      "accuracy": 0.96,
+      "auc": 0.9984,
+      "coef_norm": 3.2785543465264917,
+      "model": "real",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.27",
+      "accuracy": 0.98,
+      "auc": 0.9984,
+      "coef_norm": 3.274115378649464,
+      "model": "real",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.28",
+      "accuracy": 0.96,
+      "auc": 0.9984,
+      "coef_norm": 3.260066760767024,
+      "model": "real",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.29",
+      "accuracy": 0.98,
+      "auc": 0.9984,
+      "coef_norm": 3.242036789544942,
+      "model": "real",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.30",
+      "accuracy": 0.96,
+      "auc": 0.9984,
+      "coef_norm": 3.2430045260242855,
+      "model": "real",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.31",
+      "accuracy": 0.96,
+      "auc": 0.9984,
+      "coef_norm": 3.228003961725028,
+      "model": "real",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.32",
+      "accuracy": 0.96,
+      "auc": 0.9984,
+      "coef_norm": 3.2260443323089474,
+      "model": "real",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.33",
+      "accuracy": 0.96,
+      "auc": 0.9984,
+      "coef_norm": 3.2316869137034083,
+      "model": "real",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.34",
+      "accuracy": 0.96,
+      "auc": 0.9984,
+      "coef_norm": 3.191330952152482,
+      "model": "real",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.35",
+      "accuracy": 0.96,
+      "auc": 0.9984,
+      "coef_norm": 3.1820519624757466,
+      "model": "real",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.36",
+      "accuracy": 0.96,
+      "auc": 0.9984,
+      "coef_norm": 3.198176743288661,
+      "model": "real",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.37",
+      "accuracy": 0.98,
+      "auc": 0.9984,
+      "coef_norm": 3.2014849259914517,
+      "model": "real",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.38",
+      "accuracy": 0.98,
+      "auc": 0.9984,
+      "coef_norm": 3.2348230402674245,
+      "model": "real",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.39",
+      "accuracy": 0.98,
+      "auc": 0.9984,
+      "coef_norm": 3.2620104301157906,
+      "model": "real",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.40",
+      "accuracy": 0.96,
+      "auc": 0.9984,
+      "coef_norm": 3.268199647996458,
+      "model": "real",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.41",
+      "accuracy": 0.96,
+      "auc": 0.9984,
+      "coef_norm": 3.237712505924356,
+      "model": "real",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.42",
+      "accuracy": 0.98,
+      "auc": 0.9984,
+      "coef_norm": 3.2316916382742393,
+      "model": "real",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.43",
+      "accuracy": 0.98,
+      "auc": 1.0,
+      "coef_norm": 3.174960716196883,
+      "model": "real",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.44",
+      "accuracy": 0.98,
+      "auc": 0.9984,
+      "coef_norm": 3.1090530555931335,
+      "model": "real",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.45",
+      "accuracy": 0.98,
+      "auc": 1.0,
+      "coef_norm": 3.005891904743034,
+      "model": "real",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.46",
+      "accuracy": 1.0,
+      "auc": 1.0,
+      "coef_norm": 2.9071222632301974,
+      "model": "real",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.47",
+      "accuracy": 1.0,
+      "auc": 1.0,
+      "coef_norm": 2.694432988290463,
+      "model": "real",
+      "n_samples": 50
+    }
+  ],
+  "random_results": [
+    {
+      "layer": "text_encoder.encoder.block.0.layer.0",
+      "accuracy": 0.94,
+      "auc": 0.9936,
+      "coef_norm": 1.0058252712746976,
+      "model": "random",
+      "n_samples": 50
+    },
+    {
+      "layer": "text_encoder.encoder.block.1.layer.0",
+      "accuracy": 0.94,
+      "auc": 0.992,
+      "coef_norm": 1.1076457065121668,
+      "model": "random",
+      "n_samples": 50
+    },
+    {
+      "layer": "text_encoder.encoder.block.2.layer.0",
+      "accuracy": 0.94,
+      "auc": 1.0,
+      "coef_norm": 1.1944540307191864,
+      "model": "random",
+      "n_samples": 50
+    },
+    {
+      "layer": "text_encoder.encoder.block.3.layer.0",
+      "accuracy": 0.94,
+      "auc": 0.9984,
+      "coef_norm": 1.2775626820354309,
+      "model": "random",
+      "n_samples": 50
+    },
+    {
+      "layer": "text_encoder.encoder.block.4.layer.0",
+      "accuracy": 0.96,
+      "auc": 1.0,
+      "coef_norm": 1.3636443969582177,
+      "model": "random",
+      "n_samples": 50
+    },
+    {
+      "layer": "text_encoder.encoder.block.5.layer.0",
+      "accuracy": 0.96,
+      "auc": 0.9984,
+      "coef_norm": 1.42490162579143,
+      "model": "random",
+      "n_samples": 50
+    },
+    {
+      "layer": "text_encoder.encoder.block.6.layer.0",
+      "accuracy": 0.94,
+      "auc": 0.9967999999999999,
+      "coef_norm": 1.5006107139766487,
+      "model": "random",
+      "n_samples": 50
+    },
+    {
+      "layer": "text_encoder.encoder.block.7.layer.0",
+      "accuracy": 0.94,
+      "auc": 0.9967999999999999,
+      "coef_norm": 1.5578802156273601,
+      "model": "random",
+      "n_samples": 50
+    },
+    {
+      "layer": "text_encoder.encoder.block.8.layer.0",
+      "accuracy": 0.94,
+      "auc": 0.9984,
+      "coef_norm": 1.6201382785835123,
+      "model": "random",
+      "n_samples": 50
+    },
+    {
+      "layer": "text_encoder.encoder.block.9.layer.0",
+      "accuracy": 0.94,
+      "auc": 0.9967999999999999,
+      "coef_norm": 1.6683311001236216,
+      "model": "random",
+      "n_samples": 50
+    },
+    {
+      "layer": "text_encoder.encoder.block.10.layer.0",
+      "accuracy": 0.92,
+      "auc": 0.992,
+      "coef_norm": 1.7132409496749859,
+      "model": "random",
+      "n_samples": 50
+    },
+    {
+      "layer": "text_encoder.encoder.block.11.layer.0",
+      "accuracy": 0.94,
+      "auc": 0.992,
+      "coef_norm": 1.7619079736419514,
+      "model": "random",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.0",
+      "accuracy": 0.54,
+      "auc": 0.6895999999999999,
+      "coef_norm": 0.4605298346521361,
+      "model": "random",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.1",
+      "accuracy": 0.54,
+      "auc": 0.6864,
+      "coef_norm": 0.5574827666186823,
+      "model": "random",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.2",
+      "accuracy": 0.54,
+      "auc": 0.6848,
+      "coef_norm": 0.6347248746385902,
+      "model": "random",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.3",
+      "accuracy": 0.54,
+      "auc": 0.6880000000000001,
+      "coef_norm": 0.7055631734745431,
+      "model": "random",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.4",
+      "accuracy": 0.54,
+      "auc": 0.6784,
+      "coef_norm": 0.7783885929997093,
+      "model": "random",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.5",
+      "accuracy": 0.54,
+      "auc": 0.68,
+      "coef_norm": 0.8375884835562601,
+      "model": "random",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.6",
+      "accuracy": 0.54,
+      "auc": 0.6831999999999999,
+      "coef_norm": 0.890697182343894,
+      "model": "random",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.7",
+      "accuracy": 0.54,
+      "auc": 0.6784,
+      "coef_norm": 0.9460648742230454,
+      "model": "random",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.8",
+      "accuracy": 0.52,
+      "auc": 0.672,
+      "coef_norm": 0.9937463030416892,
+      "model": "random",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.9",
+      "accuracy": 0.56,
+      "auc": 0.68,
+      "coef_norm": 1.0317690359568141,
+      "model": "random",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.10",
+      "accuracy": 0.6,
+      "auc": 0.6816,
+      "coef_norm": 1.0723282913489904,
+      "model": "random",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.11",
+      "accuracy": 0.62,
+      "auc": 0.7168,
+      "coef_norm": 1.1033818011148693,
+      "model": "random",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.12",
+      "accuracy": 0.62,
+      "auc": 0.7215999999999999,
+      "coef_norm": 1.1419698771524083,
+      "model": "random",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.13",
+      "accuracy": 0.62,
+      "auc": 0.7328,
+      "coef_norm": 1.1825391648730526,
+      "model": "random",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.14",
+      "accuracy": 0.64,
+      "auc": 0.7295999999999999,
+      "coef_norm": 1.2227610079245061,
+      "model": "random",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.15",
+      "accuracy": 0.6,
+      "auc": 0.768,
+      "coef_norm": 1.2594185024163749,
+      "model": "random",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.16",
+      "accuracy": 0.64,
+      "auc": 0.8032,
+      "coef_norm": 1.286873032079733,
+      "model": "random",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.17",
+      "accuracy": 0.72,
+      "auc": 0.8175999999999999,
+      "coef_norm": 1.308988727726594,
+      "model": "random",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.18",
+      "accuracy": 0.74,
+      "auc": 0.8448,
+      "coef_norm": 1.335210507867647,
+      "model": "random",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.19",
+      "accuracy": 0.72,
+      "auc": 0.848,
+      "coef_norm": 1.3572396494411287,
+      "model": "random",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.20",
+      "accuracy": 0.72,
+      "auc": 0.8623999999999998,
+      "coef_norm": 1.3835449042099375,
+      "model": "random",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.21",
+      "accuracy": 0.72,
+      "auc": 0.8688,
+      "coef_norm": 1.4065601852937022,
+      "model": "random",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.22",
+      "accuracy": 0.72,
+      "auc": 0.8592,
+      "coef_norm": 1.429353988754824,
+      "model": "random",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.23",
+      "accuracy": 0.72,
+      "auc": 0.8528,
+      "coef_norm": 1.4465951640352417,
+      "model": "random",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.24",
+      "accuracy": 0.8,
+      "auc": 0.8608,
+      "coef_norm": 1.4720411646249678,
+      "model": "random",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.25",
+      "accuracy": 0.76,
+      "auc": 0.8544,
+      "coef_norm": 1.4877029954879875,
+      "model": "random",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.26",
+      "accuracy": 0.76,
+      "auc": 0.8544,
+      "coef_norm": 1.5223952313861513,
+      "model": "random",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.27",
+      "accuracy": 0.76,
+      "auc": 0.8624,
+      "coef_norm": 1.541880006519121,
+      "model": "random",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.28",
+      "accuracy": 0.76,
+      "auc": 0.8527999999999999,
+      "coef_norm": 1.5603361943085052,
+      "model": "random",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.29",
+      "accuracy": 0.78,
+      "auc": 0.8479999999999999,
+      "coef_norm": 1.581855770033396,
+      "model": "random",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.30",
+      "accuracy": 0.78,
+      "auc": 0.8512,
+      "coef_norm": 1.603901690810941,
+      "model": "random",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.31",
+      "accuracy": 0.76,
+      "auc": 0.8544,
+      "coef_norm": 1.6244856382388146,
+      "model": "random",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.32",
+      "accuracy": 0.78,
+      "auc": 0.8576,
+      "coef_norm": 1.640068901064747,
+      "model": "random",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.33",
+      "accuracy": 0.8,
+      "auc": 0.8623999999999999,
+      "coef_norm": 1.6610090342523738,
+      "model": "random",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.34",
+      "accuracy": 0.76,
+      "auc": 0.8576,
+      "coef_norm": 1.6764520117426496,
+      "model": "random",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.35",
+      "accuracy": 0.8,
+      "auc": 0.8672,
+      "coef_norm": 1.6877533444901112,
+      "model": "random",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.36",
+      "accuracy": 0.78,
+      "auc": 0.8655999999999999,
+      "coef_norm": 1.7023123419142365,
+      "model": "random",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.37",
+      "accuracy": 0.78,
+      "auc": 0.8592,
+      "coef_norm": 1.7170420830334714,
+      "model": "random",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.38",
+      "accuracy": 0.78,
+      "auc": 0.8624,
+      "coef_norm": 1.7286628142496163,
+      "model": "random",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.39",
+      "accuracy": 0.8,
+      "auc": 0.8608,
+      "coef_norm": 1.73768308365998,
+      "model": "random",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.40",
+      "accuracy": 0.78,
+      "auc": 0.8608,
+      "coef_norm": 1.7497688863963516,
+      "model": "random",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.41",
+      "accuracy": 0.76,
+      "auc": 0.8656,
+      "coef_norm": 1.76521198067948,
+      "model": "random",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.42",
+      "accuracy": 0.78,
+      "auc": 0.8656,
+      "coef_norm": 1.7827981745114345,
+      "model": "random",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.43",
+      "accuracy": 0.76,
+      "auc": 0.8688,
+      "coef_norm": 1.79486706582733,
+      "model": "random",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.44",
+      "accuracy": 0.74,
+      "auc": 0.8655999999999999,
+      "coef_norm": 1.8127703826296397,
+      "model": "random",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.45",
+      "accuracy": 0.78,
+      "auc": 0.872,
+      "coef_norm": 1.8265447231769902,
+      "model": "random",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.46",
+      "accuracy": 0.74,
+      "auc": 0.8768,
+      "coef_norm": 1.8369735906541473,
+      "model": "random",
+      "n_samples": 50
+    },
+    {
+      "layer": "decoder.model.decoder.layers.47",
+      "accuracy": 0.76,
+      "auc": 0.8864000000000001,
+      "coef_norm": 1.8528432975194138,
+      "model": "random",
+      "n_samples": 50
+    }
+  ],
+  "real_best_accuracy": 1.0,
+  "real_best_layer": "text_encoder.encoder.block.0.layer.0",
+  "random_best_accuracy": 0.96,
+  "random_best_layer": "text_encoder.encoder.block.4.layer.0",
+  "difference": 0.040000000000000036,
+  "n_prompts": 50,
+  "n_layers": 60
+}

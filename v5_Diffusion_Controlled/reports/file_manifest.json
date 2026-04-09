@@ -1,0 +1,137 @@
+[
+  {
+    "file": "prompts_20260328_073624.json",
+    "size_kb": 4.04,
+    "type": ".json"
+  },
+  {
+    "file": "prompts_20260328_080540.json",
+    "size_kb": 4.04,
+    "type": ".json"
+  },
+  {
+    "file": "prompts_20260328_074644.json",
+    "size_kb": 4.04,
+    "type": ".json"
+  },
+  {
+    "file": "prompts_20260328_072112.json",
+    "size_kb": 3.85,
+    "type": ".json"
+  },
+  {
+    "file": "config.json",
+    "size_kb": 8.52,
+    "type": ".json"
+  },
+  {
+    "file": "reports/SDXL_NIKA_COMPLETE_REPORT.md",
+    "size_kb": 3.13,
+    "type": ".md"
+  },
+  {
+    "file": "reports/sdxl_nika_summary_report.json",
+    "size_kb": 2.86,
+    "type": ".json"
+  },
+  {
+    "file": "reports/NIKA_V5.5_COMPLETE_SUMMARY.json",
+    "size_kb": 1.83,
+    "type": ".json"
+  },
+  {
+    "file": "multi_layer_analysis/multi_layer_results_20260328_100526.json",
+    "size_kb": 3.62,
+    "type": ".json"
+  },
+  {
+    "file": "multi_layer_analysis/multi_layer_analysis_20260328_100526.png",
+    "size_kb": 264.51,
+    "type": ".png"
+  },
+  {
+    "file": "probes/truth_direction_20260328_093657.json",
+    "size_kb": 106.03,
+    "type": ".json"
+  },
+  {
+    "file": "probes/probe_results_20260328_082559.json",
+    "size_kb": 9.13,
+    "type": ".json"
+  },
+  {
+    "file": "probes/probe_results_20260328_093657.json",
+    "size_kb": 1979.45,
+    "type": ".json"
+  },
+  {
+    "file": "validation/validation_results_20260328_110017.json",
+    "size_kb": 5.95,
+    "type": ".json"
+  },
+  {
+    "file": "rebound_analysis/rebound_results_20260328_091618.json",
+    "size_kb": 3.8,
+    "type": ".json"
+  },
+  {
+    "file": "surgery/surgery_results_20260328_094614.json",
+    "size_kb": 15.6,
+    "type": ".json"
+  },
+  {
+    "file": "surgery/surgery_results_20260328_085511.json",
+    "size_kb": 14.82,
+    "type": ".json"
+  },
+  {
+    "file": "activations/random_activations_20260328_082559.pkl",
+    "size_kb": 784002.6,
+    "type": ".pkl"
+  },
+  {
+    "file": "activations/real_activations_20260328_093657.pkl",
+    "size_kb": 392002.6,
+    "type": ".pkl"
+  },
+  {
+    "file": "activations/real_activations_20260328_080540.pkl",
+    "size_kb": 688002.54,
+    "type": ".pkl"
+  },
+  {
+    "file": "activations/random_activations_20260328_080540.pkl",
+    "size_kb": 688002.54,
+    "type": ".pkl"
+  },
+  {
+    "file": "activations/real_activations_20260328_082559.pkl",
+    "size_kb": 784002.6,
+    "type": ".pkl"
+  },
+  {
+    "file": "activations/random_activations_20260328_093657.pkl",
+    "size_kb": 392002.6,
+    "type": ".pkl"
+  },
+  {
+    "file": "visualizations/surgery_results_20260328_094614.png",
+    "size_kb": 75.76,
+    "type": ".png"
+  },
+  {
+    "file": "visualizations/rebound_analysis_20260328_091618.png",
+    "size_kb": 264.73,
+    "type": ".png"
+  },
+  {
+    "file": "visualizations/validation_results_20260328_110017.png",
+    "size_kb": 203.85,
+    "type": ".png"
+  },
+  {
+    "file": "visualizations/surgery_results_20260328_085511.png",
+    "size_kb": 82.23,
+    "type": ".png"
+  }
+]

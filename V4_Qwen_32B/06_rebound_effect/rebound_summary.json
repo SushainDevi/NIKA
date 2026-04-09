@@ -1,0 +1,8 @@
+{
+  "gravitational_pull_confirmed": true,
+  "maximum_pull_strength": -3.0,
+  "maximum_pull_magnitude": 0.0598,
+  "rebound_coefficient": 0.03284,
+  "zero_crossing_point": -0.5,
+  "strength_saturation": 5.0
+}

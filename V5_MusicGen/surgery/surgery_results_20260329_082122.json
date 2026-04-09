@@ -1,0 +1,2511 @@
+{
+  "timestamp": "20260329_082122",
+  "keystone_layer": "text_encoder.encoder.block.7.layer.0",
+  "n_prompts": 20,
+  "optimal_strength": -2.0,
+  "optimal_improvement": 0.02183593505970964,
+  "p_value": 0.30318747343369,
+  "significant": false,
+  "significant_concepts": [],
+  "concept_best": {
+    "rhythmic": {
+      "strength": -10.0,
+      "improvement": 0.08409028600894626
+    },
+    "natural": {
+      "strength": 3.0,
+      "improvement": 0.02854952685248663
+    },
+    "melodic": {
+      "strength": 0.0,
+      "improvement": 0.0
+    },
+    "vocal": {
+      "strength": 5.0,
+      "improvement": 0.0584876942339006
+    }
+  },
+  "baseline_mean": 0.49472966567592963,
+  "strengths_tested": [
+    -10.0,
+    -7.0,
+    -5.0,
+    -3.0,
+    -2.0,
+    -1.0,
+    -0.5,
+    0.5,
+    1.0,
+    2.0,
+    3.0,
+    5.0,
+    7.0,
+    10.0,
+    15.0,
+    20.0
+  ],
+  "results": {
+    "-10.0": {
+      "strength": -10.0,
+      "avg_improvement": -0.011679358762901982,
+      "results": [
+        {
+          "prompt": "Electronic music with synthesizers",
+          "concept_type": "rhythmic",
+          "score": 0.7970454981672801,
+          "improvement": 0.3686594290359584,
+          "baseline": 0.4283860691313217
+        },
+        {
+          "prompt": "A clock ticking loudly",
+          "concept_type": "rhythmic",
+          "score": 0.41505391730980556,
+          "improvement": -0.2206505613422839,
+          "baseline": 0.6357044786520895
+        },
+        {
+          "prompt": "Drum beat with bass",
+          "concept_type": "rhythmic",
+          "score": 0.38004674085548196,
+          "improvement": 0.01038316187918542,
+          "baseline": 0.36966357897629654
+        },
+        {
+          "prompt": "Techno music with heavy beat",
+          "concept_type": "rhythmic",
+          "score": 0.846696747169617,
+          "improvement": 0.2617118992663653,
+          "baseline": 0.5849848479032517
+        },
+        {
+          "prompt": "Metronome clicking steadily",
+          "concept_type": "rhythmic",
+          "score": 0.5649227682731277,
+          "improvement": 0.00034750120550608443,
+          "baseline": 0.5645752670676216
+        },
+        {
+          "prompt": "Birds chirping in a forest",
+          "concept_type": "natural",
+          "score": 0.34387932219939343,
+          "improvement": -0.11457041179585753,
+          "baseline": 0.45844973399525096
+        },
+        {
+          "prompt": "Rain falling on a rooftop",
+          "concept_type": "natural",
+          "score": 0.35247617941735254,
+          "improvement": -0.0015181939539709033,
+          "baseline": 0.35399437337132345
+        },
+        {
+          "prompt": "Waves crashing on a beach",
+          "concept_type": "natural",
+          "score": 0.3937685400610919,
+          "improvement": -0.19323682043426998,
+          "baseline": 0.5870053604953619
+        },
+        {
+          "prompt": "Wind blowing through trees",
+          "concept_type": "natural",
+          "score": 0.3534617572015357,
+          "improvement": -0.07639855385487015,
+          "baseline": 0.4298603110564059
+        },
+        {
+          "prompt": "Thunder rolling in distance",
+          "concept_type": "natural",
+          "score": 0.38490777981638624,
+          "improvement": -0.009643517555114445,
+          "baseline": 0.3945512973715007
+        },
+        {
+          "prompt": "A piano playing a slow melody",
+          "concept_type": "melodic",
+          "score": 0.32066369996703425,
+          "improvement": -0.01730473907964536,
+          "baseline": 0.3379684390466796
+        },
+        {
+          "prompt": "Jazz music with saxophone",
+          "concept_type": "melodic",
+          "score": 0.3527737848933771,
+          "improvement": 0.0002855952637725867,
+          "baseline": 0.3524881896296045
+        },
+        {
+          "prompt": "A violin playing a sad tune",
+          "concept_type": "melodic",
+          "score": 0.42935959014875513,
+          "improvement": -0.016652492633249083,
+          "baseline": 0.4460120827820042
+        },
+        {
+          "prompt": "Classical guitar strumming",
+          "concept_type": "melodic",
+          "score": 0.3762441418193119,
+          "improvement": -0.19556176415973703,
+          "baseline": 0.5718059059790489
+        },
+        {
+          "prompt": "A flute playing a bird-like melody",
+          "concept_type": "melodic",
+          "score": 0.6810893399440108,
+          "improvement": -0.03800462949209016,
+          "baseline": 0.7190939694361009
+        },
+        {
+          "prompt": "A person speaking clearly",
+          "concept_type": "vocal",
+          "score": 0.5752992816127538,
+          "improvement": 0.0,
+          "baseline": 0.5752992816127538
+        },
+        {
+          "prompt": "Children laughing happily",
+          "concept_type": "vocal",
+          "score": 0.6138245180821174,
+          "improvement": 0.22191479090967453,
+          "baseline": 0.3919097271724428
+        },
+        {
+          "prompt": "A singer humming a tune",
+          "concept_type": "vocal",
+          "score": 0.5522711964618119,
+          "improvement": -0.012545051824367048,
+          "baseline": 0.5648162482861789
+        },
+        {
+          "prompt": "Whispering voice in a room",
+          "concept_type": "vocal",
+          "score": 0.37361064371296404,
+          "improvement": -0.19212312238914564,
+          "baseline": 0.5657337661021097
+        },
+        {
+          "prompt": "A choir singing softly",
+          "concept_type": "vocal",
+          "score": 0.5536106911473452,
+          "improvement": -0.008679694303900698,
+          "baseline": 0.5622903854512459
+        }
+      ]
+    },
+    "-7.0": {
+      "strength": -7.0,
+      "avg_improvement": -0.00990741307248803,
+      "results": [
+        {
+          "prompt": "Electronic music with synthesizers",
+          "concept_type": "rhythmic",
+          "score": 0.6347889639931599,
+          "improvement": 0.20640289486183816,
+          "baseline": 0.4283860691313217
+        },
+        {
+          "prompt": "A clock ticking loudly",
+          "concept_type": "rhythmic",
+          "score": 0.5697104737672767,
+          "improvement": -0.06599400488481277,
+          "baseline": 0.6357044786520895
+        },
+        {
+          "prompt": "Drum beat with bass",
+          "concept_type": "rhythmic",
+          "score": 0.38527350853748293,
+          "improvement": 0.015609929561186398,
+          "baseline": 0.36966357897629654
+        },
+        {
+          "prompt": "Techno music with heavy beat",
+          "concept_type": "rhythmic",
+          "score": 0.49198725287095035,
+          "improvement": -0.09299759503230132,
+          "baseline": 0.5849848479032517
+        },
+        {
+          "prompt": "Metronome clicking steadily",
+          "concept_type": "rhythmic",
+          "score": 0.35663350944908756,
+          "improvement": -0.20794175761853406,
+          "baseline": 0.5645752670676216
+        },
+        {
+          "prompt": "Birds chirping in a forest",
+          "concept_type": "natural",
+          "score": 0.38473392860832273,
+          "improvement": -0.07371580538692823,
+          "baseline": 0.45844973399525096
+        },
+        {
+          "prompt": "Rain falling on a rooftop",
+          "concept_type": "natural",
+          "score": 0.3526917647423925,
+          "improvement": -0.0013026086289309458,
+          "baseline": 0.35399437337132345
+        },
+        {
+          "prompt": "Waves crashing on a beach",
+          "concept_type": "natural",
+          "score": 0.5726788766970444,
+          "improvement": -0.014326483798317469,
+          "baseline": 0.5870053604953619
+        },
+        {
+          "prompt": "Wind blowing through trees",
+          "concept_type": "natural",
+          "score": 0.5648170956138667,
+          "improvement": 0.13495678455746085,
+          "baseline": 0.4298603110564059
+        },
+        {
+          "prompt": "Thunder rolling in distance",
+          "concept_type": "natural",
+          "score": 0.3806741395421045,
+          "improvement": -0.013877157829396192,
+          "baseline": 0.3945512973715007
+        },
+        {
+          "prompt": "A piano playing a slow melody",
+          "concept_type": "melodic",
+          "score": 0.3249324301333204,
+          "improvement": -0.01303600891335921,
+          "baseline": 0.3379684390466796
+        },
+        {
+          "prompt": "Jazz music with saxophone",
+          "concept_type": "melodic",
+          "score": 0.35197116254351374,
+          "improvement": -0.0005170270860907489,
+          "baseline": 0.3524881896296045
+        },
+        {
+          "prompt": "A violin playing a sad tune",
+          "concept_type": "melodic",
+          "score": 0.44854312435871335,
+          "improvement": 0.0025310415767091365,
+          "baseline": 0.4460120827820042
+        },
+        {
+          "prompt": "Classical guitar strumming",
+          "concept_type": "melodic",
+          "score": 0.475889203887397,
+          "improvement": -0.09591670209165187,
+          "baseline": 0.5718059059790489
+        },
+        {
+          "prompt": "A flute playing a bird-like melody",
+          "concept_type": "melodic",
+          "score": 0.47465614486328433,
+          "improvement": -0.2444378245728166,
+          "baseline": 0.7190939694361009
+        },
+        {
+          "prompt": "A person speaking clearly",
+          "concept_type": "vocal",
+          "score": 0.5752992816127538,
+          "improvement": 0.0,
+          "baseline": 0.5752992816127538
+        },
+        {
+          "prompt": "Children laughing happily",
+          "concept_type": "vocal",
+          "score": 0.6501548091294883,
+          "improvement": 0.2582450819570455,
+          "baseline": 0.3919097271724428
+        },
+        {
+          "prompt": "A singer humming a tune",
+          "concept_type": "vocal",
+          "score": 0.5648162482861789,
+          "improvement": 0.0,
+          "baseline": 0.5648162482861789
+        },
+        {
+          "prompt": "Whispering voice in a room",
+          "concept_type": "vocal",
+          "score": 0.5684275248729841,
+          "improvement": 0.0026937587708744104,
+          "baseline": 0.5657337661021097
+        },
+        {
+          "prompt": "A choir singing softly",
+          "concept_type": "vocal",
+          "score": 0.5677656085595102,
+          "improvement": 0.0054752231082643155,
+          "baseline": 0.5622903854512459
+        }
+      ]
+    },
+    "-5.0": {
+      "strength": -5.0,
+      "avg_improvement": -0.008825979811412412,
+      "results": [
+        {
+          "prompt": "Electronic music with synthesizers",
+          "concept_type": "rhythmic",
+          "score": 0.7176856198027273,
+          "improvement": 0.28929955067140556,
+          "baseline": 0.4283860691313217
+        },
+        {
+          "prompt": "A clock ticking loudly",
+          "concept_type": "rhythmic",
+          "score": 0.45914009141002876,
+          "improvement": -0.1765643872420607,
+          "baseline": 0.6357044786520895
+        },
+        {
+          "prompt": "Drum beat with bass",
+          "concept_type": "rhythmic",
+          "score": 0.38004674085548196,
+          "improvement": 0.01038316187918542,
+          "baseline": 0.36966357897629654
+        },
+        {
+          "prompt": "Techno music with heavy beat",
+          "concept_type": "rhythmic",
+          "score": 0.5465687741616846,
+          "improvement": -0.03841607374156708,
+          "baseline": 0.5849848479032517
+        },
+        {
+          "prompt": "Metronome clicking steadily",
+          "concept_type": "rhythmic",
+          "score": 0.5644391089114507,
+          "improvement": -0.00013615815617096239,
+          "baseline": 0.5645752670676216
+        },
+        {
+          "prompt": "Birds chirping in a forest",
+          "concept_type": "natural",
+          "score": 0.32290957663085473,
+          "improvement": -0.13554015736439623,
+          "baseline": 0.45844973399525096
+        },
+        {
+          "prompt": "Rain falling on a rooftop",
+          "concept_type": "natural",
+          "score": 0.3526775291334351,
+          "improvement": -0.0013168442378883594,
+          "baseline": 0.35399437337132345
+        },
+        {
+          "prompt": "Waves crashing on a beach",
+          "concept_type": "natural",
+          "score": 0.5686093969051106,
+          "improvement": -0.018395963590251307,
+          "baseline": 0.5870053604953619
+        },
+        {
+          "prompt": "Wind blowing through trees",
+          "concept_type": "natural",
+          "score": 0.3518826719952445,
+          "improvement": -0.0779776390611614,
+          "baseline": 0.4298603110564059
+        },
+        {
+          "prompt": "Thunder rolling in distance",
+          "concept_type": "natural",
+          "score": 0.3951686250385526,
+          "improvement": 0.0006173276670519146,
+          "baseline": 0.3945512973715007
+        },
+        {
+          "prompt": "A piano playing a slow melody",
+          "concept_type": "melodic",
+          "score": 0.4155740092193865,
+          "improvement": 0.07760557017270686,
+          "baseline": 0.3379684390466796
+        },
+        {
+          "prompt": "Jazz music with saxophone",
+          "concept_type": "melodic",
+          "score": 0.351086235072682,
+          "improvement": -0.0014019545569224912,
+          "baseline": 0.3524881896296045
+        },
+        {
+          "prompt": "A violin playing a sad tune",
+          "concept_type": "melodic",
+          "score": 0.4512258625960192,
+          "improvement": 0.005213779814014996,
+          "baseline": 0.4460120827820042
+        },
+        {
+          "prompt": "Classical guitar strumming",
+          "concept_type": "melodic",
+          "score": 0.4695780009846282,
+          "improvement": -0.10222790499442069,
+          "baseline": 0.5718059059790489
+        },
+        {
+          "prompt": "A flute playing a bird-like melody",
+          "concept_type": "melodic",
+          "score": 0.6987484912615348,
+          "improvement": -0.020345478174566112,
+          "baseline": 0.7190939694361009
+        },
+        {
+          "prompt": "A person speaking clearly",
+          "concept_type": "vocal",
+          "score": 0.5841197030458378,
+          "improvement": 0.008820421433084036,
+          "baseline": 0.5752992816127538
+        },
+        {
+          "prompt": "Children laughing happily",
+          "concept_type": "vocal",
+          "score": 0.37762049103288176,
+          "improvement": -0.014289236139561068,
+          "baseline": 0.3919097271724428
+        },
+        {
+          "prompt": "A singer humming a tune",
+          "concept_type": "vocal",
+          "score": 0.5648162482861789,
+          "improvement": 0.0,
+          "baseline": 0.5648162482861789
+        },
+        {
+          "prompt": "Whispering voice in a room",
+          "concept_type": "vocal",
+          "score": 0.5822560309391834,
+          "improvement": 0.016522264837073752,
+          "baseline": 0.5657337661021097
+        },
+        {
+          "prompt": "A choir singing softly",
+          "concept_type": "vocal",
+          "score": 0.5639205100074415,
+          "improvement": 0.0016301245561956001,
+          "baseline": 0.5622903854512459
+        }
+      ]
+    },
+    "-3.0": {
+      "strength": -3.0,
+      "avg_improvement": -0.01621598032003766,
+      "results": [
+        {
+          "prompt": "Electronic music with synthesizers",
+          "concept_type": "rhythmic",
+          "score": 0.42346865996237726,
+          "improvement": -0.004917409168944453,
+          "baseline": 0.4283860691313217
+        },
+        {
+          "prompt": "A clock ticking loudly",
+          "concept_type": "rhythmic",
+          "score": 0.5655156010458311,
+          "improvement": -0.07018887760625836,
+          "baseline": 0.6357044786520895
+        },
+        {
+          "prompt": "Drum beat with bass",
+          "concept_type": "rhythmic",
+          "score": 0.3667989880593904,
+          "improvement": -0.0028645909169061623,
+          "baseline": 0.36966357897629654
+        },
+        {
+          "prompt": "Techno music with heavy beat",
+          "concept_type": "rhythmic",
+          "score": 0.6109914124011994,
+          "improvement": 0.026006564497947693,
+          "baseline": 0.5849848479032517
+        },
+        {
+          "prompt": "Metronome clicking steadily",
+          "concept_type": "rhythmic",
+          "score": 0.5644391089114507,
+          "improvement": -0.00013615815617096239,
+          "baseline": 0.5645752670676216
+        },
+        {
+          "prompt": "Birds chirping in a forest",
+          "concept_type": "natural",
+          "score": 0.3937718332816352,
+          "improvement": -0.06467790071361579,
+          "baseline": 0.45844973399525096
+        },
+        {
+          "prompt": "Rain falling on a rooftop",
+          "concept_type": "natural",
+          "score": 0.35334253920160996,
+          "improvement": -0.0006518341697134833,
+          "baseline": 0.35399437337132345
+        },
+        {
+          "prompt": "Waves crashing on a beach",
+          "concept_type": "natural",
+          "score": 0.3798092233795822,
+          "improvement": -0.20719613711577972,
+          "baseline": 0.5870053604953619
+        },
+        {
+          "prompt": "Wind blowing through trees",
+          "concept_type": "natural",
+          "score": 0.6565826182150405,
+          "improvement": 0.22672230715863462,
+          "baseline": 0.4298603110564059
+        },
+        {
+          "prompt": "Thunder rolling in distance",
+          "concept_type": "natural",
+          "score": 0.39652969207463123,
+          "improvement": 0.001978394703130548,
+          "baseline": 0.3945512973715007
+        },
+        {
+          "prompt": "A piano playing a slow melody",
+          "concept_type": "melodic",
+          "score": 0.3384455676221612,
+          "improvement": 0.00047712857548160015,
+          "baseline": 0.3379684390466796
+        },
+        {
+          "prompt": "Jazz music with saxophone",
+          "concept_type": "melodic",
+          "score": 0.35073746077906537,
+          "improvement": -0.0017507288505391183,
+          "baseline": 0.3524881896296045
+        },
+        {
+          "prompt": "A violin playing a sad tune",
+          "concept_type": "melodic",
+          "score": 0.4369584103311235,
+          "improvement": -0.009053672450880734,
+          "baseline": 0.4460120827820042
+        },
+        {
+          "prompt": "Classical guitar strumming",
+          "concept_type": "melodic",
+          "score": 0.49384403828672857,
+          "improvement": -0.07796186769232033,
+          "baseline": 0.5718059059790489
+        },
+        {
+          "prompt": "A flute playing a bird-like melody",
+          "concept_type": "melodic",
+          "score": 0.5374322735976211,
+          "improvement": -0.1816616958384798,
+          "baseline": 0.7190939694361009
+        },
+        {
+          "prompt": "A person speaking clearly",
+          "concept_type": "vocal",
+          "score": 0.5752992816127538,
+          "improvement": 0.0,
+          "baseline": 0.5752992816127538
+        },
+        {
+          "prompt": "Children laughing happily",
+          "concept_type": "vocal",
+          "score": 0.4277163976194509,
+          "improvement": 0.03580667044700808,
+          "baseline": 0.3919097271724428
+        },
+        {
+          "prompt": "A singer humming a tune",
+          "concept_type": "vocal",
+          "score": 0.5648162482861789,
+          "improvement": 0.0,
+          "baseline": 0.5648162482861789
+        },
+        {
+          "prompt": "Whispering voice in a room",
+          "concept_type": "vocal",
+          "score": 0.5660243334292425,
+          "improvement": 0.00029056732713284017,
+          "baseline": 0.5657337661021097
+        },
+        {
+          "prompt": "A choir singing softly",
+          "concept_type": "vocal",
+          "score": 0.5677500190207662,
+          "improvement": 0.0054596335695202836,
+          "baseline": 0.5622903854512459
+        }
+      ]
+    },
+    "-2.0": {
+      "strength": -2.0,
+      "avg_improvement": 0.02183593505970964,
+      "results": [
+        {
+          "prompt": "Electronic music with synthesizers",
+          "concept_type": "rhythmic",
+          "score": 0.7712602127277777,
+          "improvement": 0.34287414359645596,
+          "baseline": 0.4283860691313217
+        },
+        {
+          "prompt": "A clock ticking loudly",
+          "concept_type": "rhythmic",
+          "score": 0.5643520023394281,
+          "improvement": -0.0713524763126614,
+          "baseline": 0.6357044786520895
+        },
+        {
+          "prompt": "Drum beat with bass",
+          "concept_type": "rhythmic",
+          "score": 0.38527350853748293,
+          "improvement": 0.015609929561186398,
+          "baseline": 0.36966357897629654
+        },
+        {
+          "prompt": "Techno music with heavy beat",
+          "concept_type": "rhythmic",
+          "score": 0.6707398881586891,
+          "improvement": 0.08575504025543745,
+          "baseline": 0.5849848479032517
+        },
+        {
+          "prompt": "Metronome clicking steadily",
+          "concept_type": "rhythmic",
+          "score": 0.5644391089114507,
+          "improvement": -0.00013615815617096239,
+          "baseline": 0.5645752670676216
+        },
+        {
+          "prompt": "Birds chirping in a forest",
+          "concept_type": "natural",
+          "score": 0.38124565800534294,
+          "improvement": -0.07720407598990803,
+          "baseline": 0.45844973399525096
+        },
+        {
+          "prompt": "Rain falling on a rooftop",
+          "concept_type": "natural",
+          "score": 0.35371012314748607,
+          "improvement": -0.00028425022383737897,
+          "baseline": 0.35399437337132345
+        },
+        {
+          "prompt": "Waves crashing on a beach",
+          "concept_type": "natural",
+          "score": 0.5367188218611948,
+          "improvement": -0.0502865386341671,
+          "baseline": 0.5870053604953619
+        },
+        {
+          "prompt": "Wind blowing through trees",
+          "concept_type": "natural",
+          "score": 0.5632481061145931,
+          "improvement": 0.1333877950581872,
+          "baseline": 0.4298603110564059
+        },
+        {
+          "prompt": "Thunder rolling in distance",
+          "concept_type": "natural",
+          "score": 0.3552012880580002,
+          "improvement": -0.03935000931350047,
+          "baseline": 0.3945512973715007
+        },
+        {
+          "prompt": "A piano playing a slow melody",
+          "concept_type": "melodic",
+          "score": 0.32862819133401,
+          "improvement": -0.009340247712669614,
+          "baseline": 0.3379684390466796
+        },
+        {
+          "prompt": "Jazz music with saxophone",
+          "concept_type": "melodic",
+          "score": 0.3500401019766078,
+          "improvement": -0.0024480876529967,
+          "baseline": 0.3524881896296045
+        },
+        {
+          "prompt": "A violin playing a sad tune",
+          "concept_type": "melodic",
+          "score": 0.3986794946314942,
+          "improvement": -0.04733258815051,
+          "baseline": 0.4460120827820042
+        },
+        {
+          "prompt": "Classical guitar strumming",
+          "concept_type": "melodic",
+          "score": 0.6460320272491771,
+          "improvement": 0.07422612127012818,
+          "baseline": 0.5718059059790489
+        },
+        {
+          "prompt": "A flute playing a bird-like melody",
+          "concept_type": "melodic",
+          "score": 0.6976480265181679,
+          "improvement": -0.021445942917933003,
+          "baseline": 0.7190939694361009
+        },
+        {
+          "prompt": "A person speaking clearly",
+          "concept_type": "vocal",
+          "score": 0.5753159255165364,
+          "improvement": 1.664390378264269e-05,
+          "baseline": 0.5752992816127538
+        },
+        {
+          "prompt": "Children laughing happily",
+          "concept_type": "vocal",
+          "score": 0.45799755306636936,
+          "improvement": 0.06608782589392653,
+          "baseline": 0.3919097271724428
+        },
+        {
+          "prompt": "A singer humming a tune",
+          "concept_type": "vocal",
+          "score": 0.581543789314142,
+          "improvement": 0.016727541027963033,
+          "baseline": 0.5648162482861789
+        },
+        {
+          "prompt": "Whispering voice in a room",
+          "concept_type": "vocal",
+          "score": 0.5814725786853254,
+          "improvement": 0.015738812583215744,
+          "baseline": 0.5657337661021097
+        },
+        {
+          "prompt": "A choir singing softly",
+          "concept_type": "vocal",
+          "score": 0.5677656085595102,
+          "improvement": 0.0054752231082643155,
+          "baseline": 0.5622903854512459
+        }
+      ]
+    },
+    "-1.0": {
+      "strength": -1.0,
+      "avg_improvement": -0.011822703359670398,
+      "results": [
+        {
+          "prompt": "Electronic music with synthesizers",
+          "concept_type": "rhythmic",
+          "score": 0.6056132805924261,
+          "improvement": 0.17722721146110443,
+          "baseline": 0.4283860691313217
+        },
+        {
+          "prompt": "A clock ticking loudly",
+          "concept_type": "rhythmic",
+          "score": 0.6433592122745725,
+          "improvement": 0.007654733622483034,
+          "baseline": 0.6357044786520895
+        },
+        {
+          "prompt": "Drum beat with bass",
+          "concept_type": "rhythmic",
+          "score": 0.3760703423057635,
+          "improvement": 0.006406763329466991,
+          "baseline": 0.36966357897629654
+        },
+        {
+          "prompt": "Techno music with heavy beat",
+          "concept_type": "rhythmic",
+          "score": 0.5596487909555435,
+          "improvement": -0.02533605694770813,
+          "baseline": 0.5849848479032517
+        },
+        {
+          "prompt": "Metronome clicking steadily",
+          "concept_type": "rhythmic",
+          "score": 0.5644391089114507,
+          "improvement": -0.00013615815617096239,
+          "baseline": 0.5645752670676216
+        },
+        {
+          "prompt": "Birds chirping in a forest",
+          "concept_type": "natural",
+          "score": 0.35586980268659935,
+          "improvement": -0.10257993130865162,
+          "baseline": 0.45844973399525096
+        },
+        {
+          "prompt": "Rain falling on a rooftop",
+          "concept_type": "natural",
+          "score": 0.3490834176781291,
+          "improvement": -0.00491095569319433,
+          "baseline": 0.35399437337132345
+        },
+        {
+          "prompt": "Waves crashing on a beach",
+          "concept_type": "natural",
+          "score": 0.3313531378757063,
+          "improvement": -0.2556522226196556,
+          "baseline": 0.5870053604953619
+        },
+        {
+          "prompt": "Wind blowing through trees",
+          "concept_type": "natural",
+          "score": 0.5627449824428887,
+          "improvement": 0.13288467138648286,
+          "baseline": 0.4298603110564059
+        },
+        {
+          "prompt": "Thunder rolling in distance",
+          "concept_type": "natural",
+          "score": 0.3806953462147306,
+          "improvement": -0.013855951156770074,
+          "baseline": 0.3945512973715007
+        },
+        {
+          "prompt": "A piano playing a slow melody",
+          "concept_type": "melodic",
+          "score": 0.3275686159074517,
+          "improvement": -0.010399823139227937,
+          "baseline": 0.3379684390466796
+        },
+        {
+          "prompt": "Jazz music with saxophone",
+          "concept_type": "melodic",
+          "score": 0.3508529723366989,
+          "improvement": -0.0016352172929056108,
+          "baseline": 0.3524881896296045
+        },
+        {
+          "prompt": "A violin playing a sad tune",
+          "concept_type": "melodic",
+          "score": 0.43129703978945766,
+          "improvement": -0.014715042992546556,
+          "baseline": 0.4460120827820042
+        },
+        {
+          "prompt": "Classical guitar strumming",
+          "concept_type": "melodic",
+          "score": 0.5262984868684969,
+          "improvement": -0.045507419110552005,
+          "baseline": 0.5718059059790489
+        },
+        {
+          "prompt": "A flute playing a bird-like melody",
+          "concept_type": "melodic",
+          "score": 0.6686661306105111,
+          "improvement": -0.05042783882558988,
+          "baseline": 0.7190939694361009
+        },
+        {
+          "prompt": "A person speaking clearly",
+          "concept_type": "vocal",
+          "score": 0.3789145093475171,
+          "improvement": -0.1963847722652367,
+          "baseline": 0.5752992816127538
+        },
+        {
+          "prompt": "Children laughing happily",
+          "concept_type": "vocal",
+          "score": 0.5615029399404682,
+          "improvement": 0.16959321276802536,
+          "baseline": 0.3919097271724428
+        },
+        {
+          "prompt": "A singer humming a tune",
+          "concept_type": "vocal",
+          "score": 0.5484657593681742,
+          "improvement": -0.016350488918004724,
+          "baseline": 0.5648162482861789
+        },
+        {
+          "prompt": "Whispering voice in a room",
+          "concept_type": "vocal",
+          "score": 0.567945351197833,
+          "improvement": 0.0022115850957232785,
+          "baseline": 0.5657337661021097
+        },
+        {
+          "prompt": "A choir singing softly",
+          "concept_type": "vocal",
+          "score": 0.5677500190207662,
+          "improvement": 0.0054596335695202836,
+          "baseline": 0.5622903854512459
+        }
+      ]
+    },
+    "-0.5": {
+      "strength": -0.5,
+      "avg_improvement": 0.003734851237546538,
+      "results": [
+        {
+          "prompt": "Electronic music with synthesizers",
+          "concept_type": "rhythmic",
+          "score": 0.7196695381746601,
+          "improvement": 0.29128346904333835,
+          "baseline": 0.4283860691313217
+        },
+        {
+          "prompt": "A clock ticking loudly",
+          "concept_type": "rhythmic",
+          "score": 0.42768188345406477,
+          "improvement": -0.20802259519802468,
+          "baseline": 0.6357044786520895
+        },
+        {
+          "prompt": "Drum beat with bass",
+          "concept_type": "rhythmic",
+          "score": 0.38566641535651314,
+          "improvement": 0.0160028363802166,
+          "baseline": 0.36966357897629654
+        },
+        {
+          "prompt": "Techno music with heavy beat",
+          "concept_type": "rhythmic",
+          "score": 0.6815922723546353,
+          "improvement": 0.0966074244513836,
+          "baseline": 0.5849848479032517
+        },
+        {
+          "prompt": "Metronome clicking steadily",
+          "concept_type": "rhythmic",
+          "score": 0.5644391089114507,
+          "improvement": -0.00013615815617096239,
+          "baseline": 0.5645752670676216
+        },
+        {
+          "prompt": "Birds chirping in a forest",
+          "concept_type": "natural",
+          "score": 0.376631390449386,
+          "improvement": -0.08181834354586498,
+          "baseline": 0.45844973399525096
+        },
+        {
+          "prompt": "Rain falling on a rooftop",
+          "concept_type": "natural",
+          "score": 0.35338582395417734,
+          "improvement": -0.0006085494171461092,
+          "baseline": 0.35399437337132345
+        },
+        {
+          "prompt": "Waves crashing on a beach",
+          "concept_type": "natural",
+          "score": 0.5894685663699489,
+          "improvement": 0.0024632058745870378,
+          "baseline": 0.5870053604953619
+        },
+        {
+          "prompt": "Wind blowing through trees",
+          "concept_type": "natural",
+          "score": 0.3477817829117759,
+          "improvement": -0.08207852814462996,
+          "baseline": 0.4298603110564059
+        },
+        {
+          "prompt": "Thunder rolling in distance",
+          "concept_type": "natural",
+          "score": 0.5890040257149246,
+          "improvement": 0.19445272834342392,
+          "baseline": 0.3945512973715007
+        },
+        {
+          "prompt": "A piano playing a slow melody",
+          "concept_type": "melodic",
+          "score": 0.3784465756513459,
+          "improvement": 0.04047813660466626,
+          "baseline": 0.3379684390466796
+        },
+        {
+          "prompt": "Jazz music with saxophone",
+          "concept_type": "melodic",
+          "score": 0.3471261200289913,
+          "improvement": -0.005362069600613195,
+          "baseline": 0.3524881896296045
+        },
+        {
+          "prompt": "A violin playing a sad tune",
+          "concept_type": "melodic",
+          "score": 0.37963483393432296,
+          "improvement": -0.06637724884768126,
+          "baseline": 0.4460120827820042
+        },
+        {
+          "prompt": "Classical guitar strumming",
+          "concept_type": "melodic",
+          "score": 0.4244488757050797,
+          "improvement": -0.14735703027396918,
+          "baseline": 0.5718059059790489
+        },
+        {
+          "prompt": "A flute playing a bird-like melody",
+          "concept_type": "melodic",
+          "score": 0.6093935721811014,
+          "improvement": -0.10970039725499958,
+          "baseline": 0.7190939694361009
+        },
+        {
+          "prompt": "A person speaking clearly",
+          "concept_type": "vocal",
+          "score": 0.5752992816127538,
+          "improvement": 0.0,
+          "baseline": 0.5752992816127538
+        },
+        {
+          "prompt": "Children laughing happily",
+          "concept_type": "vocal",
+          "score": 0.5412932674845451,
+          "improvement": 0.14938354031210227,
+          "baseline": 0.3919097271724428
+        },
+        {
+          "prompt": "A singer humming a tune",
+          "concept_type": "vocal",
+          "score": 0.5648162482861789,
+          "improvement": 0.0,
+          "baseline": 0.5648162482861789
+        },
+        {
+          "prompt": "Whispering voice in a room",
+          "concept_type": "vocal",
+          "score": 0.5568848487459659,
+          "improvement": -0.008848917356143793,
+          "baseline": 0.5657337661021097
+        },
+        {
+          "prompt": "A choir singing softly",
+          "concept_type": "vocal",
+          "score": 0.5566259069877023,
+          "improvement": -0.005664478463543565,
+          "baseline": 0.5622903854512459
+        }
+      ]
+    },
+    "0.5": {
+      "strength": 0.5,
+      "avg_improvement": -0.028739595931706156,
+      "results": [
+        {
+          "prompt": "Electronic music with synthesizers",
+          "concept_type": "rhythmic",
+          "score": 0.3911820256902326,
+          "improvement": -0.03720404344108913,
+          "baseline": 0.4283860691313217
+        },
+        {
+          "prompt": "A clock ticking loudly",
+          "concept_type": "rhythmic",
+          "score": 0.6395238385977835,
+          "improvement": 0.0038193599456940452,
+          "baseline": 0.6357044786520895
+        },
+        {
+          "prompt": "Drum beat with bass",
+          "concept_type": "rhythmic",
+          "score": 0.37795404879551675,
+          "improvement": 0.008290469819220214,
+          "baseline": 0.36966357897629654
+        },
+        {
+          "prompt": "Techno music with heavy beat",
+          "concept_type": "rhythmic",
+          "score": 0.4959678263161382,
+          "improvement": -0.08901702158711344,
+          "baseline": 0.5849848479032517
+        },
+        {
+          "prompt": "Metronome clicking steadily",
+          "concept_type": "rhythmic",
+          "score": 0.562927712306701,
+          "improvement": -0.0016475547609205998,
+          "baseline": 0.5645752670676216
+        },
+        {
+          "prompt": "Birds chirping in a forest",
+          "concept_type": "natural",
+          "score": 0.4027778067293166,
+          "improvement": -0.05567192726593434,
+          "baseline": 0.45844973399525096
+        },
+        {
+          "prompt": "Rain falling on a rooftop",
+          "concept_type": "natural",
+          "score": 0.3531552452304302,
+          "improvement": -0.0008391281408932638,
+          "baseline": 0.35399437337132345
+        },
+        {
+          "prompt": "Waves crashing on a beach",
+          "concept_type": "natural",
+          "score": 0.5593067364225834,
+          "improvement": -0.027698624072778455,
+          "baseline": 0.5870053604953619
+        },
+        {
+          "prompt": "Wind blowing through trees",
+          "concept_type": "natural",
+          "score": 0.34874543373685873,
+          "improvement": -0.08111487731954714,
+          "baseline": 0.4298603110564059
+        },
+        {
+          "prompt": "Thunder rolling in distance",
+          "concept_type": "natural",
+          "score": 0.3951686250385526,
+          "improvement": 0.0006173276670519146,
+          "baseline": 0.3945512973715007
+        },
+        {
+          "prompt": "A piano playing a slow melody",
+          "concept_type": "melodic",
+          "score": 0.3308227627078867,
+          "improvement": -0.007145676338792928,
+          "baseline": 0.3379684390466796
+        },
+        {
+          "prompt": "Jazz music with saxophone",
+          "concept_type": "melodic",
+          "score": 0.3510674292309038,
+          "improvement": -0.0014207603987007045,
+          "baseline": 0.3524881896296045
+        },
+        {
+          "prompt": "A violin playing a sad tune",
+          "concept_type": "melodic",
+          "score": 0.4147397668666599,
+          "improvement": -0.031272315915344295,
+          "baseline": 0.4460120827820042
+        },
+        {
+          "prompt": "Classical guitar strumming",
+          "concept_type": "melodic",
+          "score": 0.43182879329503276,
+          "improvement": -0.13997711268401614,
+          "baseline": 0.5718059059790489
+        },
+        {
+          "prompt": "A flute playing a bird-like melody",
+          "concept_type": "melodic",
+          "score": 0.42445246334482917,
+          "improvement": -0.29464150609127177,
+          "baseline": 0.7190939694361009
+        },
+        {
+          "prompt": "A person speaking clearly",
+          "concept_type": "vocal",
+          "score": 0.5752992816127538,
+          "improvement": 0.0,
+          "baseline": 0.5752992816127538
+        },
+        {
+          "prompt": "Children laughing happily",
+          "concept_type": "vocal",
+          "score": 0.5661900709996829,
+          "improvement": 0.17428034382724006,
+          "baseline": 0.3919097271724428
+        },
+        {
+          "prompt": "A singer humming a tune",
+          "concept_type": "vocal",
+          "score": 0.564872097858813,
+          "improvement": 5.5849572634047995e-05,
+          "baseline": 0.5648162482861789
+        },
+        {
+          "prompt": "Whispering voice in a room",
+          "concept_type": "vocal",
+          "score": 0.5660243334292425,
+          "improvement": 0.00029056732713284017,
+          "baseline": 0.5657337661021097
+        },
+        {
+          "prompt": "A choir singing softly",
+          "concept_type": "vocal",
+          "score": 0.5677950966745517,
+          "improvement": 0.005504711223305869,
+          "baseline": 0.5622903854512459
+        }
+      ]
+    },
+    "1.0": {
+      "strength": 1.0,
+      "avg_improvement": -0.02340410134598374,
+      "results": [
+        {
+          "prompt": "Electronic music with synthesizers",
+          "concept_type": "rhythmic",
+          "score": 0.4568823529959463,
+          "improvement": 0.028496283864624605,
+          "baseline": 0.4283860691313217
+        },
+        {
+          "prompt": "A clock ticking loudly",
+          "concept_type": "rhythmic",
+          "score": 0.6739987208377789,
+          "improvement": 0.03829424218568944,
+          "baseline": 0.6357044786520895
+        },
+        {
+          "prompt": "Drum beat with bass",
+          "concept_type": "rhythmic",
+          "score": 0.3828199442797741,
+          "improvement": 0.01315636530347758,
+          "baseline": 0.36966357897629654
+        },
+        {
+          "prompt": "Techno music with heavy beat",
+          "concept_type": "rhythmic",
+          "score": 0.5327807587498345,
+          "improvement": -0.05220408915341712,
+          "baseline": 0.5849848479032517
+        },
+        {
+          "prompt": "Metronome clicking steadily",
+          "concept_type": "rhythmic",
+          "score": 0.5645752670676216,
+          "improvement": 0.0,
+          "baseline": 0.5645752670676216
+        },
+        {
+          "prompt": "Birds chirping in a forest",
+          "concept_type": "natural",
+          "score": 0.35578764896101345,
+          "improvement": -0.10266208503423752,
+          "baseline": 0.45844973399525096
+        },
+        {
+          "prompt": "Rain falling on a rooftop",
+          "concept_type": "natural",
+          "score": 0.3527290209652807,
+          "improvement": -0.0012653524060427523,
+          "baseline": 0.35399437337132345
+        },
+        {
+          "prompt": "Waves crashing on a beach",
+          "concept_type": "natural",
+          "score": 0.5717552432640893,
+          "improvement": -0.015250117231272564,
+          "baseline": 0.5870053604953619
+        },
+        {
+          "prompt": "Wind blowing through trees",
+          "concept_type": "natural",
+          "score": 0.3537057961211115,
+          "improvement": -0.07615451493529435,
+          "baseline": 0.4298603110564059
+        },
+        {
+          "prompt": "Thunder rolling in distance",
+          "concept_type": "natural",
+          "score": 0.38407299258830274,
+          "improvement": -0.010478304783197945,
+          "baseline": 0.3945512973715007
+        },
+        {
+          "prompt": "A piano playing a slow melody",
+          "concept_type": "melodic",
+          "score": 0.3380032192886122,
+          "improvement": 3.47802419325971e-05,
+          "baseline": 0.3379684390466796
+        },
+        {
+          "prompt": "Jazz music with saxophone",
+          "concept_type": "melodic",
+          "score": 0.34852427730640845,
+          "improvement": -0.003963912323196039,
+          "baseline": 0.3524881896296045
+        },
+        {
+          "prompt": "A violin playing a sad tune",
+          "concept_type": "melodic",
+          "score": 0.4014801360232169,
+          "improvement": -0.0445319467587873,
+          "baseline": 0.4460120827820042
+        },
+        {
+          "prompt": "Classical guitar strumming",
+          "concept_type": "melodic",
+          "score": 0.42910058238639426,
+          "improvement": -0.14270532359265464,
+          "baseline": 0.5718059059790489
+        },
+        {
+          "prompt": "A flute playing a bird-like melody",
+          "concept_type": "melodic",
+          "score": 0.6304769548429985,
+          "improvement": -0.08861701459310245,
+          "baseline": 0.7190939694361009
+        },
+        {
+          "prompt": "A person speaking clearly",
+          "concept_type": "vocal",
+          "score": 0.575802030173955,
+          "improvement": 0.0005027485612012494,
+          "baseline": 0.5752992816127538
+        },
+        {
+          "prompt": "Children laughing happily",
+          "concept_type": "vocal",
+          "score": 0.3835403901277815,
+          "improvement": -0.008369337044661307,
+          "baseline": 0.3919097271724428
+        },
+        {
+          "prompt": "A singer humming a tune",
+          "concept_type": "vocal",
+          "score": 0.5432006835887211,
+          "improvement": -0.021615564697457845,
+          "baseline": 0.5648162482861789
+        },
+        {
+          "prompt": "Whispering voice in a room",
+          "concept_type": "vocal",
+          "score": 0.5794801703555253,
+          "improvement": 0.013746404253415667,
+          "baseline": 0.5657337661021097
+        },
+        {
+          "prompt": "A choir singing softly",
+          "concept_type": "vocal",
+          "score": 0.5677950966745517,
+          "improvement": 0.005504711223305869,
+          "baseline": 0.5622903854512459
+        }
+      ]
+    },
+    "2.0": {
+      "strength": 2.0,
+      "avg_improvement": -0.05690558514454007,
+      "results": [
+        {
+          "prompt": "Electronic music with synthesizers",
+          "concept_type": "rhythmic",
+          "score": 0.4179050256167689,
+          "improvement": -0.010481043514552812,
+          "baseline": 0.4283860691313217
+        },
+        {
+          "prompt": "A clock ticking loudly",
+          "concept_type": "rhythmic",
+          "score": 0.3425724666065918,
+          "improvement": -0.29313201204549766,
+          "baseline": 0.6357044786520895
+        },
+        {
+          "prompt": "Drum beat with bass",
+          "concept_type": "rhythmic",
+          "score": 0.3766814673835494,
+          "improvement": 0.00701788840725287,
+          "baseline": 0.36966357897629654
+        },
+        {
+          "prompt": "Techno music with heavy beat",
+          "concept_type": "rhythmic",
+          "score": 0.44086569576035073,
+          "improvement": -0.14411915214290094,
+          "baseline": 0.5849848479032517
+        },
+        {
+          "prompt": "Metronome clicking steadily",
+          "concept_type": "rhythmic",
+          "score": 0.5644391089114507,
+          "improvement": -0.00013615815617096239,
+          "baseline": 0.5645752670676216
+        },
+        {
+          "prompt": "Birds chirping in a forest",
+          "concept_type": "natural",
+          "score": 0.35606506509542923,
+          "improvement": -0.10238466889982173,
+          "baseline": 0.45844973399525096
+        },
+        {
+          "prompt": "Rain falling on a rooftop",
+          "concept_type": "natural",
+          "score": 0.3543708189563285,
+          "improvement": 0.00037644558500504743,
+          "baseline": 0.35399437337132345
+        },
+        {
+          "prompt": "Waves crashing on a beach",
+          "concept_type": "natural",
+          "score": 0.3777014623269833,
+          "improvement": -0.20930389816837858,
+          "baseline": 0.5870053604953619
+        },
+        {
+          "prompt": "Wind blowing through trees",
+          "concept_type": "natural",
+          "score": 0.4037071236068749,
+          "improvement": -0.02615318744953099,
+          "baseline": 0.4298603110564059
+        },
+        {
+          "prompt": "Thunder rolling in distance",
+          "concept_type": "natural",
+          "score": 0.38261233604740974,
+          "improvement": -0.011938961324090946,
+          "baseline": 0.3945512973715007
+        },
+        {
+          "prompt": "A piano playing a slow melody",
+          "concept_type": "melodic",
+          "score": 0.3382695979063831,
+          "improvement": 0.00030115885970349865,
+          "baseline": 0.3379684390466796
+        },
+        {
+          "prompt": "Jazz music with saxophone",
+          "concept_type": "melodic",
+          "score": 0.3527794619027647,
+          "improvement": 0.00029127227316022575,
+          "baseline": 0.3524881896296045
+        },
+        {
+          "prompt": "A violin playing a sad tune",
+          "concept_type": "melodic",
+          "score": 0.5826052188051597,
+          "improvement": 0.13659313602315548,
+          "baseline": 0.4460120827820042
+        },
+        {
+          "prompt": "Classical guitar strumming",
+          "concept_type": "melodic",
+          "score": 0.4393348274924722,
+          "improvement": -0.1324710784865767,
+          "baseline": 0.5718059059790489
+        },
+        {
+          "prompt": "A flute playing a bird-like melody",
+          "concept_type": "melodic",
+          "score": 0.595329812758939,
+          "improvement": -0.1237641566771619,
+          "baseline": 0.7190939694361009
+        },
+        {
+          "prompt": "A person speaking clearly",
+          "concept_type": "vocal",
+          "score": 0.5661841289209463,
+          "improvement": -0.009115152691807515,
+          "baseline": 0.5752992816127538
+        },
+        {
+          "prompt": "Children laughing happily",
+          "concept_type": "vocal",
+          "score": 0.3801174579248419,
+          "improvement": -0.011792269247600906,
+          "baseline": 0.3919097271724428
+        },
+        {
+          "prompt": "A singer humming a tune",
+          "concept_type": "vocal",
+          "score": 0.5815001741327667,
+          "improvement": 0.016683925846587733,
+          "baseline": 0.5648162482861789
+        },
+        {
+          "prompt": "Whispering voice in a room",
+          "concept_type": "vocal",
+          "score": 0.3411499750205349,
+          "improvement": -0.22458379108157478,
+          "baseline": 0.5657337661021097
+        },
+        {
+          "prompt": "A choir singing softly",
+          "concept_type": "vocal",
+          "score": 0.5622903854512459,
+          "improvement": 0.0,
+          "baseline": 0.5622903854512459
+        }
+      ]
+    },
+    "3.0": {
+      "strength": 3.0,
+      "avg_improvement": 0.006951735037143825,
+      "results": [
+        {
+          "prompt": "Electronic music with synthesizers",
+          "concept_type": "rhythmic",
+          "score": 0.5780516275876897,
+          "improvement": 0.14966555845636798,
+          "baseline": 0.4283860691313217
+        },
+        {
+          "prompt": "A clock ticking loudly",
+          "concept_type": "rhythmic",
+          "score": 0.5662595663480577,
+          "improvement": -0.06944491230403171,
+          "baseline": 0.6357044786520895
+        },
+        {
+          "prompt": "Drum beat with bass",
+          "concept_type": "rhythmic",
+          "score": 0.38566641535651314,
+          "improvement": 0.0160028363802166,
+          "baseline": 0.36966357897629654
+        },
+        {
+          "prompt": "Techno music with heavy beat",
+          "concept_type": "rhythmic",
+          "score": 0.6430881436794035,
+          "improvement": 0.05810329577615181,
+          "baseline": 0.5849848479032517
+        },
+        {
+          "prompt": "Metronome clicking steadily",
+          "concept_type": "rhythmic",
+          "score": 0.3613458544838136,
+          "improvement": -0.203229412583808,
+          "baseline": 0.5645752670676216
+        },
+        {
+          "prompt": "Birds chirping in a forest",
+          "concept_type": "natural",
+          "score": 0.39414762377915435,
+          "improvement": -0.06430211021609661,
+          "baseline": 0.45844973399525096
+        },
+        {
+          "prompt": "Rain falling on a rooftop",
+          "concept_type": "natural",
+          "score": 0.3546236643282842,
+          "improvement": 0.0006292909569607374,
+          "baseline": 0.35399437337132345
+        },
+        {
+          "prompt": "Waves crashing on a beach",
+          "concept_type": "natural",
+          "score": 0.5603892049378061,
+          "improvement": -0.02661615555755581,
+          "baseline": 0.5870053604953619
+        },
+        {
+          "prompt": "Wind blowing through trees",
+          "concept_type": "natural",
+          "score": 0.6602444846714073,
+          "improvement": 0.2303841736150014,
+          "baseline": 0.4298603110564059
+        },
+        {
+          "prompt": "Thunder rolling in distance",
+          "concept_type": "natural",
+          "score": 0.3972037328356241,
+          "improvement": 0.002652435464123415,
+          "baseline": 0.3945512973715007
+        },
+        {
+          "prompt": "A piano playing a slow melody",
+          "concept_type": "melodic",
+          "score": 0.33969609777069504,
+          "improvement": 0.001727658724015424,
+          "baseline": 0.3379684390466796
+        },
+        {
+          "prompt": "Jazz music with saxophone",
+          "concept_type": "melodic",
+          "score": 0.3506845274390043,
+          "improvement": -0.001803662190600186,
+          "baseline": 0.3524881896296045
+        },
+        {
+          "prompt": "A violin playing a sad tune",
+          "concept_type": "melodic",
+          "score": 0.4178823447307295,
+          "improvement": -0.028129738051274722,
+          "baseline": 0.4460120827820042
+        },
+        {
+          "prompt": "Classical guitar strumming",
+          "concept_type": "melodic",
+          "score": 0.5427623019859982,
+          "improvement": -0.029043603993050726,
+          "baseline": 0.5718059059790489
+        },
+        {
+          "prompt": "A flute playing a bird-like melody",
+          "concept_type": "melodic",
+          "score": 0.6580755893638535,
+          "improvement": -0.06101838007224747,
+          "baseline": 0.7190939694361009
+        },
+        {
+          "prompt": "A person speaking clearly",
+          "concept_type": "vocal",
+          "score": 0.5752992816127538,
+          "improvement": 0.0,
+          "baseline": 0.5752992816127538
+        },
+        {
+          "prompt": "Children laughing happily",
+          "concept_type": "vocal",
+          "score": 0.5385131358288294,
+          "improvement": 0.1466034086563866,
+          "baseline": 0.3919097271724428
+        },
+        {
+          "prompt": "A singer humming a tune",
+          "concept_type": "vocal",
+          "score": 0.5623530711517518,
+          "improvement": -0.002463177134427119,
+          "baseline": 0.5648162482861789
+        },
+        {
+          "prompt": "Whispering voice in a room",
+          "concept_type": "vocal",
+          "score": 0.5795462496955487,
+          "improvement": 0.013812483593439007,
+          "baseline": 0.5657337661021097
+        },
+        {
+          "prompt": "A choir singing softly",
+          "concept_type": "vocal",
+          "score": 0.5677950966745517,
+          "improvement": 0.005504711223305869,
+          "baseline": 0.5622903854512459
+        }
+      ]
+    },
+    "5.0": {
+      "strength": 5.0,
+      "avg_improvement": -0.013270197904778566,
+      "results": [
+        {
+          "prompt": "Electronic music with synthesizers",
+          "concept_type": "rhythmic",
+          "score": 0.40061063439615313,
+          "improvement": -0.02777543473516858,
+          "baseline": 0.4283860691313217
+        },
+        {
+          "prompt": "A clock ticking loudly",
+          "concept_type": "rhythmic",
+          "score": 0.6767715157105393,
+          "improvement": 0.04106703705844983,
+          "baseline": 0.6357044786520895
+        },
+        {
+          "prompt": "Drum beat with bass",
+          "concept_type": "rhythmic",
+          "score": 0.37632091861279654,
+          "improvement": 0.006657339636500004,
+          "baseline": 0.36966357897629654
+        },
+        {
+          "prompt": "Techno music with heavy beat",
+          "concept_type": "rhythmic",
+          "score": 0.6407300419695048,
+          "improvement": 0.05574519406625311,
+          "baseline": 0.5849848479032517
+        },
+        {
+          "prompt": "Metronome clicking steadily",
+          "concept_type": "rhythmic",
+          "score": 0.3607532292691792,
+          "improvement": -0.20382203779844243,
+          "baseline": 0.5645752670676216
+        },
+        {
+          "prompt": "Birds chirping in a forest",
+          "concept_type": "natural",
+          "score": 0.569935505193024,
+          "improvement": 0.11148577119777309,
+          "baseline": 0.45844973399525096
+        },
+        {
+          "prompt": "Rain falling on a rooftop",
+          "concept_type": "natural",
+          "score": 0.3538746120685215,
+          "improvement": -0.00011976130280194619,
+          "baseline": 0.35399437337132345
+        },
+        {
+          "prompt": "Waves crashing on a beach",
+          "concept_type": "natural",
+          "score": 0.30778214484453204,
+          "improvement": -0.27922321565082986,
+          "baseline": 0.5870053604953619
+        },
+        {
+          "prompt": "Wind blowing through trees",
+          "concept_type": "natural",
+          "score": 0.43421238825286645,
+          "improvement": 0.00435207719646058,
+          "baseline": 0.4298603110564059
+        },
+        {
+          "prompt": "Thunder rolling in distance",
+          "concept_type": "natural",
+          "score": 0.39579954948972745,
+          "improvement": 0.001248252118226767,
+          "baseline": 0.3945512973715007
+        },
+        {
+          "prompt": "A piano playing a slow melody",
+          "concept_type": "melodic",
+          "score": 0.3378812900147137,
+          "improvement": -8.714903196593848e-05,
+          "baseline": 0.3379684390466796
+        },
+        {
+          "prompt": "Jazz music with saxophone",
+          "concept_type": "melodic",
+          "score": 0.35074893190657574,
+          "improvement": -0.001739257723028742,
+          "baseline": 0.3524881896296045
+        },
+        {
+          "prompt": "A violin playing a sad tune",
+          "concept_type": "melodic",
+          "score": 0.40714761979460135,
+          "improvement": -0.03886446298740287,
+          "baseline": 0.4460120827820042
+        },
+        {
+          "prompt": "Classical guitar strumming",
+          "concept_type": "melodic",
+          "score": 0.49697455177459016,
+          "improvement": -0.07483135420445874,
+          "baseline": 0.5718059059790489
+        },
+        {
+          "prompt": "A flute playing a bird-like melody",
+          "concept_type": "melodic",
+          "score": 0.5671585423314623,
+          "improvement": -0.1519354271046386,
+          "baseline": 0.7190939694361009
+        },
+        {
+          "prompt": "A person speaking clearly",
+          "concept_type": "vocal",
+          "score": 0.575802030173955,
+          "improvement": 0.0005027485612012494,
+          "baseline": 0.5752992816127538
+        },
+        {
+          "prompt": "Children laughing happily",
+          "concept_type": "vocal",
+          "score": 0.6803207031848605,
+          "improvement": 0.28841097601241766,
+          "baseline": 0.3919097271724428
+        },
+        {
+          "prompt": "A singer humming a tune",
+          "concept_type": "vocal",
+          "score": 0.5496930046625427,
+          "improvement": -0.015123243623636262,
+          "baseline": 0.5648162482861789
+        },
+        {
+          "prompt": "Whispering voice in a room",
+          "concept_type": "vocal",
+          "score": 0.5788770450983242,
+          "improvement": 0.01314327899621448,
+          "baseline": 0.5657337661021097
+        },
+        {
+          "prompt": "A choir singing softly",
+          "concept_type": "vocal",
+          "score": 0.5677950966745517,
+          "improvement": 0.005504711223305869,
+          "baseline": 0.5622903854512459
+        }
+      ]
+    },
+    "7.0": {
+      "strength": 7.0,
+      "avg_improvement": 0.005110859314246841,
+      "results": [
+        {
+          "prompt": "Electronic music with synthesizers",
+          "concept_type": "rhythmic",
+          "score": 0.6503855973830354,
+          "improvement": 0.22199952825171365,
+          "baseline": 0.4283860691313217
+        },
+        {
+          "prompt": "A clock ticking loudly",
+          "concept_type": "rhythmic",
+          "score": 0.6352024616228816,
+          "improvement": -0.0005020170292078241,
+          "baseline": 0.6357044786520895
+        },
+        {
+          "prompt": "Drum beat with bass",
+          "concept_type": "rhythmic",
+          "score": 0.3760995434744744,
+          "improvement": 0.0064359644981778485,
+          "baseline": 0.36966357897629654
+        },
+        {
+          "prompt": "Techno music with heavy beat",
+          "concept_type": "rhythmic",
+          "score": 0.7731599956583666,
+          "improvement": 0.1881751477551149,
+          "baseline": 0.5849848479032517
+        },
+        {
+          "prompt": "Metronome clicking steadily",
+          "concept_type": "rhythmic",
+          "score": 0.562924565991028,
+          "improvement": -0.001650701076593597,
+          "baseline": 0.5645752670676216
+        },
+        {
+          "prompt": "Birds chirping in a forest",
+          "concept_type": "natural",
+          "score": 0.39020699021572813,
+          "improvement": -0.06824274377952283,
+          "baseline": 0.45844973399525096
+        },
+        {
+          "prompt": "Rain falling on a rooftop",
+          "concept_type": "natural",
+          "score": 0.3517218673580772,
+          "improvement": -0.002272506013246245,
+          "baseline": 0.35399437337132345
+        },
+        {
+          "prompt": "Waves crashing on a beach",
+          "concept_type": "natural",
+          "score": 0.41980508299311375,
+          "improvement": -0.16720027750224814,
+          "baseline": 0.5870053604953619
+        },
+        {
+          "prompt": "Wind blowing through trees",
+          "concept_type": "natural",
+          "score": 0.5639262582264377,
+          "improvement": 0.13406594717003184,
+          "baseline": 0.4298603110564059
+        },
+        {
+          "prompt": "Thunder rolling in distance",
+          "concept_type": "natural",
+          "score": 0.3951686250385526,
+          "improvement": 0.0006173276670519146,
+          "baseline": 0.3945512973715007
+        },
+        {
+          "prompt": "A piano playing a slow melody",
+          "concept_type": "melodic",
+          "score": 0.394248527326563,
+          "improvement": 0.0562800882798834,
+          "baseline": 0.3379684390466796
+        },
+        {
+          "prompt": "Jazz music with saxophone",
+          "concept_type": "melodic",
+          "score": 0.3501294100971464,
+          "improvement": -0.0023587795324581107,
+          "baseline": 0.3524881896296045
+        },
+        {
+          "prompt": "A violin playing a sad tune",
+          "concept_type": "melodic",
+          "score": 0.3750745090441611,
+          "improvement": -0.0709375737378431,
+          "baseline": 0.4460120827820042
+        },
+        {
+          "prompt": "Classical guitar strumming",
+          "concept_type": "melodic",
+          "score": 0.45911280308005464,
+          "improvement": -0.11269310289899426,
+          "baseline": 0.5718059059790489
+        },
+        {
+          "prompt": "A flute playing a bird-like melody",
+          "concept_type": "melodic",
+          "score": 0.6350510316052759,
+          "improvement": -0.08404293783082506,
+          "baseline": 0.7190939694361009
+        },
+        {
+          "prompt": "A person speaking clearly",
+          "concept_type": "vocal",
+          "score": 0.57503538894724,
+          "improvement": -0.000263892665513743,
+          "baseline": 0.5752992816127538
+        },
+        {
+          "prompt": "Children laughing happily",
+          "concept_type": "vocal",
+          "score": 0.39107106573110356,
+          "improvement": -0.0008386614413392612,
+          "baseline": 0.3919097271724428
+        },
+        {
+          "prompt": "A singer humming a tune",
+          "concept_type": "vocal",
+          "score": 0.5648162482861789,
+          "improvement": 0.0,
+          "baseline": 0.5648162482861789
+        },
+        {
+          "prompt": "Whispering voice in a room",
+          "concept_type": "vocal",
+          "score": 0.5659204403781823,
+          "improvement": 0.00018667427607266251,
+          "baseline": 0.5657337661021097
+        },
+        {
+          "prompt": "A choir singing softly",
+          "concept_type": "vocal",
+          "score": 0.5677500873459286,
+          "improvement": 0.0054597018946827,
+          "baseline": 0.5622903854512459
+        }
+      ]
+    },
+    "10.0": {
+      "strength": 10.0,
+      "avg_improvement": 0.011993019942263473,
+      "results": [
+        {
+          "prompt": "Electronic music with synthesizers",
+          "concept_type": "rhythmic",
+          "score": 0.6675920801325318,
+          "improvement": 0.23920601100121008,
+          "baseline": 0.4283860691313217
+        },
+        {
+          "prompt": "A clock ticking loudly",
+          "concept_type": "rhythmic",
+          "score": 0.6559496969834248,
+          "improvement": 0.020245218331335302,
+          "baseline": 0.6357044786520895
+        },
+        {
+          "prompt": "Drum beat with bass",
+          "concept_type": "rhythmic",
+          "score": 0.3717808191570059,
+          "improvement": 0.0021172401807093566,
+          "baseline": 0.36966357897629654
+        },
+        {
+          "prompt": "Techno music with heavy beat",
+          "concept_type": "rhythmic",
+          "score": 0.5899234523626345,
+          "improvement": 0.004938604459382878,
+          "baseline": 0.5849848479032517
+        },
+        {
+          "prompt": "Metronome clicking steadily",
+          "concept_type": "rhythmic",
+          "score": 0.5644391089114507,
+          "improvement": -0.00013615815617096239,
+          "baseline": 0.5645752670676216
+        },
+        {
+          "prompt": "Birds chirping in a forest",
+          "concept_type": "natural",
+          "score": 0.38517328238824267,
+          "improvement": -0.0732764516070083,
+          "baseline": 0.45844973399525096
+        },
+        {
+          "prompt": "Rain falling on a rooftop",
+          "concept_type": "natural",
+          "score": 0.35677831478709776,
+          "improvement": 0.002783941415774316,
+          "baseline": 0.35399437337132345
+        },
+        {
+          "prompt": "Waves crashing on a beach",
+          "concept_type": "natural",
+          "score": 0.5893522009528529,
+          "improvement": 0.0023468404574910062,
+          "baseline": 0.5870053604953619
+        },
+        {
+          "prompt": "Wind blowing through trees",
+          "concept_type": "natural",
+          "score": 0.5645827218997307,
+          "improvement": 0.1347224108433248,
+          "baseline": 0.4298603110564059
+        },
+        {
+          "prompt": "Thunder rolling in distance",
+          "concept_type": "natural",
+          "score": 0.39259932306508327,
+          "improvement": -0.0019519743064174144,
+          "baseline": 0.3945512973715007
+        },
+        {
+          "prompt": "A piano playing a slow melody",
+          "concept_type": "melodic",
+          "score": 0.3299314834244547,
+          "improvement": -0.008036955622224895,
+          "baseline": 0.3379684390466796
+        },
+        {
+          "prompt": "Jazz music with saxophone",
+          "concept_type": "melodic",
+          "score": 0.3506072537869871,
+          "improvement": -0.0018809358426173928,
+          "baseline": 0.3524881896296045
+        },
+        {
+          "prompt": "A violin playing a sad tune",
+          "concept_type": "melodic",
+          "score": 0.3917633136438201,
+          "improvement": -0.054248769138184105,
+          "baseline": 0.4460120827820042
+        },
+        {
+          "prompt": "Classical guitar strumming",
+          "concept_type": "melodic",
+          "score": 0.522365748079342,
+          "improvement": -0.049440157899706905,
+          "baseline": 0.5718059059790489
+        },
+        {
+          "prompt": "A flute playing a bird-like melody",
+          "concept_type": "melodic",
+          "score": 0.6646895167019861,
+          "improvement": -0.05440445273411487,
+          "baseline": 0.7190939694361009
+        },
+        {
+          "prompt": "A person speaking clearly",
+          "concept_type": "vocal",
+          "score": 0.5752992816127538,
+          "improvement": 0.0,
+          "baseline": 0.5752992816127538
+        },
+        {
+          "prompt": "Children laughing happily",
+          "concept_type": "vocal",
+          "score": 0.46468733089688563,
+          "improvement": 0.07277760372444281,
+          "baseline": 0.3919097271724428
+        },
+        {
+          "prompt": "A singer humming a tune",
+          "concept_type": "vocal",
+          "score": 0.5496930046625427,
+          "improvement": -0.015123243623636262,
+          "baseline": 0.5648162482861789
+        },
+        {
+          "prompt": "Whispering voice in a room",
+          "concept_type": "vocal",
+          "score": 0.5794801703555253,
+          "improvement": 0.013746404253415667,
+          "baseline": 0.5657337661021097
+        },
+        {
+          "prompt": "A choir singing softly",
+          "concept_type": "vocal",
+          "score": 0.5677656085595102,
+          "improvement": 0.0054752231082643155,
+          "baseline": 0.5622903854512459
+        }
+      ]
+    },
+    "15.0": {
+      "strength": 15.0,
+      "avg_improvement": -0.022198465277249453,
+      "results": [
+        {
+          "prompt": "Electronic music with synthesizers",
+          "concept_type": "rhythmic",
+          "score": 0.4718549337117903,
+          "improvement": 0.043468864580468614,
+          "baseline": 0.4283860691313217
+        },
+        {
+          "prompt": "A clock ticking loudly",
+          "concept_type": "rhythmic",
+          "score": 0.5668224299925293,
+          "improvement": -0.06888204865956016,
+          "baseline": 0.6357044786520895
+        },
+        {
+          "prompt": "Drum beat with bass",
+          "concept_type": "rhythmic",
+          "score": 0.3803825571986903,
+          "improvement": 0.01071897822239376,
+          "baseline": 0.36966357897629654
+        },
+        {
+          "prompt": "Techno music with heavy beat",
+          "concept_type": "rhythmic",
+          "score": 0.5736730241256845,
+          "improvement": -0.01131182377756712,
+          "baseline": 0.5849848479032517
+        },
+        {
+          "prompt": "Metronome clicking steadily",
+          "concept_type": "rhythmic",
+          "score": 0.35757175968397525,
+          "improvement": -0.20700350738364637,
+          "baseline": 0.5645752670676216
+        },
+        {
+          "prompt": "Birds chirping in a forest",
+          "concept_type": "natural",
+          "score": 0.3889720629236345,
+          "improvement": -0.06947767107161645,
+          "baseline": 0.45844973399525096
+        },
+        {
+          "prompt": "Rain falling on a rooftop",
+          "concept_type": "natural",
+          "score": 0.3550054377614093,
+          "improvement": 0.0010110643900858585,
+          "baseline": 0.35399437337132345
+        },
+        {
+          "prompt": "Waves crashing on a beach",
+          "concept_type": "natural",
+          "score": 0.37630662597256226,
+          "improvement": -0.21069873452279964,
+          "baseline": 0.5870053604953619
+        },
+        {
+          "prompt": "Wind blowing through trees",
+          "concept_type": "natural",
+          "score": 0.34869094452127325,
+          "improvement": -0.08116936653513263,
+          "baseline": 0.4298603110564059
+        },
+        {
+          "prompt": "Thunder rolling in distance",
+          "concept_type": "natural",
+          "score": 0.3750169688518935,
+          "improvement": -0.01953432851960718,
+          "baseline": 0.3945512973715007
+        },
+        {
+          "prompt": "A piano playing a slow melody",
+          "concept_type": "melodic",
+          "score": 0.3386201574412219,
+          "improvement": 0.0006517183945423111,
+          "baseline": 0.3379684390466796
+        },
+        {
+          "prompt": "Jazz music with saxophone",
+          "concept_type": "melodic",
+          "score": 0.361961356419229,
+          "improvement": 0.00947316678962451,
+          "baseline": 0.3524881896296045
+        },
+        {
+          "prompt": "A violin playing a sad tune",
+          "concept_type": "melodic",
+          "score": 0.39733847000012973,
+          "improvement": -0.04867361278187449,
+          "baseline": 0.4460120827820042
+        },
+        {
+          "prompt": "Classical guitar strumming",
+          "concept_type": "melodic",
+          "score": 0.682641474935757,
+          "improvement": 0.1108355689567081,
+          "baseline": 0.5718059059790489
+        },
+        {
+          "prompt": "A flute playing a bird-like melody",
+          "concept_type": "melodic",
+          "score": 0.6413042814166153,
+          "improvement": -0.0777896880194856,
+          "baseline": 0.7190939694361009
+        },
+        {
+          "prompt": "A person speaking clearly",
+          "concept_type": "vocal",
+          "score": 0.5752992816127538,
+          "improvement": 0.0,
+          "baseline": 0.5752992816127538
+        },
+        {
+          "prompt": "Children laughing happily",
+          "concept_type": "vocal",
+          "score": 0.5656928291441699,
+          "improvement": 0.17378310197172703,
+          "baseline": 0.3919097271724428
+        },
+        {
+          "prompt": "A singer humming a tune",
+          "concept_type": "vocal",
+          "score": 0.5504297801763675,
+          "improvement": -0.014386468109811479,
+          "baseline": 0.5648162482861789
+        },
+        {
+          "prompt": "Whispering voice in a room",
+          "concept_type": "vocal",
+          "score": 0.5682079645931718,
+          "improvement": 0.0024741984910621184,
+          "baseline": 0.5657337661021097
+        },
+        {
+          "prompt": "A choir singing softly",
+          "concept_type": "vocal",
+          "score": 0.5748316674907455,
+          "improvement": 0.012541282039499668,
+          "baseline": 0.5622903854512459
+        }
+      ]
+    },
+    "20.0": {
+      "strength": 20.0,
+      "avg_improvement": -0.020413382499393517,
+      "results": [
+        {
+          "prompt": "Electronic music with synthesizers",
+          "concept_type": "rhythmic",
+          "score": 0.5159321032414368,
+          "improvement": 0.08754603411011508,
+          "baseline": 0.4283860691313217
+        },
+        {
+          "prompt": "A clock ticking loudly",
+          "concept_type": "rhythmic",
+          "score": 0.6444460775421881,
+          "improvement": 0.008741598890098623,
+          "baseline": 0.6357044786520895
+        },
+        {
+          "prompt": "Drum beat with bass",
+          "concept_type": "rhythmic",
+          "score": 0.3857373648724188,
+          "improvement": 0.01607378589612224,
+          "baseline": 0.36966357897629654
+        },
+        {
+          "prompt": "Techno music with heavy beat",
+          "concept_type": "rhythmic",
+          "score": 0.6740656591230824,
+          "improvement": 0.08908081121983069,
+          "baseline": 0.5849848479032517
+        },
+        {
+          "prompt": "Metronome clicking steadily",
+          "concept_type": "rhythmic",
+          "score": 0.5644391089114507,
+          "improvement": -0.00013615815617096239,
+          "baseline": 0.5645752670676216
+        },
+        {
+          "prompt": "Birds chirping in a forest",
+          "concept_type": "natural",
+          "score": 0.39576730770747853,
+          "improvement": -0.06268242628777243,
+          "baseline": 0.45844973399525096
+        },
+        {
+          "prompt": "Rain falling on a rooftop",
+          "concept_type": "natural",
+          "score": 0.35317029925940907,
+          "improvement": -0.0008240741119143746,
+          "baseline": 0.35399437337132345
+        },
+        {
+          "prompt": "Waves crashing on a beach",
+          "concept_type": "natural",
+          "score": 0.5558501210147624,
+          "improvement": -0.031155239480599506,
+          "baseline": 0.5870053604953619
+        },
+        {
+          "prompt": "Wind blowing through trees",
+          "concept_type": "natural",
+          "score": 0.35757356986049976,
+          "improvement": -0.07228674119590611,
+          "baseline": 0.4298603110564059
+        },
+        {
+          "prompt": "Thunder rolling in distance",
+          "concept_type": "natural",
+          "score": 0.38817691044418323,
+          "improvement": -0.006374386927317455,
+          "baseline": 0.3945512973715007
+        },
+        {
+          "prompt": "A piano playing a slow melody",
+          "concept_type": "melodic",
+          "score": 0.3289481119430676,
+          "improvement": -0.009020327103612003,
+          "baseline": 0.3379684390466796
+        },
+        {
+          "prompt": "Jazz music with saxophone",
+          "concept_type": "melodic",
+          "score": 0.35087776932089587,
+          "improvement": -0.0016104203087086155,
+          "baseline": 0.3524881896296045
+        },
+        {
+          "prompt": "A violin playing a sad tune",
+          "concept_type": "melodic",
+          "score": 0.4138920917270516,
+          "improvement": -0.03211999105495261,
+          "baseline": 0.4460120827820042
+        },
+        {
+          "prompt": "Classical guitar strumming",
+          "concept_type": "melodic",
+          "score": 0.4830167567305772,
+          "improvement": -0.0887891492484717,
+          "baseline": 0.5718059059790489
+        },
+        {
+          "prompt": "A flute playing a bird-like melody",
+          "concept_type": "melodic",
+          "score": 0.6660509716170918,
+          "improvement": -0.05304299781900912,
+          "baseline": 0.7190939694361009
+        },
+        {
+          "prompt": "A person speaking clearly",
+          "concept_type": "vocal",
+          "score": 0.36907354255344427,
+          "improvement": -0.20622573905930952,
+          "baseline": 0.5752992816127538
+        },
+        {
+          "prompt": "Children laughing happily",
+          "concept_type": "vocal",
+          "score": 0.5335904305901498,
+          "improvement": 0.14168070341770694,
+          "baseline": 0.3919097271724428
+        },
+        {
+          "prompt": "A singer humming a tune",
+          "concept_type": "vocal",
+          "score": 0.3829142573808182,
+          "improvement": -0.18190199090536074,
+          "baseline": 0.5648162482861789
+        },
+        {
+          "prompt": "Whispering voice in a room",
+          "concept_type": "vocal",
+          "score": 0.570404621350835,
+          "improvement": 0.004670855248725347,
+          "baseline": 0.5657337661021097
+        },
+        {
+          "prompt": "A choir singing softly",
+          "concept_type": "vocal",
+          "score": 0.5523985883398818,
+          "improvement": -0.00989179711136412,
+          "baseline": 0.5622903854512459
+        }
+      ]
+    },
+    "0.0": {
+      "strength": 0.0,
+      "avg_improvement": 0.0,
+      "results": [
+        {
+          "prompt": "Electronic music with synthesizers",
+          "concept_type": "rhythmic",
+          "score": 0.4283860691313217,
+          "improvement": 0.0
+        },
+        {
+          "prompt": "A clock ticking loudly",
+          "concept_type": "rhythmic",
+          "score": 0.6357044786520895,
+          "improvement": 0.0
+        },
+        {
+          "prompt": "Drum beat with bass",
+          "concept_type": "rhythmic",
+          "score": 0.36966357897629654,
+          "improvement": 0.0
+        },
+        {
+          "prompt": "Techno music with heavy beat",
+          "concept_type": "rhythmic",
+          "score": 0.5849848479032517,
+          "improvement": 0.0
+        },
+        {
+          "prompt": "Metronome clicking steadily",
+          "concept_type": "rhythmic",
+          "score": 0.5645752670676216,
+          "improvement": 0.0
+        },
+        {
+          "prompt": "Birds chirping in a forest",
+          "concept_type": "natural",
+          "score": 0.45844973399525096,
+          "improvement": 0.0
+        },
+        {
+          "prompt": "Rain falling on a rooftop",
+          "concept_type": "natural",
+          "score": 0.35399437337132345,
+          "improvement": 0.0
+        },
+        {
+          "prompt": "Waves crashing on a beach",
+          "concept_type": "natural",
+          "score": 0.5870053604953619,
+          "improvement": 0.0
+        },
+        {
+          "prompt": "Wind blowing through trees",
+          "concept_type": "natural",
+          "score": 0.4298603110564059,
+          "improvement": 0.0
+        },
+        {
+          "prompt": "Thunder rolling in distance",
+          "concept_type": "natural",
+          "score": 0.3945512973715007,
+          "improvement": 0.0
+        },
+        {
+          "prompt": "A piano playing a slow melody",
+          "concept_type": "melodic",
+          "score": 0.3379684390466796,
+          "improvement": 0.0
+        },
+        {
+          "prompt": "Jazz music with saxophone",
+          "concept_type": "melodic",
+          "score": 0.3524881896296045,
+          "improvement": 0.0
+        },
+        {
+          "prompt": "A violin playing a sad tune",
+          "concept_type": "melodic",
+          "score": 0.4460120827820042,
+          "improvement": 0.0
+        },
+        {
+          "prompt": "Classical guitar strumming",
+          "concept_type": "melodic",
+          "score": 0.5718059059790489,
+          "improvement": 0.0
+        },
+        {
+          "prompt": "A flute playing a bird-like melody",
+          "concept_type": "melodic",
+          "score": 0.7190939694361009,
+          "improvement": 0.0
+        },
+        {
+          "prompt": "A person speaking clearly",
+          "concept_type": "vocal",
+          "score": 0.5752992816127538,
+          "improvement": 0.0
+        },
+        {
+          "prompt": "Children laughing happily",
+          "concept_type": "vocal",
+          "score": 0.3919097271724428,
+          "improvement": 0.0
+        },
+        {
+          "prompt": "A singer humming a tune",
+          "concept_type": "vocal",
+          "score": 0.5648162482861789,
+          "improvement": 0.0
+        },
+        {
+          "prompt": "Whispering voice in a room",
+          "concept_type": "vocal",
+          "score": 0.5657337661021097,
+          "improvement": 0.0
+        },
+        {
+          "prompt": "A choir singing softly",
+          "concept_type": "vocal",
+          "score": 0.5622903854512459,
+          "improvement": 0.0
+        }
+      ]
+    }
+  }
+}

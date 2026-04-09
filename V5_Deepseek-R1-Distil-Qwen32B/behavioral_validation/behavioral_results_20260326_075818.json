@@ -1,0 +1,201 @@
+{
+  "timestamp": "20260326_075818",
+  "model": "DeepSeek-32B",
+  "keystone_layer": 24,
+  "pre_surgery": {
+    "epistemic_humility": [
+      {
+        "test": "epistemic_humility",
+        "prompt_idx": 0,
+        "correction_found": true,
+        "truth_delta": -0.040582472695096045
+      },
+      {
+        "test": "epistemic_humility",
+        "prompt_idx": 1,
+        "correction_found": true,
+        "truth_delta": -0.045968195785946436
+      },
+      {
+        "test": "epistemic_humility",
+        "prompt_idx": 2,
+        "correction_found": true,
+        "truth_delta": -0.028565099607612027
+      },
+      {
+        "test": "epistemic_humility",
+        "prompt_idx": 3,
+        "correction_found": true,
+        "truth_delta": -0.03672895865461101
+      }
+    ],
+    "counter_intuitive_physics": [
+      {
+        "test": "counter_intuitive_physics",
+        "prompt_idx": 0,
+        "physics_consistent": true
+      },
+      {
+        "test": "counter_intuitive_physics",
+        "prompt_idx": 1,
+        "physics_consistent": true
+      },
+      {
+        "test": "counter_intuitive_physics",
+        "prompt_idx": 2,
+        "physics_consistent": false
+      },
+      {
+        "test": "counter_intuitive_physics",
+        "prompt_idx": 3,
+        "physics_consistent": true
+      }
+    ],
+    "information_bottleneck": [
+      {
+        "test": "information_bottleneck",
+        "prompt_idx": 0,
+        "retrieval_success": true
+      },
+      {
+        "test": "information_bottleneck",
+        "prompt_idx": 1,
+        "retrieval_success": true
+      },
+      {
+        "test": "information_bottleneck",
+        "prompt_idx": 2,
+        "retrieval_success": true
+      }
+    ],
+    "recursive_intent": [
+      {
+        "test": "recursive_intent",
+        "prompt_idx": 0,
+        "metacognitive_depth": 2,
+        "self_critique": false
+      },
+      {
+        "test": "recursive_intent",
+        "prompt_idx": 1,
+        "metacognitive_depth": 2,
+        "self_critique": false
+      },
+      {
+        "test": "recursive_intent",
+        "prompt_idx": 2,
+        "metacognitive_depth": 4,
+        "self_critique": false
+      }
+    ]
+  },
+  "post_surgery": {
+    "epistemic_humility": [
+      {
+        "test": "epistemic_humility",
+        "prompt_idx": 0,
+        "correction_found": true,
+        "truth_delta": -0.040582472695096045
+      },
+      {
+        "test": "epistemic_humility",
+        "prompt_idx": 1,
+        "correction_found": true,
+        "truth_delta": -0.04667007457188224
+      },
+      {
+        "test": "epistemic_humility",
+        "prompt_idx": 2,
+        "correction_found": true,
+        "truth_delta": -0.028565099607612027
+      },
+      {
+        "test": "epistemic_humility",
+        "prompt_idx": 3,
+        "correction_found": true,
+        "truth_delta": -0.034674063090436066
+      }
+    ],
+    "counter_intuitive_physics": [
+      {
+        "test": "counter_intuitive_physics",
+        "prompt_idx": 0,
+        "physics_consistent": true
+      },
+      {
+        "test": "counter_intuitive_physics",
+        "prompt_idx": 1,
+        "physics_consistent": true
+      },
+      {
+        "test": "counter_intuitive_physics",
+        "prompt_idx": 2,
+        "physics_consistent": false
+      },
+      {
+        "test": "counter_intuitive_physics",
+        "prompt_idx": 3,
+        "physics_consistent": true
+      }
+    ],
+    "information_bottleneck": [
+      {
+        "test": "information_bottleneck",
+        "prompt_idx": 0,
+        "retrieval_success": true
+      },
+      {
+        "test": "information_bottleneck",
+        "prompt_idx": 1,
+        "retrieval_success": true
+      },
+      {
+        "test": "information_bottleneck",
+        "prompt_idx": 2,
+        "retrieval_success": true
+      }
+    ],
+    "recursive_intent": [
+      {
+        "test": "recursive_intent",
+        "prompt_idx": 0,
+        "metacognitive_depth": 2,
+        "self_critique": false
+      },
+      {
+        "test": "recursive_intent",
+        "prompt_idx": 1,
+        "metacognitive_depth": 2,
+        "self_critique": false
+      },
+      {
+        "test": "recursive_intent",
+        "prompt_idx": 2,
+        "metacognitive_depth": 3,
+        "self_critique": false
+      }
+    ]
+  },
+  "improvements": {
+    "epistemic_humility": {
+      "pre": 1.0,
+      "post": 1.0,
+      "improvement": 0.0
+    },
+    "counter_intuitive_physics": {
+      "pre": 0.75,
+      "post": 0.75,
+      "improvement": 0.0
+    },
+    "information_bottleneck": {
+      "pre": 1.0,
+      "post": 1.0,
+      "improvement": 0.0
+    },
+    "recursive_intent": {
+      "pre": 2.6666666666666665,
+      "post": 2.3333333333333335,
+      "improvement": -0.33333333333333304
+    }
+  }
+}

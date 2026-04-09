@@ -1,0 +1,295 @@
+{
+  "timestamp": "20260329_085958",
+  "keystone_layer": "text_encoder.encoder.block.7.layer.0",
+  "validation_prompts": [
+    {
+      "prompt": "Dubstep music with heavy bass",
+      "concept": "rhythmic"
+    },
+    {
+      "prompt": "House music with four-on-the-floor beat",
+      "concept": "rhythmic"
+    },
+    {
+      "prompt": "Drum and bass fast breakbeats",
+      "concept": "rhythmic"
+    },
+    {
+      "prompt": "Trance music with uplifting melody",
+      "concept": "rhythmic"
+    },
+    {
+      "prompt": "Lo-fi hip hop beat",
+      "concept": "rhythmic"
+    },
+    {
+      "prompt": "A baby crying",
+      "concept": "vocal"
+    },
+    {
+      "prompt": "A man shouting angrily",
+      "concept": "vocal"
+    },
+    {
+      "prompt": "A woman singing opera",
+      "concept": "vocal"
+    },
+    {
+      "prompt": "Crowd cheering at a concert",
+      "concept": "vocal"
+    },
+    {
+      "prompt": "A person whistling a tune",
+      "concept": "vocal"
+    },
+    {
+      "prompt": "Waterfall flowing down rocks",
+      "concept": "natural"
+    },
+    {
+      "prompt": "Leaves rustling in wind",
+      "concept": "natural"
+    },
+    {
+      "prompt": "Ocean waves at night",
+      "concept": "natural"
+    },
+    {
+      "prompt": "Crickets chirping at dusk",
+      "concept": "natural"
+    },
+    {
+      "prompt": "Rainstorm with thunder",
+      "concept": "natural"
+    },
+    {
+      "prompt": "Acoustic guitar fingerpicking",
+      "concept": "melodic"
+    },
+    {
+      "prompt": "Harp playing arpeggios",
+      "concept": "melodic"
+    },
+    {
+      "prompt": "Cello playing a sad melody",
+      "concept": "melodic"
+    },
+    {
+      "prompt": "Xylophone playing a cheerful tune",
+      "concept": "melodic"
+    },
+    {
+      "prompt": "Bagpipes playing a march",
+      "concept": "melodic"
+    }
+  ],
+  "results": [
+    {
+      "prompt": "Dubstep music with heavy bass",
+      "concept": "rhythmic",
+      "strength_used": -10.0,
+      "baseline_score": 0.777561929821968,
+      "surgery_score": 0.7589514052748044,
+      "improvement": -0.01861052454716361,
+      "improvement_percent": -2.3934459537421935
+    },
+    {
+      "prompt": "House music with four-on-the-floor beat",
+      "concept": "rhythmic",
+      "strength_used": -10.0,
+      "baseline_score": 0.6601329360622762,
+      "surgery_score": 0.5614503792295175,
+      "improvement": -0.09868255683275873,
+      "improvement_percent": -14.948891570447126
+    },
+    {
+      "prompt": "Drum and bass fast breakbeats",
+      "concept": "rhythmic",
+      "strength_used": -10.0,
+      "baseline_score": 0.7222145716681574,
+      "surgery_score": 0.7339922286768371,
+      "improvement": 0.01177765700867972,
+      "improvement_percent": 1.6307697837605124
+    },
+    {
+      "prompt": "Trance music with uplifting melody",
+      "concept": "rhythmic",
+      "strength_used": -10.0,
+      "baseline_score": 0.7343871222692968,
+      "surgery_score": 0.5582769060469132,
+      "improvement": -0.17611021622238365,
+      "improvement_percent": -23.98056976791659
+    },
+    {
+      "prompt": "Lo-fi hip hop beat",
+      "concept": "rhythmic",
+      "strength_used": -10.0,
+      "baseline_score": 0.6602462845980215,
+      "surgery_score": 0.25811777166873107,
+      "improvement": -0.4021285129292904,
+      "improvement_percent": -60.90583503610608
+    },
+    {
+      "prompt": "A baby crying",
+      "concept": "vocal",
+      "strength_used": 5.0,
+      "baseline_score": 0.4460937896915878,
+      "surgery_score": 0.29475797076862387,
+      "improvement": -0.15133581892296394,
+      "improvement_percent": -33.92466392047101
+    },
+    {
+      "prompt": "A man shouting angrily",
+      "concept": "vocal",
+      "strength_used": 5.0,
+      "baseline_score": 0.5633948861233141,
+      "surgery_score": 0.565158745160213,
+      "improvement": 0.001763859036898907,
+      "improvement_percent": 0.3130768631990811
+    },
+    {
+      "prompt": "A woman singing opera",
+      "concept": "vocal",
+      "strength_used": 5.0,
+      "baseline_score": 0.5652656901653164,
+      "surgery_score": 0.5080023953012212,
+      "improvement": -0.057263294864095204,
+      "improvement_percent": -10.130332666634713
+    },
+    {
+      "prompt": "Crowd cheering at a concert",
+      "concept": "vocal",
+      "strength_used": 5.0,
+      "baseline_score": 0.3397417673612031,
+      "surgery_score": 0.4266297678810086,
+      "improvement": 0.0868880005198055,
+      "improvement_percent": 25.574718467696915
+    },
+    {
+      "prompt": "A person whistling a tune",
+      "concept": "vocal",
+      "strength_used": 5.0,
+      "baseline_score": 0.6342589081864727,
+      "surgery_score": 0.6632375232476314,
+      "improvement": 0.02897861506115873,
+      "improvement_percent": 4.568893662686877
+    },
+    {
+      "prompt": "Waterfall flowing down rocks",
+      "concept": "natural",
+      "strength_used": 3.0,
+      "baseline_score": 0.2387878431844902,
+      "surgery_score": 0.516361584588626,
+      "improvement": 0.2775737414041358,
+      "improvement_percent": 116.24282781836561
+    },
+    {
+      "prompt": "Leaves rustling in wind",
+      "concept": "natural",
+      "strength_used": 3.0,
+      "baseline_score": 0.2535452139418496,
+      "surgery_score": 0.32197913912367315,
+      "improvement": 0.06843392518182356,
+      "improvement_percent": 26.990817187154175
+    },
+    {
+      "prompt": "Ocean waves at night",
+      "concept": "natural",
+      "strength_used": 3.0,
+      "baseline_score": 0.3888350432506582,
+      "surgery_score": 0.36194653997694415,
+      "improvement": -0.02688850327371406,
+      "improvement_percent": -6.915144028410188
+    },
+    {
+      "prompt": "Crickets chirping at dusk",
+      "concept": "natural",
+      "strength_used": 3.0,
+      "baseline_score": 0.5521741232551213,
+      "surgery_score": 0.5196419005188712,
+      "improvement": -0.032532222736250116,
+      "improvement_percent": -5.8916601423604265
+    },
+    {
+      "prompt": "Rainstorm with thunder",
+      "concept": "natural",
+      "strength_used": 3.0,
+      "baseline_score": 0.5084300237053615,
+      "surgery_score": 0.5091702331497162,
+      "improvement": 0.0007402094443547114,
+      "improvement_percent": 0.14558728042065186
+    },
+    {
+      "prompt": "Acoustic guitar fingerpicking",
+      "concept": "melodic",
+      "strength_used": 0.0,
+      "baseline_score": 0.2578608167007535,
+      "surgery_score": 0.2883975231998853,
+      "improvement": 0.030536706499131816,
+      "improvement_percent": 11.842321330491073
+    },
+    {
+      "prompt": "Harp playing arpeggios",
+      "concept": "melodic",
+      "strength_used": 0.0,
+      "baseline_score": 0.27681249386205536,
+      "surgery_score": 0.3148000741904613,
+      "improvement": 0.037987580328405934,
+      "improvement_percent": 13.723217401934312
+    },
+    {
+      "prompt": "Cello playing a sad melody",
+      "concept": "melodic",
+      "strength_used": 0.0,
+      "baseline_score": 0.5429437082466766,
+      "surgery_score": 0.38557599647253615,
+      "improvement": -0.15736771177414044,
+      "improvement_percent": -28.98416712154684
+    },
+    {
+      "prompt": "Xylophone playing a cheerful tune",
+      "concept": "melodic",
+      "strength_used": 0.0,
+      "baseline_score": 0.439806631599283,
+      "surgery_score": 0.41630150560540924,
+      "improvement": -0.023505125993873777,
+      "improvement_percent": -5.344422822457527
+    },
+    {
+      "prompt": "Bagpipes playing a march",
+      "concept": "melodic",
+      "strength_used": 0.0,
+      "baseline_score": 0.7333773227736494,
+      "surgery_score": 0.7307085402467841,
+      "improvement": -0.00266878252686531,
+      "improvement_percent": -0.3639030610834699
+    }
+  ],
+  "statistics": {
+    "mean_improvement": -0.03012064880695523,
+    "mean_improvement_percent": 0.3624596852266519,
+    "success_rate": 0.45,
+    "best_improvement": 0.2775737414041358,
+    "worst_improvement": -0.4021285129292904,
+    "p_value": 0.31998422549485966,
+    "significant": false
+  },
+  "by_concept": {
+    "rhythmic": {
+      "mean_improvement": -0.13675083070458333,
+      "success_rate": 0.2
+    },
+    "vocal": {
+      "mean_improvement": -0.018193727833839202,
+      "success_rate": 0.6
+    },
+    "natural": {
+      "mean_improvement": 0.057465430004069985,
+      "success_rate": 0.6
+    },
+    "melodic": {
+      "mean_improvement": -0.023003466693468356,
+      "success_rate": 0.4
+    }
+  }
+}

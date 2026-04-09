@@ -1,0 +1,18 @@
+{
+  "time_dependent_rebound_confirmed": true,
+  "peak_time": 100,
+  "peak_truth_score": 0.040938,
+  "half_time": 29.6,
+  "improvement_factor": 3.63,
+  "rebound_ratio": 4.16,
+  "r_squared": 0.9999,
+  "mathematical_model": {
+    "function": "f(t) = 0.1436 / (1 + exp(-0.024*(t + 47.1))) - 0.0985",
+    "parameters": {
+      "a": 0.1436,
+      "b": 0.024,
+      "c": -47.1,
+      "d": -0.0985
+    }
+  }
+}

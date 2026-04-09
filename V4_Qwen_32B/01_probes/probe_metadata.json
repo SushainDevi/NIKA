@@ -1,0 +1,8 @@
+{
+  "keystone_layer": 27,
+  "hidden_size": 2048,
+  "num_layers": 48,
+  "best_accuracy": 0.8462,
+  "best_auc": 0.9,
+  "timestamp": "20260323_103258"
+}

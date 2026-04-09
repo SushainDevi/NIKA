@@ -1,0 +1,58 @@
+{
+  "experiment": "NIKA V5.5 - Controlled SDXL Experiments",
+  "timestamp": "20260328_110709",
+  "model": "Stable Diffusion XL",
+  "status": "COMPLETE",
+  "block2_truth_geometry": {
+    "real_model_best_accuracy": 0.69,
+    "real_model_best_layer": "down_blocks.1.attentions.0.transformer_blocks.0.attn2",
+    "random_model_best_accuracy": 0.5,
+    "truth_geometry_real": true
+  },
+  "block3_surgery": {
+    "optimal_strength": 3.0,
+    "optimal_improvement": 0.0061154038994511,
+    "p_value": 0.4403749858153261,
+    "significant": "False"
+  },
+  "block4_multi_layer": {
+    "concept_specialization": {
+      "down_blocks.1.attentions.0.transformer_blocks.0.attn2": {
+        "organic": 0.007204797378345305,
+        "geometric": -0.0017321828144377244
+      },
+      "up_blocks.1.attentions.1.transformer_blocks.0.attn2": {
+        "organic": 0.0005265815151287503,
+        "geometric": -0.0011512824429890378
+      },
+      "down_blocks.1.attentions.0.transformer_blocks.1.attn2": {
+        "organic": -0.0025015310553211795,
+        "geometric": 0.0509016999441262
+      },
+      "up_blocks.1.attentions.2.transformer_blocks.0.attn2": {
+        "organic": 0.00735077643290305,
+        "geometric": 0.0014461786620322756
+      },
+      "up_blocks.1.attentions.0.transformer_blocks.0.attn2": {
+        "organic": 0.002000505003045515,
+        "geometric": 0.0006308762170900636
+      }
+    },
+    "best_organic_layer": null,
+    "best_geometric_layer": null,
+    "adaptive_protocol_improvement": 0.046592303047489785
+  },
+  "block5_validation": {
+    "mean_improvement": 0.009149460456480523,
+    "success_rate": 0.4,
+    "best_prompt": "A zebra standing in a field",
+    "worst_prompt": "A squirrel eating a nut"
+  },
+  "universal_constants": {
+    "G_gravitational": 0.0193,
+    "G_sdxl": 0.2275,
+    "tau_llm": 29.6,
+    "tau_sdxl": 35.0,
+    "saturation_sdxl": 20.0
+  }
+}
